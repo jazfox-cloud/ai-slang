@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="/assets/favicon.ico?v=3" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png?v=3">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png?v=3">
+    <link rel="apple-touch-icon" sizes="32x32" href="/assets/brand/favicon-32.png?v=3">
+    <title>What Is GigaChat 4? 37B, 708B, and the License Split</title>
+    <meta name="description" content="GigaChat 4 explained: the November 26, 2026 37B and 708B models, 1M context, instant and reasoning modes, and why the two weight licenses are not the same.">
+    <link rel="canonical" href="https://ai-slang.com/terms/gigachat-4">
+    <meta property="og:title" content="What Is GigaChat 4? 37B, 708B, and the License Split">
+    <meta property="og:description" content="GigaChat 4 explained: the November 26, 2026 37B and 708B models, 1M context, instant and reasoning modes, and why the two weight licenses are not the same.">
+    <meta property="og:url" content="https://ai-slang.com/terms/gigachat-4">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ai-slang.com/assets/ai-slang-social.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What Is GigaChat 4? 37B, 708B, and the License Split">
+    <meta name="twitter:description" content="GigaChat 4 explained: the November 26, 2026 37B and 708B models, 1M context, instant and reasoning modes, and why the two weight licenses are not the same.">
+    <meta name="twitter:image" content="https://ai-slang.com/assets/ai-slang-social.png">
+    <link rel="stylesheet" href="/src/styles.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"GigaChat 4","description":"GigaChat 4 is the November 26, 2026 generation of GigaChat language models, announced as two sizes: a 37-billion-parameter model and a 708-billion-parameter model. Both are described as hybrid mixture-of-experts models with a native one-million-token context, tool use, and two response modes—instant and reasoning—in a single checkpoint.","inDefinedTermSet":"https://ai-slang.com/","url":"https://ai-slang.com/terms/gigachat-4"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GigaChat 4?","acceptedAnswer":{"@type":"Answer","text":"GigaChat 4 is the November 26, 2026 generation of GigaChat models announced on the official GigaChat blog. It is a model-family name for two sizes, 37B and 708B, not a slang coinage."}},{"@type":"Question","name":"What are the two GigaChat 4 sizes?","acceptedAnswer":{"@type":"Answer","text":"The announcement describes a 37-billion-parameter model and a 708-billion-parameter mixture-of-experts model. The Hugging Face repositories use the IDs GigaChat4-37B-A4B and GigaChat4-708B-A41B. The 708B card lists 41B active parameters per token. The 37B card lists 4B active parameters per token; the announcement table says about 3.8 billion."}},{"@type":"Question","name":"Are the GigaChat 4 weights open source?","acceptedAnswer":{"@type":"Answer","text":"The 708B weights we checked are released under the MIT License. The 37B weights we checked are released under the Noncommercial License for individuals 1.0. The two sizes should not be described as sharing a single license."}},{"@type":"Question","name":"What is GigaChat 4's context window?","acceptedAnswer":{"@type":"Answer","text":"The official announcement says both models support a context of up to one million tokens. The Hugging Face cards and the technical-report page specify a maximum context length of 1,048,576 tokens."}},{"@type":"Question","name":"Does GigaChat 4 have separate instant and reasoning models?","acceptedAnswer":{"@type":"Answer","text":"No. The announcement and both model cards say instant and reasoning modes are available in one checkpoint and can be selected per request. That is a change the cards contrast with GigaChat 3.5, which used separate checkpoints for those modes."}},{"@type":"Question","name":"How can I try GigaChat 4?","acceptedAnswer":{"@type":"Answer","text":"The official announcement points to the 708B technical report on GitHub and to the Hugging Face model cards for GigaChat4-37B-A4B and GigaChat4-708B-A41B, which include run instructions. This review did not verify a public hosted API or consumer app listing for GigaChat 4."}},{"@type":"Question","name":"How much does GigaChat 4 cost?","acceptedAnswer":{"@type":"Answer","text":"The official pages we opened for this review do not publish a token price or a hosted plan table for GigaChat 4. This entry does not quote a price."}},{"@type":"Question","name":"When was GigaChat 4 released?","acceptedAnswer":{"@type":"Answer","text":"The official GigaChat blog post is dated November 26, 2026. The English URL still showed a translation-in-progress notice when we checked on November 30, 2026."}}]}</script>
+    <script type="module" src="/src/analytics.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="/"><span>AI</span> Slang</a>
+      <div class="header-actions">
+        <nav class="tabs" aria-label="Primary">
+          <a class="tab is-active" href="/"><span aria-hidden="true">⌂</span> Dictionary</a>
+          <a class="tab" href="/#humanizer"><span aria-hidden="true">✎</span> Humanizer</a>
+          <a class="tab" href="/#about"><span aria-hidden="true">?</span> About</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+          <span class="theme-swatch" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+    <main class="static-page">
+      <article class="seo-article">
+        <p class="eyebrow">AI_SLANG_ENTRY</p>
+        <h1>What Is GigaChat 4?</h1>
+        <p class="article-lead">GigaChat 4 is the November 26, 2026 generation of GigaChat language models, announced as two sizes: a 37-billion-parameter model and a 708-billion-parameter model. Both are described as hybrid mixture-of-experts models with a native one-million-token context, tool use, and two response modes—instant and reasoning—in a single checkpoint.</p>
+        <div class="vote-row">
+          <span>AI_TASTE=4/5</span>
+          <span>████░</span>
+          <span>TREND=NEW</span>
+        </div>
+        <section>
+          <h2>What does GigaChat 4 mean?</h2>
+          <p>GigaChat 4 is the November 26, 2026 generation of GigaChat language models, announced as two sizes: a 37-billion-parameter model and a 708-billion-parameter model. Both are described as hybrid mixture-of-experts models with a native one-million-token context, tool use, and two response modes—instant and reasoning—in a single checkpoint.</p>
+          <p>GigaChat 4 is a pair of new GigaChat models announced on November 26, 2026: a 37B model and a 708B model. The vendor says both can use a 1-million-token context and can answer immediately or reason first from the same checkpoint. The 708B weights we opened are MIT-licensed; the 37B weights use a different noncommercial license.</p>
+        </section>
+        <section>
+          <h2>Origin and usage</h2>
+          <p>The official GigaChat blog published the announcement on November 26, 2026. When we opened the English URL, the page still said the article was being translated and showed the Russian text, along with a link to the technical report. The post is a vendor product announcement, not a term coined by the AI slang community.</p>
+          <p><strong>Source type:</strong> product-term. <strong>Last checked:</strong> 2026-11-30.</p>
+          <p>Verified against the official GigaChat 4 announcement (English URL still showing a translation notice plus the Russian text), the English technical-report page, the Hugging Face model cards for GigaChat4-708B-A41B and GigaChat4-37B-A4B, and the LICENSE.txt files in those repositories, on November 30, 2026. Parameter counts, architecture details, benchmark scores, demos, and quality comparisons in those documents are vendor claims, not results from our own evaluation. We did not log into GigaChat products or send a live API request. We also did not verify a public hosted API catalog or token price list for GigaChat 4, so this entry does not quote one.</p>
+          <p><a class="source-link" href="https://giga.chat/blog/en/posts/gigachat-4" rel="noreferrer">Primary reference</a></p>
+        </section><section>
+          <h2>The two sizes and what the vendor claims</h2>
+          <p>The announcement introduces two models and says both support a context of up to one million tokens, can call tools, and offer instant answers or a reasoning pass from one checkpoint. The architecture table on that post lists 37 billion total parameters for the smaller model, with about 3.8 billion active per token, 32 layers, and 192 routed experts of which 8 are chosen per token, plus one shared expert. The larger model is listed as 708 billion total parameters, with about 41 billion active per token, 64 layers, and 256 routed experts, again with 8 active and one shared expert. The Hugging Face cards match those totals and the 708B active count. For the 37B model, the card lists 4B active parameters per token, while the announcement table says approximately 3.8 billion. This entry records both wordings and does not treat either figure as an independent measurement.</p>
+<p>The same announcement, in the vendor's own assessment, compares the 37B model with Qwen3.6-35B-A3B and the 708B model with GLM 5.3, DeepSeek-V4.1-Flash-1017, and Mistral-Large-4-1T-A52B. The technical-report page and the 708B model card also publish benchmark tables. Those scores and comparisons are the vendor's, under the vendor's evaluation protocol. They are not results we reproduced.</p>
+        </section>
+<section>
+          <h2>How to try it, and what this entry does not claim</h2>
+          <p>The announcement's try-it section points to three first-party locations: the 708B technical report at https://github.com/salute-developers/gigachat4/blob/main/GigaChat_4.pdf, the 37B model and run instructions at https://huggingface.co/ai-sage/GigaChat4-37B-A4B, and the 708B model and run instructions at https://huggingface.co/ai-sage/GigaChat4-708B-A41B. The 708B card describes an OpenAI-compatible local chat-completions interface and says both instant and reasoning modes are selected with chat_template_kwargs.reasoning set to false or true. Those are documented serving instructions, not evidence that we ran the model.</p>
+<p>This review did not open a first-party hosted product, model catalog, or public price list that clearly offers GigaChat 4 as a paid or consumer API. The announcement we checked does not give a token price. This entry therefore does not quote a GigaChat 4 API price or claim that a hosted endpoint is generally available.</p>
+        </section>
+<section>
+          <h2>Licenses, weights, and a note on the English announcement</h2>
+          <p>The two sizes do not share one license. The LICENSE.txt file we opened in ai-sage/GigaChat4-708B-A41B is the MIT License, copyright 2026 Giga. The LICENSE.txt file we opened in ai-sage/GigaChat4-37B-A4B, and the license heading on that model card, name the Noncommercial License for individuals 1.0. Do not describe the GigaChat 4 family as uniformly open-source or uniformly MIT-licensed. Read the license file for the repository you intend to use.</p>
+<p>When we opened the English announcement URL on November 30, 2026, it still carried the notice that the article was being translated and presented the Russian text. Facts in this entry come from that official post, the English technical-report page, and the Hugging Face cards and license files, not from a finished English blog translation. Announcement demos, such as recoloring a Mario ROM, generating a 3D-printable vase, or producing a music track through an MCP-connected DAW, are vendor illustrations, not results we reproduced.</p>
+        </section>
+        <section>
+          <h2>Examples</h2>
+          <ul>
+            <li>The 708B GigaChat 4 weights are on Hugging Face under MIT, but the 37B card uses a different license—don't treat the family as one license.</li>
+<li>The announcement still says the English article is being translated; use the Russian post, the technical report, and the model cards rather than a third-party recap.</li>
+          </ul>
+        </section><section>
+          <h2>FAQ</h2>
+          <div class="faq-item">
+            <h3>What is GigaChat 4?</h3>
+            <p>GigaChat 4 is the November 26, 2026 generation of GigaChat models announced on the official GigaChat blog. It is a model-family name for two sizes, 37B and 708B, not a slang coinage.</p>
+          </div>
+<div class="faq-item">
+            <h3>What are the two GigaChat 4 sizes?</h3>
+            <p>The announcement describes a 37-billion-parameter model and a 708-billion-parameter mixture-of-experts model. The Hugging Face repositories use the IDs GigaChat4-37B-A4B and GigaChat4-708B-A41B. The 708B card lists 41B active parameters per token. The 37B card lists 4B active parameters per token; the announcement table says about 3.8 billion.</p>
+          </div>
+<div class="faq-item">
+            <h3>Are the GigaChat 4 weights open source?</h3>
+            <p>The 708B weights we checked are released under the MIT License. The 37B weights we checked are released under the Noncommercial License for individuals 1.0. The two sizes should not be described as sharing a single license.</p>
+          </div>
+<div class="faq-item">
+            <h3>What is GigaChat 4's context window?</h3>
+            <p>The official announcement says both models support a context of up to one million tokens. The Hugging Face cards and the technical-report page specify a maximum context length of 1,048,576 tokens.</p>
+          </div>
+<div class="faq-item">
+            <h3>Does GigaChat 4 have separate instant and reasoning models?</h3>
+            <p>No. The announcement and both model cards say instant and reasoning modes are available in one checkpoint and can be selected per request. That is a change the cards contrast with GigaChat 3.5, which used separate checkpoints for those modes.</p>
+          </div>
+<div class="faq-item">
+            <h3>How can I try GigaChat 4?</h3>
+            <p>The official announcement points to the 708B technical report on GitHub and to the Hugging Face model cards for GigaChat4-37B-A4B and GigaChat4-708B-A41B, which include run instructions. This review did not verify a public hosted API or consumer app listing for GigaChat 4.</p>
+          </div>
+<div class="faq-item">
+            <h3>How much does GigaChat 4 cost?</h3>
+            <p>The official pages we opened for this review do not publish a token price or a hosted plan table for GigaChat 4. This entry does not quote a price.</p>
+          </div>
+<div class="faq-item">
+            <h3>When was GigaChat 4 released?</h3>
+            <p>The official GigaChat blog post is dated November 26, 2026. The English URL still showed a translation-in-progress notice when we checked on November 30, 2026.</p>
+          </div>
+        </section><section>
+          <h2>Further reading</h2>
+          <ul>
+            <li><a class="source-link" href="https://giga.chat/blog/en/posts/gigachat-4" rel="noreferrer">GigaChat blog: GigaChat 4: Two Powerful Models, One Million Tokens, and New Agentic Capabilities</a></li>
+<li><a class="source-link" href="https://giga.chat/blog/en/posts/gigachat-4-tech-report" rel="noreferrer">GigaChat blog: GigaChat 4 Technical Report</a></li>
+<li><a class="source-link" href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B" rel="noreferrer">Hugging Face: GigaChat4-708B-A41B</a></li>
+<li><a class="source-link" href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B" rel="noreferrer">Hugging Face: GigaChat4-37B-A4B</a></li>
+<li><a class="source-link" href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/LICENSE.txt" rel="noreferrer">GigaChat4-708B-A41B LICENSE.txt (MIT)</a></li>
+<li><a class="source-link" href="https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/LICENSE.txt" rel="noreferrer">GigaChat4-37B-A4B LICENSE.txt (Noncommercial License for individuals 1.0)</a></li>
+<li><a class="source-link" href="https://github.com/salute-developers/gigachat4/blob/main/GigaChat_4.pdf" rel="noreferrer">GitHub: GigaChat 4 technical report PDF (linked from the announcement)</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Related AI slang</h2>
+          <div class="related-grid">
+            <a href="/terms/open-weight-ai" data-slug="open-weight-ai" data-analytics-placement="related_terms">Open-Weight AI</a>
+<a href="/terms/mixture-of-experts-moe" data-slug="mixture-of-experts-moe" data-analytics-placement="related_terms">Mixture of Experts (MoE)</a>
+<a href="/terms/reasoning-model" data-slug="reasoning-model" data-analytics-placement="related_terms">Reasoning Model</a>
+<a href="/terms/context-window" data-slug="context-window" data-analytics-placement="related_terms">Context Window</a>
+<a href="/terms/tool-calling" data-slug="tool-calling" data-analytics-placement="related_terms">Tool Calling</a>
+<a href="/terms/agentic" data-slug="agentic" data-analytics-placement="related_terms">Agentic</a>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <span>No legal, hiring, or investment advice. Just sharper words.</span>
+      <span><a href="/about">About</a> / <a href="/contact">Contact</a> / <a href="/privacy">Privacy</a> / <a href="#" data-privacy-choices>Privacy Choices</a> / <a href="/terms-of-use">Terms</a> / <a href="/editorial-policy">Editorial</a></span>
+    </footer>
+    <script>
+      const themeToggle = document.querySelector("#theme-toggle");
+      document.body.dataset.theme = localStorage.getItem("theme") || "light";
+      themeToggle.setAttribute("aria-pressed", String(document.body.dataset.theme === "light"));
+      themeToggle.addEventListener("click", () => {
+        const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";
+        document.body.dataset.theme = nextTheme;
+        themeToggle.setAttribute("aria-pressed", String(nextTheme === "light"));
+        localStorage.setItem("theme", nextTheme);
+      });
+    </script>
+  </body>
+</html>
