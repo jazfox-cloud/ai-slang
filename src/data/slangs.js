@@ -3593,5 +3593,363 @@ export const slangs = [
       { label: "Mistral Docs: Audio overview", url: "https://docs.mistral.ai/studio/audio/overview" },
       { label: "Mistral Docs: Migrate from Voxtral 2", url: "https://docs.mistral.ai/studio/audio/migrate-from-voxtral-2" }
     ]
+  },
+  {
+    word: "Claude Fable 5.2",
+    definition: "Claude Fable 5.2 is Anthropic's November 9, 2026 generally available model for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is the same underlying model with more permissive cybersecurity and biology safeguards, available only to organizations in Anthropic's verification programs.",
+    origin: "Anthropic announced Claude Fable 5.2 and Claude Mythos 5.2 together on November 9, 2026, as upgrades to Fable 5.1 and Mythos 5.1. The paired names continue Anthropic's split between a generally available configuration and a restricted-access configuration of one model.",
+    examples: [
+      "We kept everyday coding on the latest Opus model and reserved Claude Fable 5.2 for the long-running migration that failed our evals at higher effort.",
+      "The API request used claude-fable-5-2, not a Claude subscription plan name; Mythos 5.2 was unavailable because the org is not in a verification program."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Anthropic's November 9, 2026 announcement and the current Claude Platform model, What's new, and pricing pages on November 30, 2026. Benchmark scores and prerelease anecdotes in those documents are Anthropic's claims, not results from our own evaluation. Token prices, platform IDs, plan access, effort defaults, and data-retention rules can change.",
+    sourceUrl: "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    lastChecked: "2026-11-30",
+    dateModified: "2026-11-30",
+    plainEnglish: "Fable 5.2 is Anthropic's generally available higher-tier Claude model for hard, long-running technical work. Mythos 5.2 is not a separate, smarter model you can simply switch on; it is the verified-access version of the same model. Anthropic still tells most teams to start with the latest Opus model.",
+    relatedTerms: ["Claude Mythos 5.1", "Claude Opus 5", "Claude Haiku 5.5", "Frontier Model", "Reasoning Model", "Prompt Caching"],
+    seoTitle: "What Is Claude Fable 5.2? Mythos 5.2, Pricing, and Access",
+    seoDescription: "Claude Fable 5.2 explained: Anthropic's November 9, 2026 generally available model, how Mythos 5.2 access differs, API IDs, and current token pricing.",
+    pageHeading: "What Is Claude Fable 5.2?",
+    extraSections: [
+      {
+        heading: "Fable 5.2 versus Mythos 5.2",
+        paragraphs: [
+          "Anthropic says Claude Fable 5.2 and Claude Mythos 5.2 are the same underlying model. Fable 5.2 is the generally available configuration and includes cybersecurity and biology safeguards that block some high-risk dual-use work. Mythos 5.2 relaxes those domain-specific safeguards for vetted organizations.",
+          "Mythos 5.2 is not listed as a public upgrade button. Anthropic says access depends on its Cyber Verification Program or Life Sciences Verification Program, or on an account team grant. The two configurations share the same documented context window, output limit, cutoff, and API token prices."
+        ]
+      },
+      {
+        heading: "When Anthropic says to use Fable 5.2",
+        paragraphs: [
+          "The November 9, 2026 announcement positions Fable and Mythos for the most ambitious, open-ended technical work. For most coding and knowledge tasks, Anthropic recommends starting with Claude Opus 5.5, then moving up to Fable or Mythos, or down to Claude Sonnet 5.5 or Claude Haiku 5.5, depending on the job.",
+          "Claude Platform documentation gives the same practical test: start with the latest Opus model, and move to Claude Fable 5.2 when evals on Opus at higher effort still fall short. That is vendor guidance, not proof that Fable 5.2 will win every production task."
+        ]
+      },
+      {
+        heading: "Availability and model IDs",
+        paragraphs: [
+          "Last checked on November 30, 2026, Claude Platform documentation lists Claude Fable 5.2 for all Claude API customers as claude-fable-5-2. The same docs also list it on Claude Platform on AWS, Amazon Bedrock as global.anthropic.claude-fable-5-2 or us.anthropic.claude-fable-5-2 on the bedrock-runtime endpoint, Claude Models on Google Cloud (Anthropic managed and Google managed) as claude-fable-5-2, and Claude in Microsoft Foundry on Anthropic infrastructure as claude-fable-5-2.",
+          "Claude Mythos 5.2 is documented as claude-mythos-5-2 on the Claude API, with matching Bedrock, Google Cloud, and Anthropic-hosted Foundry IDs. The What's new availability list does not include Claude Platform on AWS for Mythos 5.2. We did not log into Claude.ai or a cloud console to inspect a live model picker, and plan-by-plan consumer access can change."
+        ]
+      },
+      {
+        heading: "Current API pricing and limits",
+        paragraphs: [
+          "As checked on November 30, 2026, Anthropic lists the same standard API prices for Claude Fable 5.2 and Claude Mythos 5.2: $8 per million input tokens and $40 per million output tokens. Prompt cache writes are listed at $10 per million tokens for a 5-minute TTL and $16 for a 1-hour TTL, with cache reads at $0.20 per million tokens. Batch processing is listed at 50% of those input and output rates, or $4 and $20 per million tokens.",
+          "Optional fast mode is listed at $16 per million input tokens and $80 per million output tokens. Platform pricing says fast mode can provide up to 2.5 times higher output tokens per second. What's new documents Fable 5.2 fast mode on the Claude API, both Google Cloud hosting options, and Anthropic-hosted Microsoft Foundry (model ID claude-fable-5-2-fast). Anthropic's announcement says Mythos fast mode is limited to verified organizations.",
+          "Both model pages list a 1M-token context window, 128K maximum output tokens, and a June 2026 reliable knowledge cutoff and training data cutoff. These are API token prices and documented limits, not Claude Pro, Team, or Enterprise subscription prices. Data-residency and tool charges can differ, and What's new says both models require 30-day data retention and are not available under zero data retention unless Anthropic expressly authorizes it."
+        ]
+      },
+      {
+        heading: "Effort, thinking, and evaluation",
+        paragraphs: [
+          "Adaptive thinking is documented as always on. Claude Platform docs list five effort levels — low, medium, high, xhigh, and max — and say the API default is high. Anthropic's launch announcement separately describes Medium effort as the default in Claude apps and Claude Code. Those two defaults should not be treated as a single setting.",
+          "Anthropic published benchmark comparisons and prerelease examples in the announcement and system card. Treat those as vendor-reported results. Compare quality, latency, and total cost per successful result on your own tasks before moving production traffic."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Claude Fable 5.2?",
+        answer: "Claude Fable 5.2 is Anthropic's November 9, 2026 generally available model for demanding reasoning and long-horizon agentic work. It is a model name, not a Claude subscription plan."
+      },
+      {
+        question: "What is the difference between Claude Fable 5.2 and Claude Mythos 5.2?",
+        answer: "Anthropic says they are the same underlying model. Fable 5.2 is generally available and includes stronger cybersecurity and biology safeguards. Mythos 5.2 is limited to organizations in Anthropic's verification programs and relaxes some of those domain-specific safeguards. Documented pricing, context window, and cutoff are the same."
+      },
+      {
+        question: "What are the API model IDs?",
+        answer: "Claude Platform documentation lists claude-fable-5-2 and claude-mythos-5-2. Cloud platforms use additional IDs, such as global.anthropic.claude-fable-5-2 on Amazon Bedrock. These are model IDs, not subscription plan names."
+      },
+      {
+        question: "How much does Claude Fable 5.2 cost?",
+        answer: "As checked on November 30, 2026, Anthropic lists standard API pricing of $8 input and $40 output per million tokens for both Fable 5.2 and Mythos 5.2, plus separate prompt-cache and Batch rates. Fast mode is listed at $16 input and $80 output per million tokens. API token charges are separate from Claude subscription prices."
+      },
+      {
+        question: "Should I use Fable 5.2 instead of Opus?",
+        answer: "Anthropic recommends starting with the latest Opus model, currently described as Claude Opus 5.5, for most work, and moving to Fable 5.2 when higher-effort Opus evals still fall short. That is vendor guidance. Confirm the result on your own tasks."
+      },
+      {
+        question: "When was Claude Fable 5.2 released?",
+        answer: "Anthropic announced Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026."
+      }
+    ],
+    furtherReading: [
+      { label: "Anthropic: Introducing Claude Fable 5.2 and Claude Mythos 5.2", url: "https://www.anthropic.com/claude-fable-and-mythos-5-2" },
+      { label: "Claude Platform: Claude Fable 5.2", url: "https://platform.claude.com/docs/en/models/fable-5-2/overview" },
+      { label: "Claude Platform: What's new in Claude Fable 5.2", url: "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2" },
+      { label: "Claude Platform: Claude Mythos 5.2", url: "https://platform.claude.com/docs/en/models/mythos-5-2/overview" },
+      { label: "Claude Platform: Pricing", url: "https://platform.claude.com/docs/en/about-claude/pricing" },
+      { label: "Anthropic: Claude Fable 5.2 and Mythos 5.2 System Card", url: "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card" }
+    ]
+  },
+  {
+    word: "Gemini 4 Neon",
+    definition: "Gemini 4 Neon is Google's November 18, 2026 Gemini 4 model for complex coding, analytical reasoning, and production-style enterprise workflows. Google positions it between Gemini 4 Hydrogen, which it describes as the faster everyday option, and Gemini 4 Carbon, which it describes as the model for the hardest long-horizon work.",
+    origin: "Google announced Gemini 4 Neon on November 18, 2026, as part of the Gemini 4 family that already included Argon, Carbon, and Hydrogen. The DeepMind model card says Neon is adapted from Gemini 4 Carbon.",
+    examples: [
+      "The paid Gemini API request used gemini-4-neon at the default high thinking level, not a Gemini app plan name.",
+      "We kept routine agent steps on Hydrogen and reserved Gemini 4 Neon for the multi-file refactor, following Google's family guidance rather than treating Neon as a drop-in for Carbon."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's November 18, 2026 announcement, the current Gemini API What's new and Developer API pricing pages, the DeepMind model card, and Google Cloud Agent Platform docs on November 30, 2026. Benchmark scores and product demos in those documents are Google's or DeepMind's claims, not results from our own evaluation. Token prices, plan access, and limits can change, and Agent Platform list prices may differ from Developer API prices.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    lastChecked: "2026-11-30",
+    dateModified: "2026-11-30",
+    plainEnglish: "Gemini 4 Neon is Google's mid-to-high Gemini 4 model for harder coding and analysis work. It is a model ID, not a Gemini subscription plan. Google still points everyday tasks at Hydrogen and the hardest long jobs at Carbon.",
+    relatedTerms: ["Frontier Model", "Reasoning Model", "Computer Use", "Prompt Caching", "Agentic", "Subagent"],
+    seoTitle: "What Is Gemini 4 Neon? Pricing, API ID, and the Gemini 4 Family",
+    seoDescription: "Gemini 4 Neon explained: Google's November 18, 2026 model, the gemini-4-neon API ID, current paid-tier token pricing, and how Google positions it against Carbon and Hydrogen.",
+    pageHeading: "What Is Gemini 4 Neon?",
+    extraSections: [
+      {
+        heading: "Where Neon sits in the Gemini 4 family",
+        paragraphs: [
+          "Google's announcement and developer docs place Gemini 4 Neon between Gemini 4 Hydrogen and Gemini 4 Carbon. Hydrogen is described as the default for everyday coding and agentic workflows. Carbon is described as the model for the hardest long-horizon architecture, debugging, science, and security problems. Argon is a separate Gemini 4 sibling, not a nickname for Neon.",
+          "The DeepMind model card says Gemini 4 Neon is adapted from Gemini 4 Carbon. That is a vendor description of lineage, not evidence that Neon and Carbon behave the same on your tasks."
+        ]
+      },
+      {
+        heading: "Availability and model IDs",
+        paragraphs: [
+          "Last checked on November 30, 2026, Gemini API documentation lists the model ID as gemini-4-neon on the paid tier of the Gemini API, for both generateContent and the Interactions API. The same What's new page says it is available with Google AI Pro and Ultra plans in Google AI Studio, and that it is not available on the Free tier.",
+          "Google's November 18, 2026 announcement also lists a rollout in Gemini for business, for paid Google AI Pro and Ultra subscribers in Google Antigravity, and for Pro and Ultra subscribers in the Gemini app model drop-down. The DeepMind model card names the same distribution channels and says access varies by channel and subscription tier. We did not log into those products or send a live API request, so plan-by-plan picker details can differ from the docs.",
+          "Google Cloud's Gemini Enterprise Agent Platform docs also use the ID gemini-4-neon, but a note on that model page says that, on this platform, Gemini 4 Neon is available to verified enterprise customers in select regions. Treat that as Agent Platform documentation, not as a limit that automatically applies to every Gemini API project."
+        ]
+      },
+      {
+        heading: "Current API pricing and limits",
+        paragraphs: [
+          "As checked on November 30, 2026, the Gemini Developer API pricing page lists Gemini 4 Neon at $3.00 per million input tokens and $15.00 per million output tokens on the paid tier. Output pricing includes thinking tokens. The same table lists context caching at $0.15 per million tokens. Neon is not priced on the Free tier, and the paid-tier row says the model is not used to improve Google's products.",
+          "What's new and the pricing table say Neon supports implicit caching only. Explicit cache APIs are not supported. What's new says implicit caching runs by default on prompts of at least 4,096 tokens and discounts cached input tokens by 95% on cache hits, which matches the $0.15 cache rate against the $3.00 input rate. These are Developer API list prices. The pricing page warns that Gemini Enterprise Agent Platform prices may differ; this entry does not quote a separate Cloud price list.",
+          "Unlike the Carbon and Argon rows on the same pricing page, the Neon table does not show an introductory rate that expires on November 30, 2026. Do not assume Neon's $3 / $15 figures follow that intro window."
+        ]
+      },
+      {
+        heading: "Context window, thinking levels, and evaluation",
+        paragraphs: [
+          "Gemini API and Cloud docs describe a unified 1,048,576-token window that is shared across input, thinking, and output tokens. What's new and the Agent Platform model page set the default synchronous, single-hop output cap at 65,536 tokens. Longer outputs are documented via background execution or client-side continuation, up to 1,048,576 tokens minus the input. The model card rounds the default synchronous cap as 64K.",
+          "Documented thinking levels are low, medium, high, and xhigh. The default is high. Docs say requesting thinking_level minimal, or a thinking_budget, returns a validation error. The DeepMind model card lists a March 2026 knowledge cutoff, and notes that knowledge in some domains may be less current.",
+          "Google and DeepMind published benchmark tables and product demos in the announcement and model card. Treat those as vendor-reported results. Compare quality, latency, and total cost per successful result on your own tasks before moving production traffic."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini 4 Neon?",
+        answer: "Gemini 4 Neon is Google's November 18, 2026 Gemini 4 model for complex coding, analytical reasoning, and production-style enterprise workflows. It is a model name and API ID, not a Gemini subscription plan."
+      },
+      {
+        question: "How is Gemini 4 Neon different from Carbon and Hydrogen?",
+        answer: "Google positions Neon between the two. Hydrogen is described as the faster everyday model. Carbon is described as the model for the hardest long-horizon work. Neon is described as a balance of depth and efficiency for complex, high-frequency workflows. That is vendor guidance, not an independent ranking."
+      },
+      {
+        question: "What is the API model ID?",
+        answer: "Public Gemini API, AI Studio, and Google Cloud docs list the ID as gemini-4-neon. This is a model ID, not a Google AI Pro or Ultra plan name."
+      },
+      {
+        question: "How much does Gemini 4 Neon cost?",
+        answer: "As checked on November 30, 2026, the Gemini Developer API pricing page lists paid-tier rates of $3.00 input and $15.00 output per million tokens, including thinking tokens, plus $0.15 per million tokens for implicit context-cache hits. Neon is not available on the Free tier. Agent Platform prices may differ, and API token charges are separate from Google AI subscription prices."
+      },
+      {
+        question: "What is Gemini 4 Neon's context window?",
+        answer: "Google documents a unified 1,048,576-token window shared by input, thinking, and output. The default single-hop output cap is 65,536 tokens, with longer outputs available through documented background or continuation methods."
+      },
+      {
+        question: "When was Gemini 4 Neon released?",
+        answer: "Google announced Gemini 4 Neon on November 18, 2026. The DeepMind model card is also published as of that date."
+      }
+    ],
+    furtherReading: [
+      { label: "Google: Introducing Gemini 4 Neon", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" },
+      { label: "Gemini API: What's new in Gemini 4 Neon", url: "https://aistudio.google.com/docs/whats-new-gemini-4-neon" },
+      { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
+      { label: "Google DeepMind: Gemini 4 Neon model card", url: "https://deepmind.google/models/model-cards/gemini-4-neon/" },
+      { label: "Google Cloud: Gemini 4 Neon", url: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon" },
+      { label: "Google Cloud: Developer's guide to Gemini 4 Neon", url: "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-neon" }
+    ]
+  },
+  {
+    word: "GLM-5.4",
+    definition: "GLM-5.4 is Z.ai's November 23, 2026 flagship model, and the first Z.ai flagship it describes as being built on a Loop Transformer architecture. Z.ai positions it for generalized coding: using code not only for software, but also for tasks such as video, games, and 3D or mechanical design.",
+    origin: "Z.ai published a research blog and developer docs for GLM-5.4 on November 23, 2026. The docs say a Loop Transformer reuses a shared block of layers across more than one iteration so the model can reason more deeply without adding parameters. Z.ai presents this as an adaptation of a pre-trained GLM-5 base, not as a term invented by the AI slang community.",
+    examples: [
+      "The Coding Plan agent was switched from glm-5.3-flash to glm-5.4, and Claude Code was given 1M context with glm-5.4[1m].",
+      "Don't assume GLM-5.4 already has a public Model API list price; Z.ai still says that API follows a security assessment, even though Coding Plan users can already select the model."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Z.ai's November 23, 2026 blog, the GLM-5.4 model page, product overview, pricing page, Coding Plan switching guides, Chat Completion reference, and Model API marketing page on November 30, 2026. Benchmark scores, throughput figures, parameter-class comparisons, and product demos in those documents are Z.ai's claims, not results from our own evaluation. We did not log into Z.ai or send a live API request. Token prices, plan access, and API availability can change.",
+    sourceUrl: "https://z.ai/blog/glm-5.4",
+    lastChecked: "2026-11-30",
+    dateModified: "2026-11-30",
+    plainEnglish: "GLM-5.4 is Z.ai's newest flagship model. The company says it runs some of its layers twice, in a setup it calls a Loop Transformer, to think more deeply without growing the parameter count. Coding Plan users can already pick it; a public pay-as-you-go Model API price was not listed when we checked.",
+    relatedTerms: ["Frontier Model", "Reasoning Model", "Context Window", "Prompt Caching", "Tool Calling", "Agentic", "Test-Time Compute"],
+    seoTitle: "What Is GLM-5.4? Z.ai's Loop Transformer Flagship",
+    seoDescription: "GLM-5.4 explained: Z.ai's November 23, 2026 flagship, the glm-5.4 Coding Plan model ID, 1M context, and why a public Model API price is still not listed.",
+    pageHeading: "What Is GLM-5.4?",
+    extraSections: [
+      {
+        heading: "What Z.ai means by Loop Transformer",
+        paragraphs: [
+          "On the announcement blog and model page, Z.ai says a standard Transformer runs each layer once per forward pass, while a Loop Transformer runs a group of weight-shared layers for multiple iterations and refines the hidden states from the previous pass. For GLM-5.4, it says the model loops 28 layers of a 750B-scale GLM-5 base for two iterations, with gated progressive updates, a hybrid KV cache, and reused sparse-attention indices so the extra pass does not copy a full context cache.",
+          "Z.ai also claims this design reaches intelligence levels comparable to 2T-3T parameter models. That is a vendor comparison, not an independent measurement, and it is not a statement of the model's literal parameter count. Controlled iso-parameter results quoted on the same pages, including shorter chains of thought on some benchmarks, were reported on a 30B looped model. Do not treat those numbers as our score for the flagship."
+        ]
+      },
+      {
+        heading: "Availability and model IDs",
+        paragraphs: [
+          "Last checked on November 30, 2026, Z.ai's model page and Coding Plan switching guide say GLM-5.4 is available to all GLM Coding Plan users, including Max, Pro, and Lite. For weekly quota plans, the model page says the available quota is 1.5× that of GLM-5.3. The announcement blog also points people to ZCode and Z.ai Chat. We did not log into those products, so picker details can differ from the docs.",
+          "The same switching guide documents the model IDs glm-5.4 and glm-5.4[1m], with the [1m] suffix used to enable a 1M-token context in tools such as Claude Code. Factory Droid examples use glm-5.4. Cursor-specific docs warn that the model name must be entered in uppercase, such as GLM-5.4. Documented Coding Plan endpoints include https://api.z.ai/api/anthropic for Anthropic-compatible tools, https://api.z.ai/api/v1 for Codex, and https://api.z.ai/api/coding/paas/v4 for other OpenAI-compatible tools. These are documented routes for Coding Plan access, not evidence of a live request from this site."
+        ]
+      },
+      {
+        heading: "API pricing and what is not listed yet",
+        paragraphs: [
+          "As checked on November 30, 2026, Z.ai's public pricing page lists token prices for earlier GLM models, including GLM-5.3, but it has no GLM-5.4 row. The model page and product overview say the Model API will be made available upon completion of a security assessment. The Model API product page still introduces GLM-5.3, and Chat Completion examples in the API reference still use glm-5.3-family IDs. The API reference does mention GLM-5.4 when explaining the default for the clear_thinking parameter; that is not treated here as proof that pay-as-you-go Model API access is already live.",
+          "This entry therefore does not quote a public token price for GLM-5.4. Coding Plan subscription dollar amounts are also omitted, because the subscribe page fetched in this review did not present a complete public price table. If you need a current rate, use Z.ai's own pricing and plan pages rather than a third-party summary."
+        ]
+      },
+      {
+        heading: "Limits, claims, and open weights",
+        paragraphs: [
+          "The model page lists a 1M context window and a 128K maximum output. Documented input types on that page are video, image, text, and file; output is text. Z.ai says the model supports thinking mode, streaming, function calling, context caching, and structured output. It also reports off-peak throughput of up to 200 tokens/s and 70-80 tokens/s at peak load. Treat those capability and speed figures as vendor claims. The same pages note a limitation: the model can get caught in overly long marathon thinking loops, which Z.ai says can still improve accuracy at the cost of longer reflection.",
+          "Z.ai says it plans to open-source the weights after safety hardening. No release date or license was published on the pages we opened, so GLM-5.4 should not be described as an open-weight model yet. Announcement demos, such as video generation, FreeCAD modeling, and 3D scenes, are vendor illustrations, not results we reproduced."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is GLM-5.4?",
+        answer: "GLM-5.4 is Z.ai's November 23, 2026 flagship model. Z.ai describes it as its first flagship built on a Loop Transformer architecture and positions it for generalized coding work. It is a model name and, in Coding Plan tools, a model ID, not a slang coinage."
+      },
+      {
+        question: "What is a Loop Transformer in this context?",
+        answer: "As Z.ai uses the term, a Loop Transformer reuses a shared block of layers across multiple iterations instead of running each layer only once. For GLM-5.4, Z.ai says 28 layers of a 750B-scale GLM-5 base are looped for two iterations. That is the vendor's architecture description, not a community slang term and not a separate product."
+      },
+      {
+        question: "What is the model ID for GLM-5.4?",
+        answer: "Z.ai's Coding Plan docs list glm-5.4, with glm-5.4[1m] used to enable 1M context in some tools. Cursor-specific docs say the name must be entered in uppercase, as GLM-5.4. These IDs are documented for Coding Plan tooling; the public Model API was not listed as generally available when we checked."
+      },
+      {
+        question: "How much does GLM-5.4 cost?",
+        answer: "As checked on November 30, 2026, Z.ai's public pricing page did not list a GLM-5.4 token price, and the docs say the Model API will follow a security assessment. Coding Plan users can already access the model under that plan, but this entry does not quote a subscription dollar figure because we could not verify a complete official price table in this review."
+      },
+      {
+        question: "What is GLM-5.4's context window?",
+        answer: "Z.ai documents a 1M context window and a 128K maximum output. Some Coding Plan tool guides enable the 1M window with a glm-5.4[1m] model ID."
+      },
+      {
+        question: "When was GLM-5.4 released?",
+        answer: "Z.ai's announcement blog is dated November 23, 2026. Developer docs checked the next day already described Coding Plan availability."
+      },
+      {
+        question: "Are the GLM-5.4 weights open source?",
+        answer: "Not at the time we checked. Z.ai said it plans to release the weights after safety hardening, with no date or license published on the official pages we opened."
+      }
+    ],
+    furtherReading: [
+      { label: "Z.ai: GLM-5.4: Toward Generalized Coding with Our First Loop Transformer", url: "https://z.ai/blog/glm-5.4" },
+      { label: "Z.ai docs: GLM-5.4", url: "https://docs.z.ai/guides/llm/glm-5.4" },
+      { label: "Z.ai docs: model overview", url: "https://docs.z.ai/guides/overview/overview" },
+      { label: "Z.ai docs: pricing", url: "https://docs.z.ai/guides/overview/pricing" },
+      { label: "Z.ai docs: How to Switch Models (Coding Plan)", url: "https://docs.z.ai/devpack/latest-model" },
+      { label: "Z.ai: Model API", url: "https://z.ai/model-api" },
+      { label: "Z.ai: GLM Coding Plan", url: "https://z.ai/subscribe" }
+    ]
+  },
+  {
+    word: "GigaChat 4",
+    definition: "GigaChat 4 is the November 26, 2026 generation of GigaChat language models, announced as two sizes: a 37-billion-parameter model and a 708-billion-parameter model. Both are described as hybrid mixture-of-experts models with a native one-million-token context, tool use, and two response modes—instant and reasoning—in a single checkpoint.",
+    origin: "The official GigaChat blog published the announcement on November 26, 2026. When we opened the English URL, the page still said the article was being translated and showed the Russian text, along with a link to the technical report. The post is a vendor product announcement, not a term coined by the AI slang community.",
+    examples: [
+      "The 708B GigaChat 4 weights are on Hugging Face under MIT, but the 37B card uses a different license—don't treat the family as one license.",
+      "The announcement still says the English article is being translated; use the Russian post, the technical report, and the model cards rather than a third-party recap."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the official GigaChat 4 announcement (English URL still showing a translation notice plus the Russian text), the English technical-report page, the Hugging Face model cards for GigaChat4-708B-A41B and GigaChat4-37B-A4B, and the LICENSE.txt files in those repositories, on November 30, 2026. Parameter counts, architecture details, benchmark scores, demos, and quality comparisons in those documents are vendor claims, not results from our own evaluation. We did not log into GigaChat products or send a live API request. We also did not verify a public hosted API catalog or token price list for GigaChat 4, so this entry does not quote one.",
+    sourceUrl: "https://giga.chat/blog/en/posts/gigachat-4",
+    lastChecked: "2026-11-30",
+    dateModified: "2026-11-30",
+    plainEnglish: "GigaChat 4 is a pair of new GigaChat models announced on November 26, 2026: a 37B model and a 708B model. The vendor says both can use a 1-million-token context and can answer immediately or reason first from the same checkpoint. The 708B weights we opened are MIT-licensed; the 37B weights use a different noncommercial license.",
+    relatedTerms: ["Open-Weight AI", "Mixture of Experts (MoE)", "Reasoning Model", "Context Window", "Tool Calling", "Agentic", "Frontier Model"],
+    seoTitle: "What Is GigaChat 4? 37B, 708B, and the License Split",
+    seoDescription: "GigaChat 4 explained: the November 26, 2026 37B and 708B models, 1M context, instant and reasoning modes, and why the two weight licenses are not the same.",
+    pageHeading: "What Is GigaChat 4?",
+    extraSections: [
+      {
+        heading: "The two sizes and what the vendor claims",
+        paragraphs: [
+          "The announcement introduces two models and says both support a context of up to one million tokens, can call tools, and offer instant answers or a reasoning pass from one checkpoint. The architecture table on that post lists 37 billion total parameters for the smaller model, with about 3.8 billion active per token, 32 layers, and 192 routed experts of which 8 are chosen per token, plus one shared expert. The larger model is listed as 708 billion total parameters, with about 41 billion active per token, 64 layers, and 256 routed experts, again with 8 active and one shared expert. The Hugging Face cards match those totals and the 708B active count. For the 37B model, the card lists 4B active parameters per token, while the announcement table says approximately 3.8 billion. This entry records both wordings and does not treat either figure as an independent measurement.",
+          "The same announcement, in the vendor's own assessment, compares the 37B model with Qwen3.6-35B-A3B and the 708B model with GLM 5.3, DeepSeek-V4.1-Flash-1017, and Mistral-Large-4-1T-A52B. The technical-report page and the 708B model card also publish benchmark tables. Those scores and comparisons are the vendor's, under the vendor's evaluation protocol. They are not results we reproduced."
+        ]
+      },
+      {
+        heading: "How to try it, and what this entry does not claim",
+        paragraphs: [
+          "The announcement's try-it section points to three first-party locations: the 708B technical report at https://github.com/salute-developers/gigachat4/blob/main/GigaChat_4.pdf, the 37B model and run instructions at https://huggingface.co/ai-sage/GigaChat4-37B-A4B, and the 708B model and run instructions at https://huggingface.co/ai-sage/GigaChat4-708B-A41B. The 708B card describes an OpenAI-compatible local chat-completions interface and says both instant and reasoning modes are selected with chat_template_kwargs.reasoning set to false or true. Those are documented serving instructions, not evidence that we ran the model.",
+          "This review did not open a first-party hosted product, model catalog, or public price list that clearly offers GigaChat 4 as a paid or consumer API. The announcement we checked does not give a token price. This entry therefore does not quote a GigaChat 4 API price or claim that a hosted endpoint is generally available."
+        ]
+      },
+      {
+        heading: "Licenses, weights, and a note on the English announcement",
+        paragraphs: [
+          "The two sizes do not share one license. The LICENSE.txt file we opened in ai-sage/GigaChat4-708B-A41B is the MIT License, copyright 2026 Giga. The LICENSE.txt file we opened in ai-sage/GigaChat4-37B-A4B, and the license heading on that model card, name the Noncommercial License for individuals 1.0. Do not describe the GigaChat 4 family as uniformly open-source or uniformly MIT-licensed. Read the license file for the repository you intend to use.",
+          "When we opened the English announcement URL on November 30, 2026, it still carried the notice that the article was being translated and presented the Russian text. Facts in this entry come from that official post, the English technical-report page, and the Hugging Face cards and license files, not from a finished English blog translation. Announcement demos, such as recoloring a Mario ROM, generating a 3D-printable vase, or producing a music track through an MCP-connected DAW, are vendor illustrations, not results we reproduced."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is GigaChat 4?",
+        answer: "GigaChat 4 is the November 26, 2026 generation of GigaChat models announced on the official GigaChat blog. It is a model-family name for two sizes, 37B and 708B, not a slang coinage."
+      },
+      {
+        question: "What are the two GigaChat 4 sizes?",
+        answer: "The announcement describes a 37-billion-parameter model and a 708-billion-parameter mixture-of-experts model. The Hugging Face repositories use the IDs GigaChat4-37B-A4B and GigaChat4-708B-A41B. The 708B card lists 41B active parameters per token. The 37B card lists 4B active parameters per token; the announcement table says about 3.8 billion."
+      },
+      {
+        question: "Are the GigaChat 4 weights open source?",
+        answer: "The 708B weights we checked are released under the MIT License. The 37B weights we checked are released under the Noncommercial License for individuals 1.0. The two sizes should not be described as sharing a single license."
+      },
+      {
+        question: "What is GigaChat 4's context window?",
+        answer: "The official announcement says both models support a context of up to one million tokens. The Hugging Face cards and the technical-report page specify a maximum context length of 1,048,576 tokens."
+      },
+      {
+        question: "Does GigaChat 4 have separate instant and reasoning models?",
+        answer: "No. The announcement and both model cards say instant and reasoning modes are available in one checkpoint and can be selected per request. That is a change the cards contrast with GigaChat 3.5, which used separate checkpoints for those modes."
+      },
+      {
+        question: "How can I try GigaChat 4?",
+        answer: "The official announcement points to the 708B technical report on GitHub and to the Hugging Face model cards for GigaChat4-37B-A4B and GigaChat4-708B-A41B, which include run instructions. This review did not verify a public hosted API or consumer app listing for GigaChat 4."
+      },
+      {
+        question: "How much does GigaChat 4 cost?",
+        answer: "The official pages we opened for this review do not publish a token price or a hosted plan table for GigaChat 4. This entry does not quote a price."
+      },
+      {
+        question: "When was GigaChat 4 released?",
+        answer: "The official GigaChat blog post is dated November 26, 2026. The English URL still showed a translation-in-progress notice when we checked on November 30, 2026."
+      }
+    ],
+    furtherReading: [
+      { label: "GigaChat blog: GigaChat 4: Two Powerful Models, One Million Tokens, and New Agentic Capabilities", url: "https://giga.chat/blog/en/posts/gigachat-4" },
+      { label: "GigaChat blog: GigaChat 4 Technical Report", url: "https://giga.chat/blog/en/posts/gigachat-4-tech-report" },
+      { label: "Hugging Face: GigaChat4-708B-A41B", url: "https://huggingface.co/ai-sage/GigaChat4-708B-A41B" },
+      { label: "Hugging Face: GigaChat4-37B-A4B", url: "https://huggingface.co/ai-sage/GigaChat4-37B-A4B" },
+      { label: "GigaChat4-708B-A41B LICENSE.txt (MIT)", url: "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/LICENSE.txt" },
+      { label: "GigaChat4-37B-A4B LICENSE.txt (Noncommercial License for individuals 1.0)", url: "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/LICENSE.txt" },
+      { label: "GitHub: GigaChat 4 technical report PDF (linked from the announcement)", url: "https://github.com/salute-developers/gigachat4/blob/main/GigaChat_4.pdf" }
+    ]
   }
 ];

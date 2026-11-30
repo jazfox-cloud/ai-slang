@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai-slang.com/</loc><lastmod>2026-10-17</lastmod></url>
+  <url><loc>https://ai-slang.com/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://ai-slang.com/terms/slop</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://ai-slang.com/terms/vibe-coding</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://ai-slang.com/terms/agentic</loc><lastmod>2026-09-19</lastmod></url>
@@ -81,6 +81,10 @@
   <url><loc>https://ai-slang.com/terms/embeddinggemma-2</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://ai-slang.com/terms/cekura-bench</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://ai-slang.com/terms/voxtral-3</loc><lastmod>2026-10-23</lastmod></url>
+  <url><loc>https://ai-slang.com/terms/claude-fable-5-2</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://ai-slang.com/terms/gemini-4-neon</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://ai-slang.com/terms/glm-5-4</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://ai-slang.com/terms/gigachat-4</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://ai-slang.com/articles/what-is-ai-slang</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://ai-slang.com/articles/gpt-ese-words-to-avoid</loc><lastmod>2026-07-28</lastmod></url>
   <url><loc>https://ai-slang.com/articles/ai-slang-for-indie-hackers</loc><lastmod>2026-07-28</lastmod></url>
