@@ -3951,5 +3951,85 @@ export const slangs = [
       { label: "GigaChat4-37B-A4B LICENSE.txt (Noncommercial License for individuals 1.0)", url: "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/LICENSE.txt" },
       { label: "GitHub: GigaChat 4 technical report PDF (linked from the announcement)", url: "https://github.com/salute-developers/gigachat4/blob/main/GigaChat_4.pdf" }
     ]
+  },
+  {
+    word: "Step 5",
+    definition: "Step 5 is StepFun's flagship model for agentic work. The company's official account announced on December 1, 2026 that it is now available, with the API model ID step-5. That announcement describes it as a sparse mixture-of-experts model with 600 billion total parameters and 27 billion active per token, a one-million-token context window, and text, image, and video input. The official model page also lists a 64K-token maximum output.",
+    origin: "StepFun's official X account, @StepFun_ai, posted “Step 5 is now available.” on December 1, 2026 at 01:40 UTC, with links to the StepFun Open Platform and the official Step 5 model page. The post is a vendor product announcement, not a term coined by the AI slang community. At 18:11 UTC on November 30, 2026 (10:11 Pacific Time; 02:11 Beijing time on December 1), the same account said an early build had appeared in Qoder under the name HungerG.",
+    examples: [
+      "If you are calling step-5-preview, the production model ID is step-5; check the official model page before assuming they are interchangeable.",
+      "The official announcement says open weights are coming—don't treat Step 5 as a downloadable checkpoint just because Step 5 Preview weights were released earlier."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the official @StepFun_ai announcement on December 1, 2026, the follow-up posts in that thread, the English and Chinese Step 5 model pages, the official pricing page, the public model overview, the Step 5 Preview model page (for contrast only), and the November 30 official Qoder note, on December 1, 2026. Parameter counts come from the announcement text; the model pages we opened do not repeat them. Benchmark scores, token-efficiency figures, and quality comparisons in the announcement thread are vendor-cited results, not results from our own evaluation. We did not log into the StepFun console or send a live API request. We also did not open a Step 5 (non-Preview) weights repository.",
+    sourceUrl: "https://x.com/StepFun_ai/status/2127578661679468679",
+    lastChecked: "2026-12-01",
+    dateModified: "2026-12-01",
+    plainEnglish: "Step 5 is StepFun's newest flagship model, announced as available on December 1, 2026. You call it as step-5 on the company's API. The official post says it is a 600B mixture-of-experts model with 27B active parameters, a 1-million-token context, and text, image, and video input. It is not the same as Step 5 Preview, and the company says open weights are still coming.",
+    relatedTerms: ["Agentic", "Reasoning Model", "Mixture of Experts (MoE)", "Context Window", "Tool Calling", "Frontier Model"],
+    seoTitle: "What Is Step 5? StepFun's Flagship After the Preview",
+    seoDescription: "Step 5 explained: StepFun's December 1, 2026 flagship API model (step-5), how it differs from Step 5 Preview, the official token prices, and what the company has said about open weights.",
+    pageHeading: "What Is Step 5?",
+    extraSections: [
+      {
+        heading: "What the official announcement and docs say",
+        paragraphs: [
+          "The December 1, 2026 announcement calls Step 5 the company's flagship for agentic work and says some people may already have tried an early build under the name HungerG. It describes a sparse mixture-of-experts model with 600 billion total parameters and 27 billion active per token, a one-million-token context window, and text, image, and video input. The official English and Chinese model pages use the API ID step-5, repeat the 1M context and the three input types, and add a 64K-token maximum output. Those model pages do not restate the 600B / 27B figures; this entry records them as statements from the announcement.",
+          "The same official thread cites scores on the Artificial Analysis Intelligence Index (40 vs 29 for Step 5 Preview), FrontierCode-AA 2.0 (11.6% to 25.1%), AA-Briefcase v1.1, AutomationBench-AA, and Terminal-Bench-Science 0.1, along with lower average output-token counts and API cost per task. Those figures are the vendor's citations. They are not results we reproduced."
+        ]
+      },
+      {
+        heading: "How it differs from Step 5 Preview, and how to call it",
+        paragraphs: [
+          "Step 5 Preview remains a separate public model, with API ID step-5-preview, on the official model overview. The Preview model page documents the same 1M context, 64K maximum output, and text, image, and video input. Two documented differences are worth keeping straight. First, the Step 5 model page lists reasoning-effort values of low, medium, high, xhigh, and max, and documents how to set them on the Chat Completions, Messages, and Responses APIs. The Preview model page lists only low, medium, and high, and does not document xhigh, max, or the Responses API effort field. Second, the official announcement says open weights are coming for Step 5; this review did not open a Step 5 weights repository, and this entry does not treat the earlier Preview weights as the production model.",
+          "The official model page says Step 5 can be called through the Chat Completions, Messages, and Responses APIs. The official pricing page, checked on December 1, 2026, lists the same token prices for step-5 and step-5-preview: $1.00 per 1M input tokens on a cache miss, $0.10 per 1M input tokens on a cache hit, and $2.70 per 1M output tokens, in US dollars. That page also says the cache-miss input price includes writing new content to the cache, and that output tokens include both the reasoning process and the final answer. This review did not send a live API request."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Step 5?",
+        answer: "Step 5 is StepFun's flagship model for agentic work. The company's official account announced on December 1, 2026 that it is now available. The API model ID is step-5."
+      },
+      {
+        question: "When was Step 5 released?",
+        answer: "The official @StepFun_ai announcement, “Step 5 is now available,” was posted on December 1, 2026 at 01:40 UTC (09:40 Beijing time). At 18:11 UTC on November 30, 2026 (10:11 Pacific Time; 02:11 Beijing time on December 1), the same account said the model was live across Qoder and that HungerG had been an early look at Step 5."
+      },
+      {
+        question: "Is Step 5 the same as Step 5 Preview?",
+        answer: "No. They are listed as separate public models, with API IDs step-5 and step-5-preview. The official announcement compares Step 5 with the Preview and says open weights for Step 5 are still coming. The Step 5 model page also documents two additional reasoning-effort settings, xhigh and max, that the Preview model page does not list."
+      },
+      {
+        question: "What is HungerG?",
+        answer: "In the official December 1 announcement, StepFun says people may have tried an early build of Step 5 under the name HungerG. This entry does not treat HungerG as a separate production model."
+      },
+      {
+        question: "What is Step 5's context window?",
+        answer: "The official announcement and the official model pages say Step 5 has a one-million-token context window. The model pages also list a 64K-token maximum output."
+      },
+      {
+        question: "How much does the Step 5 API cost?",
+        answer: "The official StepFun pricing page we opened on December 1, 2026 lists $1.00 per 1M input tokens on a cache miss, $0.10 per 1M cached input tokens, and $2.70 per 1M output tokens for both step-5 and step-5-preview. The cache-miss input price includes writing new content to the cache, and output tokens include reasoning and the final answer."
+      },
+      {
+        question: "Are the Step 5 weights open source?",
+        answer: "The official announcement says open weights are coming, but it does not give a date or a repository. This review did not open a Step 5 (non-Preview) weights repository. Do not assume the earlier Step 5 Preview weights are the production model."
+      },
+      {
+        question: "How can I try Step 5?",
+        answer: "The official announcement points to https://platform.stepfun.ai and to the model page at https://platform.stepfun.ai/docs/en/guides/models/step-5. This review did not log in or send a live API request."
+      }
+    ],
+    furtherReading: [
+      { label: "StepFun on X: Step 5 is now available (December 1, 2026)", url: "https://x.com/StepFun_ai/status/2127578661679468679" },
+      { label: "StepFun docs: Step 5 model page", url: "https://platform.stepfun.ai/docs/en/guides/models/step-5" },
+      { label: "StepFun docs: Step 5 模型页（中文）", url: "https://platform.stepfun.com/docs/zh/guides/models/step-5" },
+      { label: "StepFun docs: Pricing and Rate Limits", url: "https://platform.stepfun.ai/docs/en/guides/pricing/details" },
+      { label: "StepFun docs: Model overview", url: "https://platform.stepfun.ai/docs/en/guides/models" },
+      { label: "StepFun docs: Step 5 Preview model page (for contrast)", url: "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview" },
+      { label: "StepFun Open Platform", url: "https://platform.stepfun.ai" }
+    ]
   }
 ];
