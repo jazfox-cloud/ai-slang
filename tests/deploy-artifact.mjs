@@ -45,8 +45,8 @@ for (const path of [
 
 assert.equal(
   readdirSync("dist/terms").filter((file) => file.endsWith(".html")).length,
-  85,
-  "Deploy artifact should contain all 85 generated term pages"
+  86,
+  "Deploy artifact should contain all 86 generated term pages"
 );
 
 assert.match(
