@@ -4031,5 +4031,95 @@ export const slangs = [
       { label: "StepFun docs: Step 5 Preview model page (for contrast)", url: "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview" },
       { label: "StepFun Open Platform", url: "https://platform.stepfun.ai" }
     ]
+  },
+  {
+    word: "Amazon Ergo",
+    definition: "Amazon Ergo is Amazon's open-weights model for software engineering and agentic workflows. Amazon Frontier Model Research introduced it on December 1, 2026, and AWS said the same day that it is available on Amazon Bedrock as Amazon Ergo-1.0. Official pages describe a mixture-of-experts transformer with 1.1 trillion total parameters and 55 billion active per token, a one-million-token context window, and a 128K-token maximum output.",
+    origin: "Amazon Frontier Model Research published the official introduction, “Introducing Amazon Ergo,” dated December 1, 2026. AWS's What's new page, also dated December 1, 2026, said Amazon Ergo is now available on Amazon Bedrock. The official AWS account, @awscloud, posted a short product introduction at 19:51 UTC on December 1, 2026. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "On Amazon Bedrock, the documented model ID is amazon.ergo-1.0; the US and Global cross-Region inference profile IDs are us.amazon.ergo-1.0 and global.amazon.ergo-1.0.",
+      "The weights are open under the Amazon Ergo Open-Weights License—that is not the same as an Apache or MIT license, and a Model-as-a-Service business above the license's revenue threshold needs a separate Amazon agreement."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the official December 1, 2026 Amazon introduction, the AWS What's new post, the Amazon Bedrock Amazon Ergo-1.0 model card, the AWS product and pricing pages, the Amazon Ergo Open-Weights License text, the official Hugging Face repo Amazon-FMR/Ergo, and the official @awscloud introduction post, on December 2, 2026. Benchmark scores, internal FMR-Bench timing and cost figures, and “first among U.S. open-weights models” comparisons are vendor-cited results, not results from our own evaluation. We did not log into the AWS console, send a live Bedrock request, or download the weights. The Bedrock model card lists a May 2026 knowledge cutoff; the Hugging Face model card lists June 2026. This entry records both and does not choose between them.",
+    sourceUrl: "https://www.aboutamazon.com/amazon-ergo",
+    lastChecked: "2026-12-02",
+    dateModified: "2026-12-02",
+    plainEnglish: "Amazon Ergo is Amazon's open-weights model for coding and long-running agent work, announced as available on December 1, 2026. On Amazon Bedrock it is called Amazon Ergo-1.0, with model ID amazon.ergo-1.0. Official pages say it is a 1.1-trillion-parameter mixture-of-experts model that uses 55 billion parameters per token, with a 1-million-token context window. You can also download the weights from Hugging Face under Amazon's own open-weights license.",
+    relatedTerms: ["Open-Weight AI", "Agentic", "Mixture of Experts (MoE)", "Context Window", "Tool Calling", "Frontier Model", "Prompt Caching", "Reasoning Model"],
+    seoTitle: "What Is Amazon Ergo? Amazon's Open-Weights Coding Model",
+    seoDescription: "Amazon Ergo explained: Amazon's December 1, 2026 open-weights model for coding and agents (amazon.ergo-1.0), official Bedrock prices, 1.1T/55B specs, and how the license works.",
+    pageHeading: "What Is Amazon Ergo?",
+    extraSections: [
+      {
+        heading: "What the official announcement and docs say",
+        paragraphs: [
+          "The December 1, 2026 introduction presents Amazon Ergo as a frontier open-weights model for software engineering and agentic workflows, built by Amazon Frontier Model Research. It describes a mixture-of-experts transformer with 1.1 trillion total parameters and 55 billion active per token, a one-million-token context window, and a 128K-token maximum output. The official Bedrock model card, product page, and Hugging Face model card repeat those figures. The Hugging Face card also lists an expert layout of 256 routed experts (8 active per token) plus 1 shared expert; the introduction and Bedrock model card we opened do not restate that layout, so this entry records it as a Hugging Face model-card detail.",
+          "The official pages we opened disagree on the knowledge cutoff. The Bedrock model card lists May 2026. The official Hugging Face model card for Amazon-FMR/Ergo lists June 2026. This entry records both statements and does not treat either date as settled.",
+          "Amazon reports scores on public coding and professional-work benchmarks and on its internal FMR-Bench tasks, and says Ergo ranks first among U.S. open-weights models on the seven coding benchmarks it reports. Some public scores are marked as independently run leaderboards; others are Amazon's own runs. Those figures are vendor-cited results, not results we reproduced."
+        ]
+      },
+      {
+        heading: "How to call it on Bedrock, and what it costs",
+        paragraphs: [
+          "The official Bedrock model card names the product Amazon Ergo-1.0, with model ID amazon.ergo-1.0. It is available through US Geo and Global cross-Region inference profiles, us.amazon.ergo-1.0 and global.amazon.ergo-1.0. The model card says in-Region inference is not supported. Input and output are text only. Documented APIs include Responses, Chat Completions, Converse, and InvokeModel. The same card lists compatibility with Claude Code (through a LiteLLM proxy), Codex, Kiro, and OpenCode, and says the model supports streaming, implicit and explicit prompt caching, client-side tool use, structured outputs, and batch inference. The AWS What's new page also says Amazon Ergo is not available in China. This review did not send a live API request.",
+          "The official Amazon Ergo pricing page, checked on December 2, 2026, lists Standard, Flex, and Batch at the same US-dollar rates per 1 million tokens. Global cross-region inference is $1.00 input, $3.00 output, $0.03 cache read, and $1.25 cache write with a 30-minute TTL. US cross-region inference is $1.10, $3.30, $0.033, and $1.375. The Bedrock model card's on-demand table matches those figures. The introduction, product page, and Hugging Face card lead with the Global $1 / $3 / $0.03 prices; the official introduction, the Bedrock model card, and the Hugging Face card say the model runs at over 400 output tokens per second on Amazon Bedrock, while the product page says it generates 400 output tokens per second.",
+          "The official introduction and Hugging Face card also describe Turbo mode: a limited preview that reaches 2,200 output tokens per second on Trainium3SR, with pricing to be announced later. This entry does not treat Turbo mode as generally available, and it does not invent a Turbo price."
+        ]
+      },
+      {
+        heading: "Open weights, license, and self-hosting",
+        paragraphs: [
+          "The official introduction says the weights are available under the Amazon Ergo Open-Weights License, free of charge, and that you may run, fine-tune, modify, and redistribute Ergo and build it into commercial products if you follow the acceptable use policy. The full license text adds an important limit: if you operate a Model-as-a-Service business and the aggregate gross revenue of you and your affiliates exceeds US$20,000,000 in any consecutive 12-month period, you need a separate written agreement with Amazon before offering the model or a customized version as part of that business. Internal use and using the model as a component of your own non-MaaS product are carved out of that clause. The Acceptable Use Policy is dated December 1, 2026. This is Amazon's own license, not Apache or MIT.",
+          "The official Hugging Face repository Amazon-FMR/Ergo hosts the MXFP4 weights (the page lists a 626 GB download size) and points to Amazon-FMR/Ergo-mxfp8 and Amazon-FMR/Ergo-bf16 for other precisions. That card says SGLang and vLLM support Ergo from day one, and that this release is text-only: it cannot read images, screenshots, or diagrams. It also says Ergo always reasons, which uses more output tokens on simple tasks. AWS says you can fine-tune the model on SageMaker AI. On Bedrock, Amazon describes zero data retention and zero operator access; if you fine-tune or self-host, the official pages say you are responsible for evaluating and safeguarding your own deployment."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Amazon Ergo?",
+        answer: "Amazon Ergo is Amazon's open-weights model for software engineering and agentic workflows. Amazon Frontier Model Research introduced it on December 1, 2026, and AWS said the same day that it is available on Amazon Bedrock as Amazon Ergo-1.0."
+      },
+      {
+        question: "When was Amazon Ergo released?",
+        answer: "The official introduction is dated December 1, 2026. AWS's What's new page, also dated December 1, 2026, said the model is now available on Amazon Bedrock. The official @awscloud introduction post was published at 19:51 UTC on December 1, 2026."
+      },
+      {
+        question: "Is Amazon Ergo the same as Amazon Ergo-1.0?",
+        answer: "Yes. Amazon Ergo is the product name used in the introduction and on the AWS product pages. The official Bedrock model card uses the name Amazon Ergo-1.0 and the model ID amazon.ergo-1.0. This glossary does not treat them as two different models, and it does not give Ergo-1.0 a separate page."
+      },
+      {
+        question: "What is Amazon Ergo's context window?",
+        answer: "The official introduction, Bedrock model card, product page, and Hugging Face model card all say Amazon Ergo has a one-million-token context window and a 128K-token maximum output. The Bedrock model card also writes that maximum as 131,072 tokens."
+      },
+      {
+        question: "How much does Amazon Ergo cost on Bedrock?",
+        answer: "The official pricing page we opened on December 2, 2026 lists $1.00 per 1M input tokens, $3.00 per 1M output tokens, $0.03 per 1M cache-read tokens, and $1.25 per 1M cache-write tokens (30-minute TTL) for Global cross-region inference. US cross-region inference is $1.10, $3.30, $0.033, and $1.375. Standard, Flex, and Batch are listed at those same rates. Turbo mode is a limited preview; official pages say its pricing will be announced later."
+      },
+      {
+        question: "Are the Amazon Ergo weights open source?",
+        answer: "The weights are available under the Amazon Ergo Open-Weights License, which is free of charge and allows running, fine-tuning, modification, redistribution, and commercial use if you follow the acceptable use policy. It is not an Apache or MIT license. If you operate a Model-as-a-Service business and you and your affiliates exceed US$20,000,000 in aggregate gross revenue in any consecutive 12-month period, the license requires a separate written agreement with Amazon before you offer the model or a customized version as part of that business. Official MXFP4 weights are in the Hugging Face repo Amazon-FMR/Ergo."
+      },
+      {
+        question: "What is Amazon Ergo's knowledge cutoff?",
+        answer: "Official Amazon pages do not currently agree. The Bedrock model card lists May 2026. The official Hugging Face model card lists June 2026. This entry records both dates and does not choose between them."
+      },
+      {
+        question: "How can I try Amazon Ergo?",
+        answer: "AWS points to Amazon Bedrock and to the product page at https://aws.amazon.com/products/ergo/. The official weights are on Hugging Face at https://huggingface.co/Amazon-FMR/Ergo. This review did not log in, send a live API request, or download the weights."
+      }
+    ],
+    furtherReading: [
+      { label: "Introducing Amazon Ergo (December 1, 2026)", url: "https://www.aboutamazon.com/amazon-ergo" },
+      { label: "AWS What's new: Amazon Ergo on Amazon Bedrock", url: "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/" },
+      { label: "Amazon Bedrock docs: Amazon Ergo-1.0 model card", url: "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html" },
+      { label: "AWS: Amazon Ergo product page", url: "https://aws.amazon.com/products/ergo/" },
+      { label: "AWS: Amazon Ergo pricing", url: "https://aws.amazon.com/products/ergo/pricing/" },
+      { label: "Amazon Ergo Open-Weights License", url: "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html" },
+      { label: "Hugging Face: Amazon-FMR/Ergo", url: "https://huggingface.co/Amazon-FMR/Ergo" },
+      { label: "AWS on X: Meet Amazon Ergo (December 1, 2026)", url: "https://x.com/awscloud/status/2127853202699661765" }
+    ]
   }
 ];
