@@ -4121,5 +4121,108 @@ export const slangs = [
       { label: "Hugging Face: Amazon-FMR/Ergo", url: "https://huggingface.co/Amazon-FMR/Ergo" },
       { label: "AWS on X: Meet Amazon Ergo (December 1, 2026)", url: "https://x.com/awscloud/status/2127853202699661765" }
     ]
+  },
+  {
+    word: "Gemini 4 Live",
+    definition: "Gemini 4 Live is Google's December 2, 2026 real-time audio model for live voice conversations on the Gemini Live API. The official announcement introduced it together with a sibling model, Gemini 4 Live Translate, which is Google's real-time speech-to-speech translation model. The documented Gemini API model IDs are gemini-4-live and gemini-4-live-translate.",
+    origin: "Google published the official blog post “Introducing Gemini 4 Live and Gemini 4 Live Translate,” dated December 2, 2026. The Gemini API release notes for December 2, 2026 list both model IDs. Official accounts posted the same day: @Google at 17:14 UTC, @GoogleAI at 17:15 UTC, and @GoogleAIStudio at 17:19 UTC. This is a vendor product name, not a term coined by the AI slang community. It is not the same as the existing glossary term GPT Live, which refers to ChatGPT's live voice mode.",
+    examples: [
+      "The Live API session used model gemini-4-live, not gemini-4-neon, because we needed a real-time voice agent rather than a text coding model.",
+      "For the call-translation prototype we switched the Live API model string to gemini-4-live-translate and kept instant voice replication as the default."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's December 2, 2026 announcement, the Gemini API release notes, the official gemini-4-live and gemini-4-live-translate model pages, the Gemini Developer API pricing page, the DeepMind Gemini 4 Audio model card, the DeepMind Live dialogue page, and official posts from @Google, @GoogleAI, and @GoogleAIStudio, on December 3, 2026. Latency figures, benchmark scores, and “industry-leading” or Pareto-frontier comparisons are vendor-cited results, not results from our own evaluation. Token prices, plan access, rate limits, and rollout status can change. We did not log into Google AI Studio, send a live Gemini Live API request, or open Vertex AI or Gemini Enterprise Agent Platform pricing. This entry records documented disagreements between the announcement, the API docs, and the DeepMind model card instead of choosing one version as settled.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    lastChecked: "2026-12-03",
+    dateModified: "2026-12-03",
+    plainEnglish: "Gemini 4 Live is Google's December 2, 2026 model for live voice conversations. Developers call it with the model ID gemini-4-live on the Gemini Live API. Google announced a sibling model the same day, Gemini 4 Live Translate (gemini-4-live-translate), for real-time speech translation. It is not Gemini 4 Neon, which is a text model for coding and analysis, and it is not GPT Live, the ChatGPT voice shorthand already in this glossary.",
+    relatedTerms: ["GPT Live", "Gemini 4 Neon", "Frontier Model", "Reasoning Model", "Computer Use", "Agentic", "Tool Calling", "Context Window"],
+    seoTitle: "What Is Gemini 4 Live? Google's Real-Time Audio Model",
+    seoDescription: "Gemini 4 Live explained: Google's December 2, 2026 real-time audio model (gemini-4-live), official Live API prices, and how it differs from Live Translate and Gemini 4 Neon.",
+    pageHeading: "What Is Gemini 4 Live?",
+    extraSections: [
+      {
+        heading: "What the official announcement and docs say",
+        paragraphs: [
+          "The December 2, 2026 announcement presents two Gemini Audio models. Gemini 4 Live is the real-time conversation model, with an optional high thinking level for multi-step work, custom voice replication, proactive video, and real-time visual responses in Search Live. Gemini 4 Live Translate is the real-time speech-to-speech translation model, described as covering more than 70 languages, starting translation in under two seconds, and adding automatic echo reduction. This glossary keeps them on one page, with the slug gemini-4-live, and does not give Live Translate a separate term page.",
+          "The official Gemini API model page for gemini-4-live says the same endpoint can run fast by default—omit thinking_level, or set it to MINIMAL—or use deeper background reasoning when thinking_level is LOW, MEDIUM, or HIGH. High-thinking mode requires NON_BLOCKING function declarations and server_content.interaction_status tracking; the same page says it does not support BLOCKING calls, function response scheduling, thinking_budget, or XHIGH. The announcement says Gemini 4 Live cuts time to first audio by over 3x compared with Gemini 3.8 Live, to 0.39 seconds, and cites a 79.6% Tau Voice v2 score, up from 65.1% on Gemini 3.8 Live. Those speed and benchmark figures are Google's results, not results we reproduced.",
+          "Both models add an extended library of more than 2,000 preset voices in Google AI Studio and the Gemini Live API. Custom voice replication for Gemini 4 Live is limited to Tier 3 Gemini API projects and, according to the announcement, includes verbal consent verification and safety guardrails. The API docs say designed voices are not supported on Gemini 4 Live, and that voices created with the Voices API are not supported on Gemini 4 Live Translate. Translate's default is instant voice replication, which the docs describe as matching the speaker's tone, pacing, and pitch; a preset voice is optional for a fixed output voice. Every audio stream, the announcement says, carries an imperceptible SynthID watermark. The DeepMind model card lists a January 2025 knowledge cutoff and notes general foundation-model limits, including hallucinations, plus possible slowness or timeouts."
+        ]
+      },
+      {
+        heading: "Model IDs, token limits, and where official pages disagree",
+        paragraphs: [
+          "The official model pages and the December 2, 2026 Gemini API release notes name the stable model codes gemini-4-live and gemini-4-live-translate. Gemini 4 Live is documented as a drop-in replacement for both gemini-3.8-live and gemini-3.8-live-extended-thinking on one endpoint. Gemini 4 Live Translate is documented as a drop-in upgrade from gemini-3.5-live-translate-preview. Inputs and outputs on the API model pages are: Gemini 4 Live accepts text, images, audio, and video, and returns text and audio; Gemini 4 Live Translate accepts speech audio and returns translated speech plus a text transcript. Context caching, batch, flex, and priority inference are listed as not supported on both model pages.",
+          "Official first-party pages disagree on token limits for Gemini 4 Live Translate. The Gemini API model page lists a 16,384-token input limit and a 32,768-token output limit. The DeepMind Gemini 4 Audio model card and the DeepMind Live dialogue page list a 128K-token input window and a 64K-token output limit for both models. For Gemini 4 Live itself, the figures are closer: the API model page lists 131,072 input tokens and 65,536 output tokens, which matches the model card's 128K / 64K wording. This entry records both sets of Translate limits and does not treat either as settled.",
+          "Language-coverage wording also differs slightly. The announcement and API docs say more than 70 languages. The API Translate model page also writes 4,900+ language pairs. The DeepMind Live dialogue page writes 2,000 language pairs. This entry keeps those formulations attached to the pages that use them."
+        ]
+      },
+      {
+        heading: "Availability and rollout",
+        paragraphs: [
+          "The December 2, 2026 announcement, and a same-day @GoogleAI post, describe a staged rollout. Gemini 4 Live is listed as available in Gemini Live in the Gemini app, in Search Live, and on intelligent eyewear that the post says is available for pre-order and on shelves December 10, 2026. For developers, the announcement says it is in preview in Antigravity, Google AI Studio, and the Gemini Live API. For enterprises, Gemini for business via API is described as coming soon. Search Live's real-time visual responses are described as rolling out globally over the coming weeks. Proactive video is described as available via a toggle in Google AI Studio and in preview in the Gemini Live API.",
+          "Gemini 4 Live Translate is listed as rolling out globally in the Google Translate app on Android and iOS, on intelligent eyewear launching initially in the U.S. and Korea, and in Google Meet speech translation for eligible Google AI subscribers. Developers can use it via the Gemini Live API and Google AI Studio. Gemini for business via API, and Google Meet speech translation for eligible Workspace subscribers, are described as coming soon.",
+          "Later official docs use stronger availability language than the announcement. The Gemini API model pages label both codes as Stable. The DeepMind Live dialogue page labels both as General Availability, and its distribution table already lists Gemini for business under Gemini 4 Live Translate. This entry records that difference and does not treat the announcement's “preview” and “coming soon” wording, or the docs' Stable/GA wording, as the only authoritative status. We did not log into the products to confirm what a given account can select today."
+        ]
+      },
+      {
+        heading: "Official Developer API prices, last checked December 3, 2026",
+        paragraphs: [
+          "The official Gemini 4 Live model page and the Gemini Developer API pricing page agree on paid-tier rates, in U.S. dollars per 1 million tokens: input is $0.75 for text, $3.00 or $0.005 per minute for audio, and $1.00 or $0.002 per minute for image or video; output, including thinking tokens, is $4.50 for text and $12.00 or $0.018 per minute for audio. The free tier is listed as free of charge for those input and output rows. Grounding with Google Search is listed as supported, with 5,000 free search requests per month shared across Gemini 3 and newer models, then $14 per 1,000 requests, subject to a daily cap of 1,500 requests per day. A single customer request may trigger more than one billed Search query. The release notes say token pricing matches Gemini 3.8 Live, with higher paid-tier rate limits; this review did not record a specific tokens-per-minute figure.",
+          "For Gemini 4 Live Translate, the official model page and the pricing page list paid-tier audio input at $3.50 or $0.0053 per minute, and audio output at $21.00 or $0.0315 per minute, with the free tier free of charge. A footnote on both pages says billing is based on audio token consumption at 25 tokens per second, for an effective price of about $0.0368 per minute. The release notes say token pricing matches Gemini 3.5 Live Translate, with higher Tier 2 and Tier 3 rate limits. The general pricing notes also say Google AI Studio usage is free of charge in all available regions, and that listed Developer API prices may differ from Gemini Enterprise Agent Platform prices. This review did not open the Agent Platform pricing page."
+        ]
+      },
+      {
+        heading: "How it differs from Gemini 4 Neon and GPT Live",
+        paragraphs: [
+          "Gemini 4 Neon, already in this glossary, is Google's November 18, 2026 Gemini 4 model for complex coding, analytical reasoning, and production-style workflows, with the API ID gemini-4-neon. Gemini 4 Live is a Live API audio model. The two share a Gemini 4 family name, but they are not interchangeable model IDs, and this page does not treat Live as a voice mode of Neon. The DeepMind model card says Gemini 4 Audio is primarily based on Gemini 3 Pro, with extended capabilities from Gemini 4 Hydrogen; that is a vendor description of lineage, not evidence that Live behaves like Hydrogen or Neon on your tasks.",
+          "GPT Live, also already in this glossary, is a shorthand for ChatGPT's live, full-duplex voice mode. Gemini 4 Live is Google's product name for a different vendor's real-time audio models. This entry does not treat the two as synonyms."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini 4 Live?",
+        answer: "Gemini 4 Live is Google's December 2, 2026 real-time audio model for live voice conversations. The official Gemini API model ID is gemini-4-live. Google announced it together with Gemini 4 Live Translate, a sibling speech-to-speech translation model with the ID gemini-4-live-translate."
+      },
+      {
+        question: "When was Gemini 4 Live released?",
+        answer: "The official Google blog post is dated December 2, 2026. The Gemini API release notes list both models on December 2, 2026. Official @Google, @GoogleAI, and @GoogleAIStudio posts went out around 17:14–17:19 UTC that day (09:14–09:19 a.m. Pacific Time on December 2, or 1:14–1:19 a.m. Beijing time on December 3)."
+      },
+      {
+        question: "Is Gemini 4 Live the same as Gemini 4 Live Translate?",
+        answer: "No. They were announced together and share the Gemini Audio family, but they have different model IDs and jobs. Gemini 4 Live (gemini-4-live) is the live conversation model, with optional thinking levels, tools, and proactive video. Gemini 4 Live Translate (gemini-4-live-translate) is the real-time speech-to-speech translation model. This glossary covers both on the Gemini 4 Live page and does not give Live Translate a separate URL."
+      },
+      {
+        question: "Is Gemini 4 Live the same as Gemini 4 Neon or GPT Live?",
+        answer: "No. Gemini 4 Neon is a Gemini 4 text model for coding and analysis, with the ID gemini-4-neon. GPT Live is this site's shorthand for ChatGPT's live voice mode. Gemini 4 Live is Google's Live API audio model."
+      },
+      {
+        question: "What is Gemini 4 Live's context window?",
+        answer: "For Gemini 4 Live, the official API model page lists a 131,072-token input limit and a 65,536-token output limit, which matches the DeepMind model card's 128K / 64K wording. For Gemini 4 Live Translate, official pages disagree: the API model page lists 16,384 input tokens and 32,768 output tokens, while the DeepMind model card and Live dialogue page list 128K input and 64K output. This entry records both and does not pick one."
+      },
+      {
+        question: "How much does Gemini 4 Live cost?",
+        answer: "On the official Gemini Developer API pricing page we opened on December 3, 2026, paid-tier Gemini 4 Live rates per 1 million tokens are $0.75 text input, $3.00 or $0.005 per minute audio input, $1.00 or $0.002 per minute image or video input, $4.50 text output, and $12.00 or $0.018 per minute audio output. Gemini 4 Live Translate is listed at $3.50 or $0.0053 per minute audio input and $21.00 or $0.0315 per minute audio output, with a footnote of about $0.0368 per minute at 25 audio tokens per second. Free-tier input and output for both models are listed as free of charge. These are list prices and can change; we did not open Vertex or Agent Platform pricing."
+      },
+      {
+        question: "Is Gemini 4 Live generally available, or still in preview?",
+        answer: "Official pages do not use one word consistently. The December 2, 2026 announcement and @GoogleAI say developer access to Gemini 4 Live is in preview in Antigravity, Google AI Studio, and the Gemini Live API, and that Gemini for business is coming soon. The official API model pages label both model codes Stable, and the DeepMind Live dialogue page labels both General Availability. This entry records those wordings and does not treat one as a final status check."
+      }
+    ],
+    furtherReading: [
+      { label: "Introducing Gemini 4 Live and Gemini 4 Live Translate (December 2, 2026)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" },
+      { label: "Gemini API docs: Gemini 4 Live (gemini-4-live)", url: "https://ai.google.dev/gemini-api/docs/models/gemini-4-live" },
+      { label: "Gemini API docs: Gemini 4 Live Translate (gemini-4-live-translate)", url: "https://aistudio.google.com/docs/models/gemini-4-live-translate" },
+      { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
+      { label: "Gemini API release notes (December 2, 2026)", url: "https://ai.google.dev/gemini-api/docs/changelog" },
+      { label: "Google DeepMind: Gemini 4 Audio model card", url: "https://deepmind.google/models/model-cards/gemini-4-audio/" },
+      { label: "Google DeepMind: Gemini Audio – Live dialogue", url: "https://deepmind.google/models/gemini-audio/live-dialogue/" },
+      { label: "Google on X: Introducing Gemini 4 Live and Gemini 4 Live Translate (December 2, 2026)", url: "https://x.com/Google/status/2128176089730257358" },
+      { label: "Google AI on X: Introducing Gemini 4 Live and Gemini 4 Live Translate (December 2, 2026)", url: "https://x.com/GoogleAI/status/2128176360392663172" },
+      { label: "Google AI Studio on X: introducing two new models in the Gemini Audio family (December 2, 2026)", url: "https://x.com/GoogleAIStudio/status/2128177324956721495" }
+    ]
   }
 ];
