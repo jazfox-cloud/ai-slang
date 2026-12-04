@@ -4224,5 +4224,99 @@ export const slangs = [
       { label: "Google AI on X: Introducing Gemini 4 Live and Gemini 4 Live Translate (December 2, 2026)", url: "https://x.com/GoogleAI/status/2128176360392663172" },
       { label: "Google AI Studio on X: introducing two new models in the Gemini Audio family (December 2, 2026)", url: "https://x.com/GoogleAIStudio/status/2128177324956721495" }
     ]
+  },
+  {
+    word: "MiniMax M4",
+    definition: "MiniMax M4 is MiniMax's flagship natively multimodal Mixture-of-Experts model. Official docs give it 2.74 trillion total parameters, 66 billion active parameters per token, a 1-million-token context window, and the API model ID MiniMax-M4. MiniMax describes it as an open-weight flagship, but the same official pages say the weights will follow after safety evaluations and are not published yet.",
+    origin: "MiniMax published the official research post “MiniMax M4: The Intelligence Frontier Under Compute Constraints.” The research blog index and the investor-relations New Releases page date that post December 4, 2026. The MiniMax platform model release notes list MiniMax M4 under December 3, 2026, and MiniMax Code changelog v3.1.22, also dated December 3, 2026, says M4 debuts in MiniMax Code. The official account @MiniMax_AI posted the introduction at 15:15 UTC on December 3, 2026. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "The agent call used model MiniMax-M4 with reasoning_effort set to max, because MiniMax M4 rejects any attempt to disable thinking.",
+      "We can call MiniMax M4 from the official API today, but we are still waiting for the promised open weights rather than expecting a Hugging Face checkpoint this week."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against MiniMax's official research post, the research blog index, the investor-relations New Releases page, the platform model release notes, the official pricing page, the API overview, the models intro, the model invocation guide, the OpenAI-compatible API docs, the tool-use guide, the MiniMax Code changelog, the MiniMax-M4 GitHub README, a HEAD check of the linked technical-report PDF, the Hugging Face MiniMaxAI model list, and the official @MiniMax_AI announcement post, on December 4, 2026. Throughput comparisons, benchmark scores, “intelligence frontier” language, Showcase demos, and the “100 TPS” claim are vendor-cited results, not results from our own evaluation. Token prices, plan promotions, rate limits, and weight-release timing can change. We did not log into the MiniMax API, M Plan, or MiniMax Code, send a live API request, or parse the technical-report PDF page by page. This entry records the December 3 versus December 4 dating difference, and the “open-weight” wording versus weights not yet released, instead of choosing one version as settled.",
+    sourceUrl: "https://www.minimax.io/blog/m4",
+    lastChecked: "2026-12-04",
+    dateModified: "2026-12-04",
+    plainEnglish: "MiniMax M4 is MiniMax's new flagship model. Developers call it with the model ID MiniMax-M4. Official docs say it has 2.74 trillion total parameters, 66 billion active parameters per token, and a one-million-token context window. The API is listed as available now. MiniMax says open weights will come after safety reviews, but those weights were not up on the official pages we opened on December 4, 2026.",
+    relatedTerms: ["Open-Weight AI", "Mixture of Experts (MoE)", "Frontier Model", "Reasoning Model", "Computer Use", "Agentic", "Tool Calling", "Context Window"],
+    seoTitle: "What Is MiniMax M4? MiniMax's 2.74T Flagship Model",
+    seoDescription: "MiniMax M4 explained: the official MiniMax-M4 API ID, 1M-token context, $0.80 / $3.10 list prices last checked December 4, 2026, and the current status of the promised open weights.",
+    pageHeading: "What Is MiniMax M4?",
+    extraSections: [
+      {
+        heading: "What the official announcement and docs say",
+        paragraphs: [
+          "The official research post introduces MiniMax M4 as MiniMax's most intelligent model to date, natively multimodal, with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window. The same post describes a new sparse-attention design, MSA2 (MiniMax Sparse Attention 2), on all 68 attention layers, plus a companion system called MFlashKV that can offload most of the KV cache to SSDs. Those architecture details are MiniMax's description of its own system, not measurements we reproduced.",
+          "Official docs say M4 is available on the MiniMax API, M Plan, and MiniMax Code. The documented model ID is MiniMax-M4. The recommended path is the Anthropic-compatible endpoint at https://api.minimax.io/anthropic; an OpenAI-compatible endpoint is also documented at https://api.minimax.io/v1. The OpenAI-compatible Chat Completions docs say the model accepts text, image (image_url), and video (video_url) inputs. Thinking is on by default and cannot be turned off: sending thinking type disabled, or setting effort or reasoning_effort to none, is documented to return HTTP 400 with the message that MiniMax-M4 requires adaptive thinking. Effort levels are low, medium, high, xhigh, and max, and both the Anthropic-compatible and OpenAI-compatible guides say the default is max when the field is omitted.",
+          "The official post and README also describe training and evaluation claims, including reinforcement-learning scale, a Posttrain Bench v1.2 score of 38.2, and throughput comparisons that cite Huawei 950DT hardware and, in the blog, Kimi K3.1 results attributed to SemiAnalysis. The research post further includes a Showcase gallery in which MiniMax describes from-scratch software, games, short films, and 3D work. Those figures and demos are vendor-cited. This glossary does not treat them as independent test results."
+        ]
+      },
+      {
+        heading: "Model ID, context window, and official prices",
+        paragraphs: [
+          "The official pricing page, API overview, models intro, and invocation guide all use the model ID MiniMax-M4. The documented context window is 1,000,000 tokens. The API overview states that this maximum is the total of input and output tokens, not an input-only window. This review did not find a separately documented knowledge cutoff on the pages it opened, so this entry does not invent one.",
+          "On the official pricing page we opened on December 4, 2026, MiniMax-M4 list prices in U.S. dollars per 1 million tokens are $0.80 for input, $3.10 for output, and $0.05 for prompt-cache reads. Those three figures match the official research post. The official @MiniMax_AI announcement rounds the input and output prices to $0.8 and $3.1 and adds a “100 TPS” claim; this entry keeps the two-decimal prices from the pricing page and treats 100 TPS as vendor wording, not a measured service-level figure. Prices, promotions, and rate limits can change. The research post also mentions M Plan and a limited-time MiniMax Code bonus; this review did not open the live billing screens for those plans."
+        ]
+      },
+      {
+        heading: "Release dating and the status of the open weights",
+        paragraphs: [
+          "Official first-party pages do not all use the same calendar date. The research blog index and the investor-relations New Releases page date the announcement December 4, 2026. The platform model release notes list MiniMax M4 under December 3, 2026, and MiniMax Code changelog v3.1.22, dated December 3, 2026, says M4 debuts in MiniMax Code. The official @MiniMax_AI post was created at 15:15:47 UTC on December 3, 2026, which is 7:15 a.m. Pacific Time on December 3 and 11:15 p.m. Beijing time on December 3. This entry records those dates and does not pick one as the only release day.",
+          "Platform docs call MiniMax M4 a natively multimodal open-weight flagship, but the weights were not available on the pages we opened. The research post says MiniMax will continue to open-source the weights after internal and third-party safety evaluations, and that it hopes to finish that within the next few weeks. The GitHub README states, “We will release the weights soon.” The invocation guide says the model is available on the API, M Plan, and MiniMax Code, “with model weights to follow.” The official announcement post ends with “Open weights to follow.” The MiniMaxAI model list on Hugging Face, as opened in this review, did not include MiniMax-M4. This entry does not treat the weights as already downloadable.",
+          "The official research post also says that some cybersecurity capabilities were attenuated in the publicly released general-purpose version, and that MiniMax will offer a dedicated Cyber edition to compliant security research institutions. That Cyber edition is mentioned here for completeness. This glossary does not give it a separate term page, and this review did not verify who can access it."
+        ]
+      },
+      {
+        heading: "How it differs from Amazon Ergo and Step 5",
+        paragraphs: [
+          "Amazon Ergo and Step 5, already in this glossary, are other recent flagship models from other vendors. MiniMax M4 is MiniMax's own model, with the distinct API ID MiniMax-M4. This page does not treat those names as synonyms or as drop-in replacements for one another. Open-Weight AI and Mixture of Experts (MoE), also already in this glossary, are category terms that describe claims MiniMax makes about M4; they are not the product itself."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is MiniMax M4?",
+        answer: "MiniMax M4 is MiniMax's flagship natively multimodal Mixture-of-Experts model. The official API model ID is MiniMax-M4. Official docs describe 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window."
+      },
+      {
+        question: "When was MiniMax M4 released?",
+        answer: "Official pages do not all use one calendar date. The research blog index and MiniMax's investor-relations New Releases page date the announcement December 4, 2026. The platform model release notes and MiniMax Code changelog v3.1.22 use December 3, 2026. The official @MiniMax_AI introduction post was created at 15:15 UTC on December 3, 2026 (7:15 a.m. Pacific Time, or 11:15 p.m. Beijing time, still on December 3). This entry records all of those dates."
+      },
+      {
+        question: "What is MiniMax M4's context window?",
+        answer: "Official API docs list a 1,000,000-token context window for MiniMax-M4. The API overview says that maximum is the total number of input and output tokens combined."
+      },
+      {
+        question: "How much does MiniMax M4 cost?",
+        answer: "On the official MiniMax pricing page we opened on December 4, 2026, MiniMax-M4 list prices per 1 million tokens are $0.80 for input, $3.10 for output, and $0.05 for prompt-cache reads. Those figures match the official research post. They are list prices and can change. We did not open M Plan or MiniMax Code billing screens."
+      },
+      {
+        question: "Are MiniMax M4's weights open yet?",
+        answer: "Not on the official pages we opened on December 4, 2026. MiniMax's research post, GitHub README, invocation guide, and official X announcement all say the weights will follow, after safety evaluations, and the company hopes to complete that in the coming weeks. Platform docs still call M4 an open-weight flagship. This entry records that wording and does not treat the weights as already available to download."
+      },
+      {
+        question: "Can I turn off thinking on MiniMax M4?",
+        answer: "Official docs say no. Thinking is on by default for MiniMax-M4. Setting thinking to disabled, or setting effort or reasoning_effort to none, is documented to return HTTP 400 because the model requires adaptive thinking. You can lower the effort level (low, medium, high, xhigh, or max; default max) to use less thinking, but you cannot disable it."
+      },
+      {
+        question: "Is MiniMax M4 the same as Amazon Ergo or Step 5?",
+        answer: "No. Amazon Ergo and Step 5 are other vendors' recent flagship models already in this glossary. MiniMax M4 is MiniMax's model, with the API ID MiniMax-M4."
+      }
+    ],
+    furtherReading: [
+      { label: "MiniMax M4: The Intelligence Frontier Under Compute Constraints (official research post)", url: "https://www.minimax.io/blog/m4" },
+      { label: "MiniMax API pricing overview", url: "https://platform.minimax.io/docs/pricing/overview" },
+      { label: "MiniMax docs: Model invocation (MiniMax-M4)", url: "https://platform.minimax.io/docs/guides/text-generation" },
+      { label: "MiniMax API overview", url: "https://platform.minimax.io/docs/api-reference/api-overview" },
+      { label: "MiniMax docs: OpenAI-compatible API", url: "https://platform.minimax.io/docs/api-reference/text-openai-api" },
+      { label: "MiniMax docs: Tool use and interleaved thinking", url: "https://platform.minimax.io/docs/guides/text-m3-function-call" },
+      { label: "MiniMax platform model release notes", url: "https://platform.minimax.io/docs/release-notes/models" },
+      { label: "MiniMax Code changelog (v3.1.22, December 3, 2026)", url: "https://code.minimax.io/docs/changelog" },
+      { label: "MiniMax-AI/MiniMax-M4 on GitHub", url: "https://github.com/MiniMax-AI/MiniMax-M4" },
+      { label: "MiniMax on X: Introducing MiniMax M4 (December 3, 2026, 15:15 UTC)", url: "https://x.com/MiniMax_AI/status/2128508504067436763" }
+    ]
   }
 ];
