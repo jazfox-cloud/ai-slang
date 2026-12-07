@@ -4318,5 +4318,98 @@ export const slangs = [
       { label: "MiniMax-AI/MiniMax-M4 on GitHub", url: "https://github.com/MiniMax-AI/MiniMax-M4" },
       { label: "MiniMax on X: Introducing MiniMax M4 (December 3, 2026, 15:15 UTC)", url: "https://x.com/MiniMax_AI/status/2128508504067436763" }
     ]
+  },
+  {
+    word: "Qwen4-35B-A3B",
+    definition: "Qwen4-35B-A3B is the open-weight model in Alibaba's Qwen 4 series. Official pages give it the API ID qwen4-35b-a3b, a one-million-token context window, and an Apache-2.0 checkpoint on Hugging Face. It is a natively multimodal Mixture-of-Experts model (text, image, and video in; text out). Official first-party pages do not all use the same parameter totals, so this entry records those figures together rather than picking one official size.",
+    origin: "The Hugging Face blog post “Welcome Qwen 4: Cutting-edge intelligence on-device” is dated December 4, 2026, and introduces Qwen4-35B-A3B from the Alibaba Qwen Team. The official Hugging Face model API lists lastModified as 04:11:15 UTC on December 4, 2026 (8:11 p.m. Pacific Time on December 3, or 12:11 p.m. Beijing time on December 4). An official AlibabaCloud-Official GitHub discussion, also dated December 4, 2026, says the model is open-weight under Apache 2.0. Qwen Cloud's model page and docs say only that it was released in December 2026. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "The OpenAI-compatible call used model qwen4-35b-a3b with enable_thinking set to false, which the Qwen4 README treats as the same as reasoning_effort off.",
+      "We downloaded the official Apache-2.0 Qwen4-35B-A3B weights for local serving, and used the managed qwen4-35b-a3b API when we did not want to host the model ourselves."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the official Hugging Face Qwen 4 blog, the Qwen/Qwen4-35B-A3B model card and raw README, the public Hugging Face model API, the official AlibabaCloud-Official GitHub discussion, the Qwen Cloud model page, the Qwen Cloud model docs (including regional price tabs), the Qwen Cloud list-price catalog for the Qwen4-Max contrast, and the Alibaba Group Qwen4-Max announcement, on December 7, 2026. Benchmark scores, size comparisons, “punches way above its size,” and “runs on a single GPU when quantized” are vendor or host-page claims, not results from our own evaluation. Token prices, promotions, and rate limits can change and already differ by region. We did not log into Qwen Cloud or Model Studio, send a live API request, download or run the weights, or open the ModelScope page body. The qwen.ai Qwen4-Max blog URL did not return a usable article body in this review. This entry records the official parameter-count differences and the International versus other regional list prices instead of choosing one version as settled.",
+    sourceUrl: "https://huggingface.co/blog/qwen4",
+    lastChecked: "2026-12-07",
+    dateModified: "2026-12-07",
+    plainEnglish: "Qwen4-35B-A3B is the open-weight model in the Qwen 4 family. Developers can download the official Apache-2.0 checkpoint or call the managed API with the model ID qwen4-35b-a3b. Official docs give it a one-million-token context window and native text, image, and video input. Official pages do not all quote the same parameter totals, and Qwen Cloud list prices differ by region. This is not the same product as Qwen4-Max, the earlier API flagship in the same series.",
+    relatedTerms: ["Open-Weight AI", "Mixture of Experts (MoE)", "Frontier Model", "Reasoning Model", "Agentic", "Tool Calling", "Context Window"],
+    seoTitle: "What Is Qwen4-35B-A3B? Qwen 4's Open-Weight Model",
+    seoDescription: "Qwen4-35B-A3B explained: the official qwen4-35b-a3b API ID, Apache-2.0 weights, 1M-token context, and Qwen Cloud International list prices last checked December 7, 2026.",
+    pageHeading: "What Is Qwen4-35B-A3B?",
+    extraSections: [
+      {
+        heading: "What the official announcement and docs say",
+        paragraphs: [
+          "The official Hugging Face blog dated December 4, 2026 introduces Qwen4-35B-A3B as a natively multimodal Mixture-of-Experts model with a 1-million-token context window, released under Apache-2.0. The same post describes a hybrid of Gated DeltaNet and Qwen Sparse Attention, 256 routed experts, and a large per-layer n-gram embedding table. Those architecture details are the vendor and host-page description of the system, not measurements we reproduced.",
+          "Official docs and the README say the managed API model ID is qwen4-35b-a3b. A documented OpenAI-compatible endpoint is https://ap-southeast-1.maas.qwencloudapi.com/compatible-mode/v1. The model card says the official Qwen API service is provided by Qwen Cloud and that the hosted model includes production features such as official built-in tools. Qwen Cloud lists cache, function calling, prefix completion, structured output, and web search among supported features. This review did not log in or send a live API request, so it does not treat those features as independently tested.",
+          "Unlike MiniMax M4, official Qwen4 docs say thinking can be turned off. The README says the default is reasoning_effort high with preserve_thinking enabled. Supported effort levels are xhigh, high, low, and off. Setting enable_thinking to false is documented as equivalent to reasoning_effort off. The model may still skip thinking on a task it judges simple enough, even when effort is not set to off. The blog and README also describe vendor benchmark charts and recommended sampling settings; this glossary does not treat those scores or defaults as our test results."
+        ]
+      },
+      {
+        heading: "Parameter counts, context window, and official prices",
+        paragraphs: [
+          "Official first-party pages do not all use the same parameter figures. The Hugging Face blog describes about 35 billion main parameters, about 3.8 billion active parameters per token, and about 20.5 billion per-layer n-gram embedding parameters, for a total of about 56 billion. The official README says “35B with 3B activated, plus 20B n-gram embedding and 2B MTP.” The Qwen Cloud model page and docs say 35 billion total parameters, with approximately 3 billion activated per step. The official GitHub discussion says “35B total, 3B activated” and does not mention the embedding or MTP additions. The Hugging Face model-card meta description says “57B parameters,” which matches 35 plus 20 plus 2 in the README, but not the blog’s “about 56B total.” This entry records those wordings and does not pick one official total.",
+          "The README documents a native context length of 1,048,576 tokens. Qwen Cloud’s model page and docs list a 1,000,000-token context window, with maximum input 991K and maximum output 128K in non-thinking mode, and maximum input 983K, maximum output 256K, and maximum reasoning 256K in thinking mode. The docs state that input and output cannot both reach their maximum lengths in the same request.",
+          "On the official Qwen Cloud model page, and on the Singapore tab of the official model docs under Deployment scope International, list prices in U.S. dollars per 1 million tokens on December 7, 2026 were $0.06 for input, $0.36 for output, $0.003 for input cache hits, $0.075 for 5-minute explicit cache creation, $0.12 for 1-hour explicit cache creation, and $0.003 for explicit cache reads. Those International figures are the ones this entry quotes. Official docs also show different list prices in other regions; the China North 2 (Beijing) table this review opened lists $0.057 input and $0.339 output, with different explicit-cache-creation rates. The docs say these are original prices, excluding limited-time promotions, and that batch calls are billed at half price. Prices, promotions, and rate limits can change, and they already differ by region and deployment scope."
+        ]
+      },
+      {
+        heading: "Release dating and the status of the open weights",
+        paragraphs: [
+          "The Hugging Face blog is dated December 4, 2026, and the official AlibabaCloud-Official GitHub discussion uses the same calendar date. The public Hugging Face model API reports lastModified as 04:11:15 UTC on December 4, 2026, which is 8:11 p.m. Pacific Time on December 3 and 12:11 p.m. Beijing time on December 4. Qwen Cloud’s model page and docs say only that the model was released in December 2026. This entry records those dates and does not treat “December 2026” as a more precise day than the pages that give one.",
+          "The official weights are published. The Hugging Face repo is public and not gated, the card lists the Apache-2.0 license, and the model API lists sharded safetensors weight files in the official tree. The official discussion also points to a ModelScope copy; this review did not open that page, so it does not describe the ModelScope files. This is different from MiniMax M4, where official pages still said the weights would follow."
+        ]
+      },
+      {
+        heading: "How it differs from Qwen4-Max, MiniMax M4, Amazon Ergo, and Step 5",
+        paragraphs: [
+          "Qwen4-Max is the API flagship of the same Qwen 4 series, announced in an official Alibaba Group release dated November 16, 2026. Official Qwen Cloud list prices for qwen4-max, International scope, were $1.50 input and $4.50 output per 1 million tokens on the catalog this review opened on December 7, 2026. Qwen4-Max is not this model, and this glossary does not give it a separate page in this update. Mentions of Qwen 4 in search queries often refer to the family; this page is specifically about the December 2026 open-weight Qwen4-35B-A3B release.",
+          "MiniMax M4, Amazon Ergo, and Step 5, already in this glossary, are other vendors' recent flagship or open-weight models. Qwen4-35B-A3B is Qwen's model, with the distinct API ID qwen4-35b-a3b. This page does not treat those names as synonyms or as drop-in replacements for one another. Open-Weight AI and Mixture of Experts (MoE), also already in this glossary, are category terms; they are not the product itself."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Qwen4-35B-A3B?",
+        answer: "Qwen4-35B-A3B is the open-weight model in Alibaba's Qwen 4 series. The official API model ID is qwen4-35b-a3b. Official docs describe a natively multimodal Mixture-of-Experts model with a one-million-token context window. Official pages do not all use the same parameter totals, which this entry records rather than collapsing."
+      },
+      {
+        question: "When was Qwen4-35B-A3B released?",
+        answer: "The official Hugging Face blog and the official AlibabaCloud-Official GitHub discussion are dated December 4, 2026. The Hugging Face model API reports lastModified as 04:11:15 UTC on December 4, 2026 (8:11 p.m. Pacific Time on December 3, or 12:11 p.m. Beijing time on December 4). Qwen Cloud pages say only December 2026. This entry records all of those datings."
+      },
+      {
+        question: "What is Qwen4-35B-A3B's context window?",
+        answer: "The official README documents a native context length of 1,048,576 tokens. Qwen Cloud docs list a 1,000,000-token context window, with smaller documented maximum input and output lengths in thinking and non-thinking modes, and they state that input and output cannot both reach their maximums in the same request."
+      },
+      {
+        question: "How much does Qwen4-35B-A3B cost?",
+        answer: "On the official Qwen Cloud model page and the Singapore / International docs table we opened on December 7, 2026, list prices per 1 million tokens were $0.06 for input and $0.36 for output, with documented cache rates of $0.003 for cache hits, $0.075 for 5-minute explicit cache creation, and $0.12 for 1-hour explicit cache creation. Official docs also list different prices in other regions. These are list prices, they can change, and they already differ by region. We did not log into billing screens or apply promotional discounts."
+      },
+      {
+        question: "Are Qwen4-35B-A3B's weights open?",
+        answer: "Yes, on the official pages we opened on December 7, 2026. The Hugging Face repository is public, lists an Apache-2.0 license, and includes the official sharded weight files. This is the open-weight Qwen 4 model, not the earlier Qwen4-Max API flagship."
+      },
+      {
+        question: "Can I turn off thinking on Qwen4-35B-A3B?",
+        answer: "Official docs say yes. The README lists reasoning_effort values of xhigh, high, low, and off, with high as the default. Setting enable_thinking to false is documented as equivalent to reasoning_effort off."
+      },
+      {
+        question: "Is Qwen4-35B-A3B the same as Qwen4-Max, MiniMax M4, Amazon Ergo, or Step 5?",
+        answer: "No. Qwen4-Max is the earlier API flagship in the same Qwen 4 series, not this open-weight checkpoint. MiniMax M4, Amazon Ergo, and Step 5 are other vendors' models already in this glossary. The official API ID for this model is qwen4-35b-a3b."
+      }
+    ],
+    furtherReading: [
+      { label: "Welcome Qwen 4: Cutting-edge intelligence on-device (Hugging Face blog, December 4, 2026)", url: "https://huggingface.co/blog/qwen4" },
+      { label: "Qwen/Qwen4-35B-A3B on Hugging Face", url: "https://huggingface.co/Qwen/Qwen4-35B-A3B" },
+      { label: "Qwen4-35B-A3B official README", url: "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md" },
+      { label: "Official discussion: Qwen4-35B-A3B is open-weight under Apache 2.0 (December 4, 2026)", url: "https://github.com/AlibabaCloud-Official/Qwen4/discussions/2" },
+      { label: "Qwen Cloud: Qwen4-35B-A3B model page", url: "https://www.qwencloud.com/models/qwen4-35b-a3b" },
+      { label: "Qwen Cloud docs: qwen4-35b-a3b", url: "https://docs.qwencloud.com/models/qwen4-35b-a3b" },
+      { label: "Qwen Cloud model pricing catalog", url: "https://docs.qwencloud.com/developer-guides/getting-started/model-prices" },
+      { label: "Alibaba Group: Alibaba Unveils Qwen4-Max (November 16, 2026)", url: "https://www.alibabagroup.com/en-US/document-2060139246777270272" }
+    ]
   }
 ];
