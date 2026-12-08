@@ -4411,5 +4411,86 @@ export const slangs = [
       { label: "Qwen Cloud model pricing catalog", url: "https://docs.qwencloud.com/developer-guides/getting-started/model-prices" },
       { label: "Alibaba Group: Alibaba Unveils Qwen4-Max (November 16, 2026)", url: "https://www.alibabagroup.com/en-US/document-2060139246777270272" }
     ]
+  },
+  {
+    word: "Slopaganda",
+    definition: "Oxford University Press defines slopaganda as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media.” It is a blend of slop, meaning low-quality material produced by AI, and propaganda, meaning information spread in a biased or misleading way to promote a cause or point of view, often a political agenda.",
+    origin: "Oxford University Press named slopaganda the Oxford Word of the Year 2026 in a press release dated 1 December 2026. Oxford says the earliest evidence its experts found is from the 1920s, when slop was a synonym for unappetizing mush and slopaganda was shorthand for something poorly made or lacking thoughtfulness. In the AI sense, Oxford says three academic researchers used the term at the end of 2025 to explore generative AI creating and distributing political messaging, and that Oxford has seen that use on X from as early as 2024. This glossary records Oxford’s account of the word’s history; it does not independently date the 1920s or 2024 uses.",
+    examples: [
+      "The feed filled up with slopaganda: cheap AI images built to stir a political reaction, not to report anything.",
+      "Oxford named slopaganda its Word of the Year 2026, defining it as low-quality propaganda produced using generative AI and spread online."
+    ],
+    aiGrade: 5,
+    trend: "NEW",
+    sourceType: "community",
+    sourceNote: "Verified on December 8, 2026 (Beijing time) against the Oxford University Press press release “Slopaganda is the Oxford Word of the Year 2026” (1 December 2026), the Oxford Word of the Year 2026 page, and the Oxford Word of the Year 2026 press kit. BBC News independently reported the same winner and quoted the same definition. The 1,300% relative-frequency increase is Oxford’s lexical-data claim, not a measurement by this site. Oxford’s contrast with deepfakes and fake news, and its example of absurd AI images, are attributed to Casper Grathwohl, President of Oxford Languages. This entry does not treat the word as proof that a given post was AI-generated or that it was propaganda.",
+    sourceUrl: "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+    lastChecked: "2026-12-08",
+    dateModified: "2026-12-08",
+    plainEnglish: "Slopaganda is low-quality propaganda made with generative AI and pushed out online, especially on social media. Oxford University Press chose it as its Word of the Year for 2026. It is narrower than slop: slop is the broad label for low-quality AI content, while slopaganda is the slice of that content used to influence opinions.",
+    relatedTerms: ["Slop", "Workslop", "Slopsquatting", "AI Content Disclosure"],
+    seoTitle: "What Is Slopaganda? Oxford Word of the Year 2026",
+    seoDescription: "Slopaganda meaning: Oxford’s 2026 Word of the Year for low-quality propaganda made with generative AI and spread online, especially on social media.",
+    pageHeading: "What Is Slopaganda?",
+    extraSections: [
+      {
+        heading: "Oxford’s definition",
+        paragraphs: [
+          "Oxford University Press defines slopaganda as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media.” The Oxford Word of the Year 2026 page gives the same wording and marks the word as a noun.",
+          "Oxford describes the word as a blend of two nouns. Slop is low-quality material produced by AI. Propaganda is information disseminated in a biased or misleading way in order to promote a particular cause or point of view, often a political agenda. In its modern sense, Oxford says, slopaganda refers to propaganda amplified by AI, so the content can be automated and distributed."
+        ]
+      },
+      {
+        heading: "How Oxford dated the word",
+        paragraphs: [
+          "Oxford says the earliest evidence its experts found for slopaganda comes from the 1920s. At that time slop meant unappetizing mush, literally or figuratively, and slopaganda was shorthand for something poorly made or lacking thoughtfulness and analysis.",
+          "Oxford says the AI-specific sense is later. At the end of 2025, three academic researchers used the term to explore what happens when generative AI is used to create and distribute political messaging. Oxford also says it has seen use of the term in this context on X from as early as 2024. The shortlist of four words — doomerism, microdrama, post-literate, and slopaganda — was published on 17 November 2026. The winner was announced on 1 December 2026, after Oxford’s analysis of its lexical data, a public vote, and the sentiment of public commentary."
+        ]
+      },
+      {
+        heading: "Why Oxford picked it",
+        paragraphs: [
+          "Oxford says use of slopaganda reflects growing concern about AI shaping influence, and that its usage increased by 1,300% in relative frequency compared with the previous year. That percentage is Oxford’s claim about its own lexical data. This glossary does not reproduce or independently check that count.",
+          "Casper Grathwohl, President of Oxford Languages, said the word captures concerns about AI being used to create emotionally persuasive content at a speed and scale not seen before. He contrasted it with traditional deepfakes and fake news meant to deceive with lies: slopaganda, he said, often depicts absurd images that elicit deep-rooted reactions meant to influence underlying views. His example was Canada geese with human hands toting machine guns marching on Lake Ontario. That is Oxford’s illustration, not a case this site investigated.",
+          "Oxford also places the word after its 2016 Word of the Year, post-truth, and alongside brain rot (2024) and rage bait (2025). Those comparisons are Oxford’s framing of a longer story about digital attention and influence."
+        ]
+      },
+      {
+        heading: "Slopaganda versus Slop, Workslop, and Slopsquatting",
+        paragraphs: [
+          "Slop, already in this glossary, is the broad label for low-quality digital content produced at scale, especially with generative AI, and published with little care for accuracy, usefulness, or originality. Slopaganda is narrower. It adds a propaganda purpose: the low-quality AI material is spread to promote a cause or sway opinion, especially online and on social media.",
+          "Workslop is the workplace version of slop: polished-looking AI output that shifts checking and rewriting onto a coworker. Slopsquatting is a supply-chain scam in which attackers register package names that AI coding tools tend to hallucinate. Neither is the same word as slopaganda, and this page does not merge them.",
+          "Calling something slopaganda is a judgment about quality and persuasive intent. It is not a technical test that a file was generated by AI, and it is not proof of a coordinated campaign."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What does slopaganda mean?",
+        answer: "Oxford University Press defines slopaganda as “low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media.” It blends slop, low-quality AI-produced material, with propaganda."
+      },
+      {
+        question: "Is slopaganda the Oxford Word of the Year 2026?",
+        answer: "Yes. Oxford University Press announced on 1 December 2026 that slopaganda is the Oxford Word of the Year 2026. It was chosen from a shortlist of doomerism, microdrama, post-literate, and slopaganda."
+      },
+      {
+        question: "What is the difference between slop and slopaganda?",
+        answer: "Slop is the broad label for low-quality digital content, especially AI-generated content published at scale. Slopaganda is the narrower term for low-quality propaganda produced with generative AI and widely distributed online, especially to influence opinion."
+      },
+      {
+        question: "Is slopaganda a new word?",
+        answer: "The AI sense is recent, but Oxford says the earliest evidence it found is from the 1920s, when the word was shorthand for something poorly made. Oxford says researchers used the AI sense at the end of 2025, and that it has seen that use on X from as early as 2024."
+      },
+      {
+        question: "Does calling a post slopaganda prove it was made by AI?",
+        answer: "No. Oxford’s definition describes low-quality propaganda produced using generative AI, but the label itself is not a detector. This glossary does not claim that the word can verify how a post was made."
+      }
+    ],
+    furtherReading: [
+      { label: "Oxford University Press: Slopaganda is the Oxford Word of the Year 2026 (1 December 2026)", url: "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/" },
+      { label: "Oxford Word of the Year 2026", url: "https://corp.oup.com/word-of-the-year/" },
+      { label: "Oxford Word of the Year 2026 press kit", url: "https://corp.oup.com/oxford-word-of-the-year-2026-press-kit/" },
+      { label: "BBC News: ‘Slopaganda’ named Oxford word of the year 2026", url: "https://www.bbc.com/news/articles/c6rrgeevnw8lo" }
+    ]
   }
 ];
