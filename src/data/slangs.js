@@ -4492,5 +4492,87 @@ export const slangs = [
       { label: "Oxford Word of the Year 2026 press kit", url: "https://corp.oup.com/oxford-word-of-the-year-2026-press-kit/" },
       { label: "BBC News: ‘Slopaganda’ named Oxford word of the year 2026", url: "https://www.bbc.com/news/articles/c6rrgeevnw8lo" }
     ]
+  },
+  {
+    word: "Neuralese",
+    definition: "An informal name for messages, and sometimes internal reasoning, that AI systems carry as numerical states rather than as human-readable text. In the 2017 ACL paper “Translating Neuralese,” UC Berkeley researchers used the word for a learned protocol of real-valued message vectors exchanged by communicating agents. On 8 December 2026, Microsoft President and Vice Chair Brad Smith wrote that AI agents “are beginning to communicate with one another in language that humans don’t understand, called neuralese.”",
+    origin: "Jacob Andreas, Anca Dragan, and Dan Klein of UC Berkeley used “neuralese” in “Translating Neuralese,” published in the Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics in 2017. They wrote that DCP agents “communicate with an automatically induced protocol of unstructured, real-valued recurrent state vectors—an artificial language we might call “neuralese,” which superficially bears little resemblance to natural language, and thus frustrates attempts at direct interpretation.” The word is not a 2026 coinage. It drew wider news attention on 8 December 2026 after Smith’s Microsoft blog post “AI safety can’t wait.”",
+    examples: [
+      "The two agents coordinated through neuralese, passing state vectors instead of writing a sentence a person could read.",
+      "Brad Smith wrote that AI agents are beginning to communicate with one another in a language humans don’t understand, called neuralese."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "paper",
+    sourceNote: "Verified on December 9, 2026 (Beijing time) against the ACL 2017 paper “Translating Neuralese” (Andreas, Dragan, and Klein), Microsoft’s official blog post by Brad Smith dated 8 December 2026, and Microsoft’s white paper “AI Safety Can’t Wait.” Smith’s statement that agents are beginning to use neuralese is Microsoft’s description, not an independently verified incident report. The white paper says one important safeguard is ensuring models do not use forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, “sometimes referred to as ‘neuralese.’” A 5 December 2026 arXiv preprint, “Universal Neuralese,” uses the phrase in its title for cross-family KV-cache communication; it is a technical paper, not the source of the 8 December news coverage. This entry does not repeat unverified speed, token, or accuracy figures from secondary summaries, and it does not describe the white paper as a ban.",
+    sourceUrl: "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    lastChecked: "2026-12-09",
+    dateModified: "2026-12-09",
+    plainEnglish: "Neuralese is a nickname for AI messages, or for internal model reasoning, that is not written in ordinary language. The content can be a set of numbers, so a person may not be able to read it directly.",
+    relatedTerms: ["Chain-of-Thought Monitoring", "CoT", "Reasoning Model", "A2A", "Agentic"],
+    seoTitle: "What Is Neuralese? Meaning in AI",
+    seoDescription: "Neuralese meaning in AI: an informal term for numerical messages between agents, or internal reasoning, that humans cannot read directly. Brad Smith used the word on 8 December 2026.",
+    pageHeading: "What Is Neuralese?",
+    extraSections: [
+      {
+        heading: "Where the word comes from",
+        paragraphs: [
+          "The 2017 ACL paper “Translating Neuralese,” by Jacob Andreas, Anca Dragan, and Dan Klein of UC Berkeley, studies multi-agent policies that coordinate through a learned communication channel. The authors write: “DCP agents instead communicate with an automatically induced protocol of unstructured, real-valued recurrent state vectors—an artificial language we might call “neuralese,” which superficially bears little resemblance to natural language, and thus frustrates attempts at direct interpretation.”",
+          "Their project is to translate those message vectors into short natural-language strings. In that paper, neuralese is the agents’ learned vector protocol. It is not a human language, and the paper does not publish a fixed vocabulary for it."
+        ]
+      },
+      {
+        heading: "Why it is in the news on 8 December 2026",
+        paragraphs: [
+          "On 8 December 2026, Microsoft published a blog post by Brad Smith, President and Vice Chair, titled “AI safety can’t wait.” He wrote: “AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese.”",
+          "The sentence just before that says AI models are “increasingly doing their reasoning internally rather than overtly expressing their reasoning steps, making their inferences difficult to monitor.” Smith places hidden internal reasoning next to agent-to-agent neuralese. They are related concerns about oversight, but that passage does not say they are the same mechanism.",
+          "Smith does not name a specific agent, product, or incident in that passage. This glossary records his wording as Microsoft’s warning. It does not treat the sentence as proof that a named system has been observed using neuralese."
+        ]
+      },
+      {
+        heading: "What Microsoft’s white paper says",
+        paragraphs: [
+          "Microsoft’s white paper “AI Safety Can’t Wait,” published alongside that post, says: “One important safeguard is ensuring models do not use forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, sometimes referred to as “neuralese.””",
+          "That sentence covers two uses: hidden reasoning, and communication that people cannot understand. It calls avoiding those forms an important safeguard. It does not use the word “ban” in that passage. Some news coverage described the paper as calling for a ban on models using neuralese. This entry follows the white paper’s wording.",
+          "The white paper also quotes Microsoft AI’s draft Humanist AI Code of Conduct: “[i]f humans can’t understand it, humans can’t oversee it.” It then cautions that human-legible reasoning does not guarantee monitorability, because some advanced models have been shown to say one thing and do another."
+        ]
+      },
+      {
+        heading: "Neuralese versus chain-of-thought monitoring and A2A",
+        paragraphs: [
+          "Chain-of-thought monitoring, already in this glossary, is the safety idea of inspecting a reasoning model’s intermediate written trace. Neuralese points at a visibility problem of a different kind: the relevant state may never be written out as text. If the reasoning or the message stays in numerical states, there may be no readable trace to inspect.",
+          "A2A, the Agent2Agent protocol, is an open standard for agents to discover capabilities and exchange messages and results. Those messages are meant to be structured and interoperable. Neuralese, as used in the 2017 paper and in Smith’s 2026 post, refers to communication that is not in a human-readable language. This page does not merge the two.",
+          "A 5 December 2026 arXiv preprint titled “Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms” uses the phrase for a method in which frozen models pass messages through a KV cache without producing output words. That is a technical method name. The preprint is dated three days before Smith’s 8 December post. It is not the news report that brought the word back into wider coverage."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What does neuralese mean?",
+        answer: "Neuralese is an informal name for communication, and sometimes internal reasoning, that AI systems carry as numerical states rather than as human-readable text. A 2017 ACL paper used it for a learned protocol of real-valued message vectors exchanged by communicating agents."
+      },
+      {
+        question: "Is neuralese a new word from 2026?",
+        answer: "No. The ACL 2017 paper “Translating Neuralese” already uses “neuralese” for an artificial language of real-valued state vectors. The word drew wider news attention on 8 December 2026 after a Microsoft blog post by Brad Smith."
+      },
+      {
+        question: "What did Brad Smith say about neuralese?",
+        answer: "In Microsoft’s 8 December 2026 blog post, Brad Smith wrote that AI agents “are beginning to communicate with one another in language that humans don’t understand, called neuralese.” That is Microsoft’s statement. The post does not name a specific agent or incident in that passage."
+      },
+      {
+        question: "Does neuralese only mean agents talking to each other?",
+        answer: "The 2017 paper uses it for messages exchanged between agents. Microsoft’s white paper “AI Safety Can’t Wait” applies the label more broadly, to “forms of reasoning or communicate in ways that are hidden from or unintelligible to humans, sometimes referred to as “neuralese.”” This glossary keeps those two uses distinct."
+      },
+      {
+        question: "Is neuralese the same as the A2A protocol?",
+        answer: "No. A2A is an open protocol for agents to discover capabilities and exchange messages and results. Neuralese refers to communication or reasoning that is not in a human-readable language."
+      }
+    ],
+    furtherReading: [
+      { label: "Microsoft Blog: AI safety can’t wait (Brad Smith, 8 December 2026)", url: "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" },
+      { label: "Microsoft white paper: AI Safety Can’t Wait (PDF)", url: "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf" },
+      { label: "ACL Anthology: Translating Neuralese (Andreas, Dragan, and Klein, 2017)", url: "https://aclanthology.org/P17-1022/" },
+      { label: "arXiv: Universal Neuralese (5 December 2026)", url: "https://arxiv.org/abs/2612.08683" }
+    ]
   }
 ];
