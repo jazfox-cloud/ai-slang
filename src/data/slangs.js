@@ -4574,5 +4574,110 @@ export const slangs = [
       { label: "ACL Anthology: Translating Neuralese (Andreas, Dragan, and Klein, 2017)", url: "https://aclanthology.org/P17-1022/" },
       { label: "arXiv: Universal Neuralese (5 December 2026)", url: "https://arxiv.org/abs/2612.08683" }
     ]
+  },
+  {
+    word: "Gemini Transcribe 1",
+    definition: "Gemini Transcribe 1 is Google's December 10, 2026 speech-to-text model for pre-recorded audio. The official announcement introduced it together with a sibling model, Gemini Transcribe Live 1, for real-time streaming transcription on voice agents and phone calls. The documented Gemini API model IDs are gemini-transcribe-1 and gemini-transcribe-live-1.",
+    origin: "Google published the official blog post dated December 10, 2026. The Gemini API release notes for December 10, 2026 list both model IDs. Google says these are the first Gemini Audio models to use a new naming system, and that they follow Gemini 3.5 Transcribe (gemini-3.5-transcribe) and Gemini 3.5 Transcribe Live (gemini-3.5-transcribe-live). This is a vendor product name, not a term coined by the AI slang community. It is a different product from the existing glossary term Gemini 4 Live, which is a conversational audio model, and from GPT Live, which refers to ChatGPT's live voice mode.",
+    examples: [
+      "The batch job used model gemini-transcribe-1 because the recording was a long meeting that needed a transcript and word-level timestamps.",
+      "For the phone agent we set the Live API model to gemini-transcribe-live-1 so noisy 8 kHz replies came back as text for the cascaded voice agent."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified on December 11, 2026 against Google's December 10, 2026 blog post, the Gemini API release notes for December 10, 2026, the official gemini-transcribe-1 and gemini-transcribe-live-1 model pages, the Gemini Developer API pricing page, and the Gemini API rate-limits page. Word-error-rate rankings, the Simple Voice Queries and FLEURS descriptions, and the “about 30% faster” claim are Google-reported figures from that blog post. This review did not open Voice Arena, Artificial Analysis, FLEURS, or Simple Voice Queries, and it did not reproduce those scores. The sentence naming Pipecat, Agora, LiveKit, and Stream is Google's statement about partners, not an integration test we ran. Token prices, free-tier data-use settings, and rate limits can change. The rate-limits page says specified limits are not guaranteed and that actual capacity may vary. We did not log into Google AI Studio, send a live API request, or open a separate Gemini for business or Vertex AI price sheet. The announcement says eight-speaker separation applies to recordings under 15 minutes; the model page and release notes say up to 15 minutes. This entry records both wordings.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    lastChecked: "2026-12-11",
+    dateModified: "2026-12-11",
+    plainEnglish: "Gemini Transcribe 1 is Google's speech-to-text model for recordings, including files up to eight hours long. Its sibling, Gemini Transcribe Live 1, turns live phone calls and voice-agent audio into text while people are still talking. Gemini 4 Live, a separate model already in this glossary, holds a voice conversation.",
+    relatedTerms: ["Gemini 4 Live", "Gemini 4 Neon", "GPT Live", "Agentic", "Frontier Model"],
+    seoTitle: "What Is Gemini Transcribe 1? Google's Speech-to-Text Models",
+    seoDescription: "Gemini Transcribe 1 explained: Google's December 10, 2026 speech-to-text models, how Live 1 differs, with languages, limits, and verified API prices.",
+    pageHeading: "What Is Gemini Transcribe 1?",
+    extraSections: [
+      {
+        heading: "The two models, and how they differ",
+        paragraphs: [
+          "The December 10, 2026 announcement presents two speech-to-text models. Gemini Transcribe Live 1 is built for real-time streaming on cascaded voice agents and live phone calls, including 8 kHz telephony, with stronger recognition for short, noisy spoken replies and alphanumeric strings. Gemini Transcribe 1 is built for batch transcription of pre-recorded audio up to 8 hours long, with word-level timestamps and recognition of up to 8 speakers. This glossary keeps them on one page, with the slug gemini-transcribe-1, and does not give Gemini Transcribe Live 1 a separate term page.",
+          "Google says these are the first Gemini Audio models to use a new naming system. The release notes describe gemini-transcribe-1 as a drop-in upgrade from gemini-3.5-transcribe on the Interactions API and the generateContent API, and gemini-transcribe-live-1 as a drop-in upgrade from gemini-3.5-transcribe-live on the Gemini Live API. Both official model pages label those codes Stable and list December 2026 as the latest update.",
+          "The announcement reports external benchmark results. Those figures are Google's, not results this glossary reproduced. On Voice Arena, Google says Gemini Transcribe Live 1 ranks number 1 for streaming on both word error rate and entity accuracy, number 3 for pre-recorded audio, and at the top of word error rate and entity accuracy across all seven evaluated accents. On Artificial Analysis, Google says Gemini Transcribe Live 1 reaches a 2.6% streaming word error rate, ranked number 3 overall, and Gemini Transcribe 1 achieves 2.2% non-streaming word error rate, down from 2.6%, as part of gains over Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. On the Simple Voice Queries streaming benchmark across 12 locales, Google says Live 1 leads across competitors and outperforms Gemini 3.5 Transcribe Live while staying close to its clean-speech accuracy. On FLEURS, Google says both models deliver consistently low word error rates across 25 major languages, with 19 below 5% WER/CER. The announcement also says Gemini Transcribe 1 processes pre-recorded audio about 30% faster than Gemini 3.5 Transcribe."
+        ]
+      },
+      {
+        heading: "Languages, features, and limits",
+        paragraphs: [
+          "The announcement says Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages. The model pages say both support automatic language detection and code-switching, and the announcement says both automatically identify and return the language tags of the spoken audio. Both models accept custom vocabulary biasing of up to 1,000 terms in a single request. The announcement describes that as a way to spell domain terms when they are spoken and leave them out when they are not. The model pages describe it as biasing recognition toward domain terms, acronyms, and proper nouns.",
+          "On the gemini-transcribe-1 model page, inputs are audio up to 8 hours and outputs are text plus word annotations with timestamps and speaker labels. The listed token limits are 1,048,576 input tokens and 262,144 output tokens. Transcription and word-level timestamps are documented up to 8 hours per request. Word-level timestamps require verbatim mode, written as VERBATIM in generateContent. Speaker diarization supports up to 8 speakers and requires verbatim mode. The model page and the December 10 release notes limit that diarization to recordings up to 15 minutes, and say longer audio should disable diarization or be split into segments of 15 minutes or less. The announcement's wording is slightly tighter: “recognition of up to 8 speakers on recordings under 15 minutes,” and later “for recordings under 15 minutes.” This entry records both. The same model page says custom vocabulary works with diarization and word-level timestamps. Smart transcription and voice editing, including an optional source_text field up to 64 KiB, are documented as incompatible with diarization and timestamps. The page lists code execution, context caching, file search, function calling, grounding with Google Search, image generation, the Live API, thinking, Batch API, Flex inference, and Priority inference as not supported.",
+          "On the gemini-transcribe-live-1 model page, inputs are streaming raw 16-bit PCM audio, including 8 kHz and 16 kHz, and outputs are streaming text transcripts, interim and finalized. The release notes name the audio types audio/pcm;rate=8000 and audio/pcm;rate=16000. The listed limits are 32,768 input tokens, 8,192 output tokens, and a session duration of up to 10 minutes per continuous stream. The page says to reconnect to start a new session for a longer stream. It documents background-noise filtering, custom vocabulary up to 1,000 terms, and Smart transcription with multi-turn voice editing. Optional source_text accepts up to 64 KiB, with an effective 8,192-token per-turn output cap; the page says long documents over about 30 KiB may truncate. Voice-activity detection is documented as Automatic, Hybrid, or Manual, with Automatic on by default. Speaker diarization and word-level timestamps are listed as not supported; the page points those features to Gemini Transcribe 1. Code execution, context caching, file search, function calling, grounding with Google Search, image generation, thinking, Batch API, Flex inference, and Priority inference are also listed as not supported."
+        ]
+      },
+      {
+        heading: "Availability on December 10, 2026",
+        paragraphs: [
+          "The announcement says both models are rolling out starting December 10, 2026. For developers, it says they are available that day via the Gemini API and Google AI Studio. For enterprises, it says they are generally available in Gemini for business via the API and the console. For consumers, it says they are available that day in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and that they are rolling out on Chrome and Google Antigravity.",
+          "The same post says real-time voice platforms Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1. It also describes early-access use across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions. Those are Google's statements. This review did not contact the partners or test those products."
+        ]
+      },
+      {
+        heading: "Official prices and published rate limits, last checked December 11, 2026",
+        paragraphs: [
+          "The official gemini-transcribe-1 model page and the Gemini Developer API pricing page agree on paid-tier Standard rates, in U.S. dollars: input is $1.25 per 1 million tokens, or $0.0019 per minute, for audio; output is $7.50 per 1 million tokens, or $0.0013 per minute, for text. A footnote on both pages estimates a blended rate of about $0.0032 per minute, or $0.19 per hour, from 25 audio tokens per second of input and 175 text tokens per minute of output. The free tier is listed as free of charge. The pricing table says free-tier use may be used to improve Google's products, and paid-tier use is marked No. The December 10 release notes state the same token prices and the same blended per-minute figure, and say paid-tier pricing is 37% lower than gemini-3.5-transcribe. The pricing page still lists that predecessor as a previous-generation model, recommends upgrading to Gemini Transcribe 1, and shows its paid rates as $2.00 per 1 million audio input tokens, or $0.003 per minute, and $12.00 per 1 million text output tokens, or $0.002 per minute, with a blended estimate of about $0.005 per minute.",
+          "For Gemini Transcribe Live 1, the model page and the pricing page agree on paid-tier Standard rates of $2.50 per 1 million tokens, or $0.0038 per minute, for audio input, and $15.00 per 1 million tokens, or $0.0026 per minute, for text output. The footnote estimates about $0.0064 per minute, or $0.38 per hour, on the same 25-tokens-per-second and 175-tokens-per-minute basis. The free tier is free of charge, with the same Yes/No split for whether inputs are used to improve Google's products. The December 10 release-notes bullet for Live 1 points to the pricing page and does not restate those dollar amounts. The pricing page still lists gemini-3.5-transcribe-live as the previous-generation streaming model, recommends upgrading to Gemini Transcribe Live 1, and shows that predecessor at $3.50 per 1 million audio input tokens, or $0.005 per minute, and $21.00 per 1 million text output tokens, or $0.004 per minute, with a blended estimate of about $0.009 per minute. This review did not open a separate Gemini for business or Vertex AI price list, so enterprise prices beyond the Developer API tables were not confirmed."
+        ],
+        bullets: [
+          "gemini-transcribe-1 rate limits on the Interactions API and generateContent, from the rate-limits page: Free is 30 requests per minute, 100,000 tokens per minute, and 300 requests per day. Tier 1 is 150, 1,000,000, and 1,500. Tier 2 is 1,000, 2,000,000, and unlimited requests per day. Tier 3 is 4,000, 5,000,000, and unlimited requests per day.",
+          "gemini-transcribe-live-1 rate limits on the Gemini Live API, from the same page: requests per minute and requests per day are listed as Not set at every tier. Tokens per minute are 50,000 on Free, 200,000 on Tier 1, 1,000,000 on Tier 2, and 2,000,000 on Tier 3.",
+          "The rate-limits page says these specified limits are not guaranteed and actual capacity may vary, and that current account limits can be viewed in Google AI Studio. This review did not log in to confirm an account's live quota."
+        ]
+      },
+      {
+        heading: "How it differs from Gemini 4 Live",
+        paragraphs: [
+          "Gemini 4 Live, already in this glossary, is Google's December 2, 2026 real-time audio model for live voice conversations. Developers call it with gemini-4-live on the Gemini Live API. That page also covers the sibling Gemini 4 Live Translate model, gemini-4-live-translate, which translates speech to speech. Gemini Transcribe 1 and Gemini Transcribe Live 1 do a different job: they turn speech into text. Live 1 can run on the Live API, and the official page says it returns streaming transcripts. It does not document a spoken reply, thinking levels, or function calling. A voice agent that needs a conversation model and a voice agent that needs a transcript are calling different model IDs.",
+          "Gemini 4 Neon, also already in this glossary, is Google's November 18, 2026 text model for coding and analysis, with the API ID gemini-4-neon. GPT Live, also in this glossary, is shorthand for ChatGPT's live voice mode. Neither name is a Gemini speech-to-text model ID. This page does not treat those terms as synonyms for Gemini Transcribe 1 or Gemini Transcribe Live 1."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini Transcribe 1?",
+        answer: "Gemini Transcribe 1 is Google's December 10, 2026 speech-to-text model for pre-recorded audio. The official Gemini API model ID is gemini-transcribe-1. Google announced it together with Gemini Transcribe Live 1, a real-time streaming speech-to-text model with the ID gemini-transcribe-live-1. This glossary covers both on one page."
+      },
+      {
+        question: "What is the difference between Gemini Transcribe Live 1 and Gemini Transcribe 1?",
+        answer: "Gemini Transcribe Live 1 (gemini-transcribe-live-1) is the real-time streaming model for cascaded voice agents and live phone calls, including 8 kHz and 16 kHz PCM, across 88 languages, with sessions documented up to 10 minutes. Gemini Transcribe 1 (gemini-transcribe-1) is the batch model for pre-recorded audio up to 8 hours, across up to 93 languages, with word-level timestamps and up to 8 speakers. The Live 1 model page says speaker diarization and word-level timestamps are not supported on Live 1."
+      },
+      {
+        question: "How many languages does Gemini Transcribe 1 support, and what are the length limits?",
+        answer: "The announcement and the model pages say Gemini Transcribe 1 supports up to 93 languages and Gemini Transcribe Live 1 supports 88 languages, with automatic language detection. Transcribe 1 is documented for audio up to 8 hours per request. Speaker diarization on Transcribe 1 is up to 8 speakers; the announcement says recordings under 15 minutes, while the model page and release notes say up to 15 minutes. Live 1 sessions are documented up to 10 minutes. Both models accept up to 1,000 custom vocabulary terms per request."
+      },
+      {
+        question: "How much does Gemini Transcribe 1 cost?",
+        answer: "On the official Gemini Developer API pricing page and the gemini-transcribe-1 model page we opened on December 11, 2026, paid-tier rates are $1.25 per 1 million audio input tokens, or $0.0019 per minute, and $7.50 per 1 million text output tokens, or $0.0013 per minute, with a documented blended estimate of about $0.0032 per minute. Gemini Transcribe Live 1 is listed at $2.50 per 1 million audio input tokens, or $0.0038 per minute, and $15.00 per 1 million text output tokens, or $0.0026 per minute, with a blended estimate of about $0.0064 per minute. Free-tier input and output for both are listed as free of charge. The December 10 release notes say the Transcribe 1 paid rates are 37% lower than gemini-3.5-transcribe. These are Developer API list prices and can change. A separate Gemini for business or Vertex price sheet was not opened."
+      },
+      {
+        question: "What are the published rate limits?",
+        answer: "The Gemini API rate-limits page we opened on December 11, 2026 lists gemini-transcribe-1 at 30 requests per minute, 100,000 tokens per minute, and 300 requests per day on the free tier; 150, 1,000,000, and 1,500 on Tier 1; 1,000, 2,000,000, and unlimited requests per day on Tier 2; and 4,000, 5,000,000, and unlimited requests per day on Tier 3. For gemini-transcribe-live-1, requests per minute and requests per day are listed as Not set, and tokens per minute are 50,000, 200,000, 1,000,000, and 2,000,000 from Free through Tier 3. The page says specified limits are not guaranteed. We did not log into AI Studio to check an account's live quota."
+      },
+      {
+        question: "Is Gemini Transcribe 1 the same as Gemini 4 Live?",
+        answer: "No. Gemini 4 Live (gemini-4-live) is a conversational real-time audio model for live voice conversations, and its sibling Gemini 4 Live Translate translates speech to speech. Gemini Transcribe 1 and Gemini Transcribe Live 1 are speech-to-text models. They return transcripts. Gemini 4 Neon is a text model for coding and analysis, and GPT Live is this site's shorthand for ChatGPT's live voice mode."
+      },
+      {
+        question: "Where is Gemini Transcribe 1 available?",
+        answer: "The December 10, 2026 announcement says both models are available that day to developers via the Gemini API and Google AI Studio, and generally available to enterprises in Gemini for business via the API and the console. For consumers, it says they are available that day in the Gemini app and on YouTube automatic captions, including Shorts, and rolling out on Chrome and Google Antigravity. The API model pages label both model codes Stable. This review did not log in to confirm what a given account can select."
+      }
+    ],
+    furtherReading: [
+      { label: "Gemini Transcribe 1: Google's December 10, 2026 announcement", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" },
+      { label: "Gemini API docs: Gemini Transcribe 1 (gemini-transcribe-1)", url: "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-1" },
+      { label: "Gemini API docs: Gemini Transcribe Live 1 (gemini-transcribe-live-1)", url: "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-live-1" },
+      { label: "Gemini API docs: Audio transcription guide", url: "https://ai.google.dev/gemini-api/docs/transcribe" },
+      { label: "Gemini API docs: Live transcription guide", url: "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe" },
+      { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
+      { label: "Gemini API release notes (December 10, 2026)", url: "https://ai.google.dev/gemini-api/docs/changelog" },
+      { label: "Gemini API rate limits", url: "https://ai.google.dev/gemini-api/docs/rate-limits" }
+    ]
   }
 ];

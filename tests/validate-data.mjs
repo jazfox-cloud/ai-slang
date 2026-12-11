@@ -463,7 +463,7 @@ for (const [url, lastmod] of [
   ["https://ai-slang.com/terms/agentic", "2026-09-19"],
   ["https://ai-slang.com/terms/geo", "2026-07-28"],
   ["https://ai-slang.com/terms/grok-build", "2026-07-28"],
-  ["https://ai-slang.com/", "2026-12-09"],
+  ["https://ai-slang.com/", "2026-12-11"],
   ["https://ai-slang.com/terms/embeddinggemma-2", "2026-10-17"],
   ["https://ai-slang.com/terms/cekura-bench", "2026-10-17"]
 ]) {
