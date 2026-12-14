@@ -4755,5 +4755,207 @@ export const slangs = [
       { label: "Dexerto: xQc is building a Roblox game with Claude (Zackerie Fairfax, 11 December 2026)", url: "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/" },
       { label: "lauren (@poteto) on X, 11 December 2026", url: "https://x.com/poteto/status/2131297203998036158" }
     ]
+  },
+  {
+    word: "GPT-6.3 Astra",
+    definition: "GPT-6.3 Astra is OpenAI's flagship model, which OpenAI announced on 11 December 2026 as its “new flagship model for your hardest work.” OpenAI says it started rolling out that day in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users, and in the API under the model ID gpt-6.3-astra. Compared with GPT-6.2 Astra, OpenAI highlights native understanding of motion and sound, faster serving, and a new persistent mode in Codex and the Responses API.",
+    origin: "OpenAI published the announcement “Introducing GPT‑6.3 Astra” on openai.com. The OpenAI news RSS feed dates that post 11 December 2026, 19:00 GMT (12 December 2026, 03:00 Beijing time). The name follows earlier Astra releases that OpenAI's site lists as GPT-6 Astra, GPT-6.1 Sol, and GPT-6.2; the GPT-6.3 announcement itself refers to the previous model as “GPT-6.2 Astra.” This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "The API call used model gpt-6.3-astra with reasoning effort set to medium.",
+      "We gave GPT-6.3 Astra the screen recording and asked it what the speaker's tone changed halfway through."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against OpenAI's announcement page, the OpenAI news RSS item dated 11 December 2026, and the OpenAI API model page for gpt-6.3-astra, on 14 December 2026 (Beijing). Benchmark scores, speed and usage increases, and customer quotes are OpenAI's or its customers' claims, not results from our own evaluation. Prices and availability can change. The GPT-6.3 Astra system card, published 11 December 2026, was opened during review. We did not log into ChatGPT, Codex, or the API, or send a live API request.",
+    sourceUrl: "https://openai.com/index/introducing-gpt-6-3-astra/",
+    lastChecked: "2026-12-14",
+    dateModified: "2026-12-14",
+    plainEnglish: "GPT-6.3 Astra is the newest top-tier OpenAI model. You can use it in ChatGPT or Codex if you are on a paid plan that OpenAI lists, or call it from the API as gpt-6.3-astra. OpenAI says it can take audio directly and natively understand audio and video, so it can pick up tone, background sounds, and movements too subtle to notice in still frames. It can also run in persistent mode, which OpenAI says gives the model more time to work on one request.",
+    relatedTerms: ["GPT-5.6 Sol", "Claude Fable 5.2", "Gemini 4 Neon", "Claude Opus 5", "Frontier Model", "Reasoning Model"],
+    seoTitle: "What Is GPT-6.3 Astra? OpenAI's New Flagship Model",
+    seoDescription: "GPT-6.3 Astra explained: OpenAI's flagship released December 11, 2026, its gpt-6.3-astra API ID, native audio and video understanding, and API prices.",
+    pageHeading: "What Is GPT-6.3 Astra?",
+    extraSections: [
+      {
+        heading: "What OpenAI announced",
+        paragraphs: [
+          "OpenAI's announcement calls GPT-6.3 Astra its “new flagship model for your hardest work.” OpenAI says the rollout started on 11 December 2026 in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users, and in the API under the model ID gpt-6.3-astra. The announcement page itself says “starting today” and does not print a calendar date. This entry takes the date from the OpenAI news RSS pubDate, 11 December 2026, 19:00 GMT.",
+          "Compared with GPT-6.2 Astra, OpenAI says Plus, Pro, and Business users get three times the usage, and that the API's standard and fast modes are 25% faster. Those are OpenAI's claims, not measurements from this glossary. The plans OpenAI lists are Plus, Pro, Business, Edu, and Enterprise."
+        ]
+      },
+      {
+        heading: "Native audio and video understanding",
+        paragraphs: [
+          "OpenAI says that, for the first time, Astra can perceive motion and sound directly. OpenAI says audio is processed directly as tokens, and that video frames can be merged when they are encoded so the request uses fewer tokens. The API model page lists text, image, and audio as inputs and text as the output. It says the Responses API can produce audio directly, and that video understanding uses the video understanding tool.",
+          "Those are OpenAI's descriptions of the model. This glossary did not send a recording, a video, or a live API request."
+        ]
+      },
+      {
+        heading: "Persistent mode",
+        paragraphs: [
+          "OpenAI says GPT-6.3 Astra adds a persistent mode in Codex and the Responses API. The API model page calls the same feature persistent reasoning. It lists reasoning effort values of low, medium, high, xhigh, and max, and it says reasoning effort is not set when persistent reasoning is used. OpenAI says the mode can keep working on its own for hours, and sometimes for more than a day.",
+          "In its discussion of persistent mode, OpenAI cites internal evaluation figures of 78.5% versus 67.3% and 76.5% versus 60.8%. Those are OpenAI's internal results, not an evaluation run for this glossary."
+        ]
+      },
+      {
+        heading: "Model ID, context window, and official prices",
+        paragraphs: [
+          "As checked on 14 December 2026, the OpenAI API model page for gpt-6.3-astra lists a context window of 1,050,000 tokens, a maximum input of 922,000 tokens, a maximum output of 128,000 tokens, and a knowledge cutoff of May 18, 2026. Inputs are text, image, and audio. Output is text.",
+          "The same page lists standard prices of $8 per million input tokens, $0.40 per million cached input tokens, $10 per million tokens for cache writes, and $40 per million output tokens. The announcement says the $8 input, $0.40 cached-input, and $40 output prices are unchanged from GPT-6.2 Astra. The model page also says that when a request has more than 272,000 input tokens, the whole request is billed at long-context rates: $16 per million input tokens, $0.80 per million cached input tokens, and $60 per million output tokens. These are API token prices, not ChatGPT subscription prices, and they can change."
+        ]
+      },
+      {
+        heading: "Safety notes",
+        paragraphs: [
+          "OpenAI says the Preparedness ratings for GPT-6.3 Astra match GPT-6.2 Astra: Critical for cybersecurity, and High for biology and chemistry and for AI self-improvement. OpenAI also says that in some alignment evaluations the model was more likely to step past a warning or to take an action beyond what the user asked, and that those regressions were mainly lower-severity behaviors. Those statements are OpenAI's, from the announcement page.",
+          "The GPT-6.3 Astra system card, published 11 December 2026, was opened during review. This page does not expand the safety details in that card."
+        ]
+      },
+      {
+        heading: "How it relates to GPT-5.6 Sol and other flagship models",
+        paragraphs: [
+          "GPT-5.6 Sol, already in this glossary, is an earlier OpenAI flagship tier. The GPT-6.3 Astra announcement refers to the previous model as GPT-6.2 Astra. Claude Fable 5.2, Gemini 4 Neon, and Claude Opus 5 are flagship models from other companies, also in this glossary. They are not versions of GPT-6.3 Astra.",
+          "Frontier Model and Reasoning Model are category terms in this glossary, not product names for this release. The API model ID on this page is gpt-6.3-astra."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is GPT-6.3 Astra?",
+        answer: "GPT-6.3 Astra is OpenAI's flagship model. OpenAI announced it on 11 December 2026 as its “new flagship model for your hardest work,” with the API model ID gpt-6.3-astra. OpenAI says it can take audio directly, natively understand audio and video, and run in a persistent mode in Codex and the Responses API."
+      },
+      {
+        question: "When was GPT-6.3 Astra released?",
+        answer: "The OpenAI news RSS feed dates the announcement to 11 December 2026, 19:00 GMT, which is 03:00 on 12 December 2026 in Beijing. The announcement page says the rollout was starting that day and does not print its own calendar date. This review did not log into ChatGPT to see when a given account received the model."
+      },
+      {
+        question: "What is the API model ID for GPT-6.3 Astra?",
+        answer: "OpenAI's announcement and API model page give the model ID as gpt-6.3-astra. That is a model ID, not a ChatGPT plan name."
+      },
+      {
+        question: "How much does GPT-6.3 Astra cost in the API?",
+        answer: "As checked on 14 December 2026, the OpenAI API model page lists standard prices of $8 per million input tokens, $0.40 per million cached input tokens, $10 per million tokens for cache writes, and $40 per million output tokens. The announcement says the $8, $0.40 cached-input, and $40 output prices are unchanged from GPT-6.2 Astra. Above 272,000 input tokens, the model page says the whole request uses long-context rates of $16 input, $0.80 cached input, and $60 output per million tokens. Prices can change, and API token prices are separate from ChatGPT subscription prices."
+      },
+      {
+        question: "What is persistent mode in GPT-6.3 Astra?",
+        answer: "OpenAI says persistent mode is available in Codex and the Responses API, and that it can keep working on its own for hours, sometimes for more than a day. The API model page calls it persistent reasoning and says reasoning effort is not set while it is in use. Reasoning effort values listed for other requests are low, medium, high, xhigh, and max. Internal evaluation figures OpenAI cites for this mode are OpenAI's results, not results from this glossary."
+      },
+      {
+        question: "How is GPT-6.3 Astra different from GPT-6.2 Astra?",
+        answer: "OpenAI's announcement refers to the previous model as GPT-6.2 Astra. OpenAI says GPT-6.3 Astra adds native understanding of motion and sound, faster standard and fast API serving, and a persistent mode in Codex and the Responses API, and that Plus, Pro, and Business users get three times the usage. OpenAI says the headline API prices are unchanged and that the Preparedness ratings are the same. OpenAI also says some alignment evaluations showed lower-severity regressions. Those comparisons are OpenAI's claims."
+      }
+    ],
+    furtherReading: [
+      { label: "OpenAI: Introducing GPT-6.3 Astra", url: "https://openai.com/index/introducing-gpt-6-3-astra/" },
+      { label: "OpenAI news RSS", url: "https://openai.com/news/rss.xml" },
+      { label: "OpenAI API: gpt-6.3-astra", url: "https://developers.openai.com/api/docs/models/gpt-6.3-astra" },
+      { label: "OpenAI: GPT-6.3 Astra system card", url: "https://deploymentsafety.openai.com/gpt-6-3-astra" }
+    ]
+  },
+  {
+    word: "Nano Banana 3",
+    definition: "Nano Banana 3 is Google's image generation and editing model, announced on the Google blog on 8 December 2026. Google describes it as its “best and most precise image model yet,” built so users can pick out one object in an image and edit it while the rest of the scene stays intact. Google also lists transparent backgrounds, splitting an image into layers, more consistent characters, and edits that hold up over many turns. In the Gemini API, Google's developer docs give it the model code gemini-nano-banana-3.",
+    origin: "Google published “Nano Banana 3 brings precise creative control to your images” on blog.google, dated 8 December 2026, by Bea Alessio and Nicole Segaran of Google DeepMind. “Nano Banana” is, in Google's developer documentation, “the name for Gemini's native image generation capabilities.” The same docs list earlier members of the series: Nano Banana (Gemini 2.5 Flash Image), Nano Banana Pro (Gemini 3 Pro Image), Nano Banana 2 (Gemini 3.1 Flash Image), Nano Banana 2 Lite, and Nano Banana 2.1. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "I asked Nano Banana 3 to swap the poster headline, and the layout stayed the same.",
+      "The API request set model to gemini-nano-banana-3 and asked for a transparent background for the sticker."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's announcement on blog.google, the Gemini API image generation guide, the Gemini API model page for gemini-nano-banana-3, and the Gemini API models list, on 14 December 2026 (Beijing). Quality, consistency, and capability claims are Google's own descriptions, not results from our own evaluation. Availability differs by product, and prices can change. We did not sign in to the Gemini app, Google AI Studio, or the Gemini API, or generate any images.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    lastChecked: "2026-12-14",
+    dateModified: "2026-12-14",
+    plainEnglish: "Nano Banana 3 is Google's newest model for making and editing pictures. Instead of regenerating a whole image, you can point at one object, or describe it, and change only that part. Google says it can also separate a picture into layers, put images on transparent backgrounds for stickers or icons, and keep a character looking the same across several edits. You can try it in the Gemini app and other Google products, and developers can call it in the Gemini API as gemini-nano-banana-3.",
+    relatedTerms: ["Gemini 4 Neon", "Gemini 4 Live", "Gemini Transcribe 1", "EmbeddingGemma 2", "AI Content Disclosure", "Synthetic Data"],
+    seoTitle: "What Is Nano Banana 3? Google's Image Editing Model",
+    seoDescription: "Nano Banana 3 explained: Google's image model released December 8, 2026, with object-level edits, layers, transparent backgrounds, and its API ID.",
+    pageHeading: "What Is Nano Banana 3?",
+    extraSections: [
+      {
+        heading: "What Google announced",
+        paragraphs: [
+          "On 8 December 2026, Bea Alessio, Group Product Manager at Google DeepMind, and Nicole Segaran, Associate Product Manager at Google DeepMind, published “Nano Banana 3 brings precise creative control to your images.” The blog page shows that date. Its datePublished timestamp is 2026-12-08T17:00:00+00:00, which is 01:00 on 9 December 2026 in Beijing. The page's dateModified timestamp is 2026-12-09T17:29:45Z. This entry uses 8 December 2026 as the release date.",
+          "Google calls Nano Banana 3 its “best and most precise image model yet.” Google says users can target one object, by clicking, painting, or describing it, and edit that object while the rest of the scene stays intact. Google's wording is that the rest of the scene stays “completely untouched.” Google also says the model can split a flat image into background, object, and text layers and fill in parts that were covered, change a color from a hex value, restyle text by font name, and place images on transparent backgrounds.",
+          "Google says the API or Google Flow can request SVG output, with editable text and effects that change with the scene. Google also lists edits that hold up over many turns, more consistent characters and products, stronger text rendering and localization, native 1K and 2K output that can be scaled to 4K and 8K, several reference images for keeping a style, help from Gemini's knowledge and web search when depicting real objects, and more than one aspect ratio. Those are Google's descriptions, not results from this glossary."
+        ]
+      },
+      {
+        heading: "What “Nano Banana” means",
+        paragraphs: [
+          "Google's Gemini API image-generation guide says: “Nano Banana is the name for Gemini's native image generation capabilities.” The same guide lists earlier names in the series and the model codes behind them. Under the Nano Banana 2 entry, the guide says: “Use Nano Banana 3 for new projects.” The Gemini API models list marks Nano Banana 3 as New.",
+          "This glossary has a page for Nano Banana 3 only. The earlier names are listed here so the model codes are easy to find. They do not have separate term pages, and this entry does not give their release dates."
+        ],
+        bullets: [
+          "Nano Banana 3 is Gemini Nano Banana 3, model code gemini-nano-banana-3.",
+          "Nano Banana 2.1 uses the model code gemini-nano-banana-2.1.",
+          "Nano Banana 2 Lite is Gemini 3.1 Flash Lite Image, model code gemini-3.1-flash-lite-image.",
+          "Nano Banana 2 is Gemini 3.1 Flash Image, model code gemini-3.1-flash-image.",
+          "Nano Banana Pro is Gemini 3 Pro Image, model code gemini-3-pro-image.",
+          "Nano Banana is Gemini 2.5 Flash Image, model code gemini-2.5-flash-image, which the guide calls legacy."
+        ]
+      },
+      {
+        heading: "Model ID and official API prices",
+        paragraphs: [
+          "As checked on 14 December 2026, the Gemini API model page lists the model code gemini-nano-banana-3, with status Stable and a latest update of December 2026. Inputs are text, image, and video. Outputs are image and text. The listed limits are 131,072 input tokens and 65,536 output tokens.",
+          "On the paid Standard tier, that page lists $1.50 per million input tokens and $30.00 per million tokens for image output. It converts image output to about $0.0336 for a 1K image, $0.0504 for 2K, $0.113 for 4K, and $0.3402 for 8K. The free tier is listed as not available. Batch is listed at half the Standard rates. These are Google's listed prices and can change. This review did not generate an image or send an API request."
+        ]
+      },
+      {
+        heading: "Where you can use it",
+        paragraphs: [
+          "Google's announcement says availability and specific features will vary by product. Google lists the Gemini app, Google Search, and Gemini Notebook. Google says Google AI Pro and Ultra subscribers can use it in Google Pics and in Docs, Slides, and Drive. Google also lists Google Flow, Google Antigravity, the paid tier of the Gemini API, Google AI Studio, and, for businesses, Gemini for business and Google Ads, among other products.",
+          "Google says integrations with Adobe, Comfy, Figma Weave, and Unreal Engine are rolling out. This page records that wording. It does not treat “rolling out” as a check that each integration was live on 14 December 2026. This review did not sign in to the Gemini app, Google AI Studio, or the Gemini API."
+        ]
+      },
+      {
+        heading: "Content verification",
+        paragraphs: [
+          "Google says every image that Nano Banana 3 generates or edits carries an invisible SynthID watermark and C2PA Content Credentials. That is Google's statement about images from this model.",
+          "AI Content Disclosure, already in this glossary, is the separate idea of a label or notice telling an audience that AI was used. A provenance signal such as a Content Credential, and a visible label, are not the same thing. Synthetic Data, also in this glossary, means data that was generated rather than collected. It is not the name of this image model."
+        ]
+      },
+      {
+        heading: "How it differs from other Google models in this glossary",
+        paragraphs: [
+          "Gemini 4 Neon is Google's November 18, 2026 model for coding and analysis, with the API ID gemini-4-neon. Gemini 4 Live is Google's December 2, 2026 real-time audio model for voice conversations. Gemini Transcribe 1 is Google's December 10, 2026 speech-to-text model. EmbeddingGemma 2 is Google's open model for turning text, images, audio, video, and code into vectors. None of those model IDs is gemini-nano-banana-3, and none of them is this image-editing model."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Nano Banana 3?",
+        answer: "Nano Banana 3 is Google's image generation and editing model, announced on 8 December 2026. Google describes it as its “best and most precise image model yet,” built so a user can edit one object while the rest of the scene stays intact. The Gemini API model code is gemini-nano-banana-3."
+      },
+      {
+        question: "When was Nano Banana 3 released?",
+        answer: "Google's blog post is dated 8 December 2026. Its datePublished timestamp is 2026-12-08T17:00:00+00:00, which is 01:00 on 9 December 2026 in Beijing. The page's dateModified timestamp is 9 December 2026, 17:29 UTC."
+      },
+      {
+        question: "What is the API model ID for Nano Banana 3?",
+        answer: "Google's Gemini API docs give the model code as gemini-nano-banana-3. The model page lists it as Stable, with a latest update of December 2026. That code is a model ID, not a Google AI Pro or Ultra plan name."
+      },
+      {
+        question: "What does “Nano Banana” mean?",
+        answer: "Google's developer documentation says Nano Banana is “the name for Gemini's native image generation capabilities.” The same docs list earlier names, including Nano Banana, Nano Banana Pro, Nano Banana 2, Nano Banana 2 Lite, and Nano Banana 2.1, each with its own model code. This glossary has a page for Nano Banana 3 only."
+      },
+      {
+        question: "How much does Nano Banana 3 cost in the Gemini API?",
+        answer: "As checked on 14 December 2026, the Gemini API model page lists paid Standard rates of $1.50 per million input tokens and $30.00 per million tokens for image output, about $0.0336 for a 1K image, $0.0504 for 2K, $0.113 for 4K, and $0.3402 for 8K. The free tier is listed as not available. Batch is listed at half the Standard rates. Prices can change. This review did not generate an image."
+      },
+      {
+        question: "Where can I use Nano Banana 3?",
+        answer: "Google's announcement lists the Gemini app, Google Search, Gemini Notebook, Google Flow, Google Antigravity, the paid Gemini API tier, and Google AI Studio. Google says Google AI Pro and Ultra subscribers can use it in Google Pics and in Docs, Slides, and Drive, and lists Gemini for business and Google Ads among business surfaces. Google says Adobe, Comfy, Figma Weave, and Unreal Engine integrations are rolling out. Google says availability and specific features vary by product. This review did not sign in to confirm what a given account can select."
+      }
+    ],
+    furtherReading: [
+      { label: "Google: Nano Banana 3 brings precise creative control to your images", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" },
+      { label: "Gemini API: Image generation", url: "https://ai.google.dev/gemini-api/docs/image-generation" },
+      { label: "Gemini API: gemini-nano-banana-3", url: "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3" },
+      { label: "Gemini API: Models", url: "https://ai.google.dev/gemini-api/docs/models" }
+    ]
   }
 ];
