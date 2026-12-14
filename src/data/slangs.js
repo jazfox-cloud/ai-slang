@@ -4679,5 +4679,81 @@ export const slangs = [
       { label: "Gemini API release notes (December 10, 2026)", url: "https://ai.google.dev/gemini-api/docs/changelog" },
       { label: "Gemini API rate limits", url: "https://ai.google.dev/gemini-api/docs/rate-limits" }
     ]
+  },
+  {
+    word: "Generational Prompter",
+    definition: "A joking, mock-reverent title for streamer xQc, used for the fast, conversational way he talks through ideas with Claude agents while building a Roblox game live. The earliest widely shared use found is an X post by lauren (@poteto) on 11 December 2026 that captioned a clip of his prompting with just the words “generational prompter.” The label has since also been used as a joke for other people who prompt an AI by rambling or sheer volume rather than writing a careful prompt.",
+    origin: "On 8 December 2026, xQc began showing a Roblox game he was building with Anthropic's Claude Code, which appeared under the name Rot Run in his Claude workspace. On 11 December 2026, @poteto posted a clip with the caption “generational prompter.” Dexerto covered the build the same day and wrote: One clip of him talking through ideas earned him the label “generational prompter”. Who first coined the phrase is not established.",
+    examples: [
+      "He talked through the whole spec out loud and it worked. Generational prompter.",
+      "I wrote a careful prompt template for a week; my coworker just rambled at the agent and got a better result. Generational prompter."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "community",
+    sourceNote: "Verified on December 14, 2026 against lauren (@poteto)’s X post of 11 December 2026 at 07:57 UTC, whose text is “generational prompter,” and Dexerto’s article by Zackerie Fairfax published the same day. Dexerto’s account of the 8 December streams, the Rot Run workspace name, the split of Claude sessions, the word “swarms,” the vibe-coding description, the quoted label, and the statement that there was no public Roblox link or release date as of 11 December 2026 are from that article. A count of public X posts over the seven days before this check found no uses of the phrase before 07:00 UTC on 11 December 2026, and found the phrase used for people other than xQc on 12 and 13 December 2026. Those later accounts are not named here. Impression and like counts are omitted. This entry does not claim that @poteto coined the phrase, that a game was released, or that the prompting method is effective.",
+    sourceUrl: "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+    lastChecked: "2026-12-14",
+    dateModified: "2026-12-14",
+    plainEnglish: "Calling someone a “generational prompter” is a joke. It borrows “generational,” a word for rare, once-in-a-lifetime talent, and applies it to prompting, which is usually treated as a careful skill. The humor comes from the gap between polished prompt engineering and someone giving rapid, conversational instructions to AI agents.",
+    relatedTerms: ["Vibe Coding", "Prompt Engineer", "Subagent", "OpenSwarm", "Agentic"],
+    seoTitle: "What Does \"Generational Prompter\" Mean?",
+    seoDescription: "Generational prompter meaning: a joking title for xQc's rapid, conversational way of directing Claude agents, now used as a joke for anyone prompting AI.",
+    pageHeading: "What Is a Generational Prompter?",
+    extraSections: [
+      {
+        heading: "Where the phrase comes from",
+        paragraphs: [
+          "On 8 December 2026, xQc began showing a Roblox game he was building with Anthropic's Claude Code, which appeared under the name Rot Run in his Claude workspace. Dexerto’s 11 December 2026 article by Zackerie Fairfax says he gave different Claude sessions to cars, islands, visuals, and gameplay, and that he called groups of those agents “swarms.” Dexerto describes the streams as an example of vibe coding.",
+          "On 11 December 2026 at 07:57 UTC, lauren (@poteto) posted a clip on X. The post’s text is the words “generational prompter.” Dexerto covered the build the same day and wrote: “The way he gives instructions has become a meme of its own. One clip of him talking through ideas earned him the label “generational prompter.”” Who first coined the phrase is not established. This entry does not treat the @poteto caption as proof that the words were invented there.",
+          "Dexerto says that as of 11 December 2026 there was no public Roblox link or release date. This page does not claim that the prompting produced a finished game, or that the method works."
+        ]
+      },
+      {
+        heading: "Why it is funny",
+        paragraphs: [
+          "Calling someone a “generational prompter” is a joke. It borrows “generational,” a word for rare, once-in-a-lifetime talent, and applies it to prompting, which is usually treated as a careful skill. The humor comes from the gap between polished prompt engineering and someone giving rapid, conversational instructions to AI agents.",
+          "The title is mock-reverent. The wording can sound admiring, and it can also be a dig. Either way it names a person, not a technique and not a rank."
+        ]
+      },
+      {
+        heading: "How people use it now",
+        paragraphs: [
+          "The earliest widely shared use found is a title for xQc, for the fast, conversational way he talks through ideas with Claude agents while building live. On 12 and 13 December 2026, public X posts also used the phrase as a joke for other people who prompt an AI by rambling rather than writing a careful prompt. Some of those posts answer a clip by calling the person a generational prompter. Others joke that the speaker would be one too with unlimited tokens. This page does not name those accounts.",
+          "Dexerto says xQc called groups of Claude agents “swarms.” That word, in Dexerto’s account, refers to those Claude sessions. It is not the product name OpenSwarm, and it is not the glossary term Subagent.",
+          "The examples lower on this page are written to show the phrasing. They are not quotations, and they are not a report that the prompting worked."
+        ]
+      },
+      {
+        heading: "Generational prompter versus vibe coding and prompt engineer",
+        paragraphs: [
+          "Vibe Coding, already in this glossary, means describing what you want, letting the model write most of the code, and judging progress by running or seeing the result rather than understanding every line. Dexerto calls xQc’s Claude Code streams an example of that practice. Generational prompter is not the name of the practice. It is a joking title for a rapid, conversational way of directing agents.",
+          "Prompt Engineer is this glossary’s term for treating prompt writing as a skill or a job: designing and testing instructions so the model stops freelancing. A “generational prompter,” in the joke, is the other picture, someone giving rapid, conversational instructions, or rambling, instead of writing a careful prompt. It is not a method and it is not an occupation.",
+          "Agentic, also in this glossary, describes software that can choose steps and use tools. It does not mean this joke."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What does “generational prompter” mean?",
+        answer: "It is a joking, mock-reverent title. The earliest widely shared use found applies it to streamer xQc, for the fast, conversational way he talks through ideas with Claude agents. The label has also been used as a joke for other people who prompt an AI by rambling rather than writing a careful prompt."
+      },
+      {
+        question: "Who is the generational prompter?",
+        answer: "The earliest widely shared use found is a title for streamer xQc. On 11 December 2026, lauren (@poteto) posted a clip of his prompting with the caption “generational prompter.” The phrase has since been used as a joke for other people as well. Who first coined it is not established."
+      },
+      {
+        question: "Is “generational prompter” a compliment?",
+        answer: "It is a joke, not a formal compliment, a job title, or a measure of skill. It borrows “generational,” a word for rare, once-in-a-lifetime talent, and applies it to prompting. The wording can sound admiring, and it can also be a dig. The humor comes from the gap between polished prompt engineering and someone giving rapid, conversational instructions to AI agents."
+      },
+      {
+        question: "When did “generational prompter” start?",
+        answer: "The earliest widely shared use found is an X post by lauren (@poteto) on 11 December 2026 at 07:57 UTC. xQc had begun showing a Roblox game he was building with Claude Code on 8 December 2026. A count of public X posts over the seven days before 14 December 2026 found no uses of the phrase before 07:00 UTC on 11 December 2026. Who first coined the phrase is not established."
+      }
+    ],
+    furtherReading: [
+      { label: "Dexerto: xQc is building a Roblox game with Claude (Zackerie Fairfax, 11 December 2026)", url: "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/" },
+      { label: "lauren (@poteto) on X, 11 December 2026", url: "https://x.com/poteto/status/2131297203998036158" }
+    ]
   }
 ];
