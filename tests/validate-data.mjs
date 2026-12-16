@@ -22,7 +22,8 @@ for (const item of slangs) {
     throw new Error(`Duplicate word: ${item.word}`);
   }
   seen.add(item.word.toLowerCase());
-  const slug = item.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  const slugText = item.word.toLowerCase() === "that's ai" ? "thats ai" : item.word;
+  const slug = slugText.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
   if (seenSlugs.has(slug)) {
     throw new Error(`Duplicate slug: ${item.word} and ${seenSlugs.get(slug)} both produce ${slug}`);
   }
@@ -463,7 +464,7 @@ for (const [url, lastmod] of [
   ["https://ai-slang.com/terms/agentic", "2026-09-19"],
   ["https://ai-slang.com/terms/geo", "2026-07-28"],
   ["https://ai-slang.com/terms/grok-build", "2026-07-28"],
-  ["https://ai-slang.com/", "2026-12-14"],
+  ["https://ai-slang.com/", "2026-12-16"],
   ["https://ai-slang.com/terms/embeddinggemma-2", "2026-10-17"],
   ["https://ai-slang.com/terms/cekura-bench", "2026-10-17"]
 ]) {
