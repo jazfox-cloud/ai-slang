@@ -4957,5 +4957,99 @@ export const slangs = [
       { label: "Gemini API: gemini-nano-banana-3", url: "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3" },
       { label: "Gemini API: Models", url: "https://ai.google.dev/gemini-api/docs/models" }
     ]
+  },
+  {
+    word: "Gemini Live Duplex 1",
+    definition: "Gemini Live Duplex 1 is Google's full-duplex audio-visual model, announced on the Google blog on 16 December 2026 together with Gemini Live 1. Google describes it as its first full-duplex model that can see, listen, and talk at the same time, so a conversation does not have to wait for each speaker to finish. In the Gemini API, the model code is gemini-live-duplex-1, released on v1beta through the Live Interactions API.",
+    origin: "Google published \"Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\" on blog.google, dated 16 December 2026, by Slav Petrov and Tara Sainath of Google DeepMind. The post says both models share an upgraded foundation from Gemini 4 Live and adopt the naming system introduced with Gemini Transcribe 1. Gemini Live 1 is the sibling model for production voice agents and turn-based conversation (GA/Stable); this glossary entry covers Gemini Live Duplex 1 (released on v1beta) and mentions Gemini Live 1 only to tell the two names apart. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "The demo used Gemini Live Duplex 1, so the model kept talking while the sketch was still being drawn.",
+      "The API session set the model to gemini-live-duplex-1 for a full-duplex voice and camera call."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's announcement on blog.google dated 16 December 2026, the Gemini API model page for gemini-live-duplex-1, the Gemini API models list, the Live API overview, and the Gemini API pricing page, on 17 December 2026 (Beijing). Benchmark rankings and capability claims are Google's own descriptions or results Google cites, not results from our own evaluation. We did not sign in to Google AI Studio or call the API.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    lastChecked: "2026-12-17",
+    dateModified: "2026-12-17",
+    plainEnglish: "Gemini Live Duplex 1 is a Google model for spoken conversation that can keep listening and watching while it talks. Google says users can pause, drop in quick acknowledgements, or interrupt without forcing the model to stop and wait for its turn, while the model can also respond naturally as it listens. It can collaborate over a live 1 FPS camera or screen feed. Developers call it in the Gemini API as gemini-live-duplex-1. Google says it is optimized for English; for broad coverage across 70+ languages, Google points developers to Gemini Live 1.",
+    relatedTerms: ["Gemini 4 Live", "GPT Live", "Gemini Transcribe 1"],
+    seoTitle: "What Is Gemini Live Duplex 1? Google's Full-Duplex Audio-Visual Model",
+    seoDescription: "Gemini Live Duplex 1 explained: Google's December 16, 2026 full-duplex model that can see, listen, and talk at once, plus its API ID.",
+    pageHeading: "What Is Gemini Live Duplex 1?",
+    extraSections: [
+      {
+        heading: "What Google announced",
+        paragraphs: [
+          "Google announced Gemini Live Duplex 1 on 16 December 2026, together with Gemini Live 1. The blog post, “Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1,” is by Slav Petrov and Tara Sainath of Google DeepMind. Google describes Gemini Live Duplex 1 as its first full-duplex model that can see, listen, and talk at the same time on a single continuous timeline, so a conversation does not have to wait for each speaker to finish.",
+          "Google says you can try both models in Google AI Studio and build with them via the Live Interactions API. The same post says Gemini Live 1 is available on mobile in the Gemini app. It does not say that Gemini Live Duplex 1 is available in the consumer Gemini app. This entry does not treat Duplex 1 as a generally available mobile-app release.",
+          "The post says both models share an upgraded foundation from Gemini 4 Live and adopt the naming system introduced with Gemini Transcribe 1. Those statements are Google's. This review did not sign in to Google AI Studio or call the API."
+        ]
+      },
+      {
+        heading: "How it differs from Gemini Live 1",
+        paragraphs: [
+          "Google's docs describe Gemini Live 1 as a GA/Stable model for turn-based conversational agents, with coverage across 70+ languages. Gemini Live Duplex 1 is a different model. It is released on v1beta, for full-duplex, overlapping audio-visual peers, and primarily optimized for English. Google's blog says it supports 2000+ voices. The Live API overview describes those as preset voices and says voice replication is not supported on Duplex 1. The overview also says performance, consistency, and voice quality in other languages may vary, and points developers who need broad coverage across 70+ languages to Gemini Live 1.",
+          "Gemini Live 1 is the sibling name from the same 16 December 2026 announcement. This glossary mentions it only to tell the two names apart. It does not give Gemini Live 1 a separate term page, and it does not treat the two model codes as interchangeable."
+        ]
+      },
+      {
+        heading: "Model ID, availability, and official prices",
+        paragraphs: [
+          "The Gemini API model code is gemini-live-duplex-1. The model page and the models list say it is released on v1beta through the Live Interactions API, and that it is available on both the Free and Paid tiers. The Live API overview says third-party partner platforms do not yet support gemini-live-duplex-1 or the Live Interactions API. This entry does not treat those partner platforms as a current way to call Duplex 1.",
+          "Official Gemini API prices, as read on 16 December 2026 (Pacific Time), in U.S. dollars: on the free tier, session audio and session audio plus video are free of charge. On the paid tier, audio is $0.09 per minute, billed per second. Audio plus 1 FPS video is $0.105 per minute, billed per second, which the pricing table breaks out as $0.09 for audio plus $0.015 for video. Paid-tier thinking tokens are $1.50 per 1 million input tokens and $7.50 per 1 million output tokens. The pricing table lists a standby rate of $0.02 per minute as coming soon. That standby rate is not a current charge. These are list prices and can change. This review did not call the API."
+        ]
+      },
+      {
+        heading: "Limits Google documents",
+        paragraphs: [
+          "Google's model page says Gemini Live Duplex 1 should not be used for always-on applications, because continuous listening can capture bystanders' audio and video. It says developers must inform users and obtain any consent the law requires.",
+          "Documented API limits include concurrent session limits. Sessions require \"store\": false. The model page says voice replication is not supported, and that cross-session resumption is not supported. Those limits are Google's documentation. This review did not sign in to check a live account quota."
+        ]
+      },
+      {
+        heading: "How it differs from entries already in this glossary",
+        paragraphs: [
+          "Gemini 4 Live, already in this glossary, is Google's December 2, 2026 real-time audio model, with the API ID gemini-4-live. Google's announcement says Gemini Live Duplex 1 and Gemini Live 1 share an upgraded foundation from that earlier live audio model. Duplex 1 is a later full-duplex model with its own model code, gemini-live-duplex-1. It is not a new name for gemini-4-live.",
+          "GPT Live, also in this glossary, is this site's shorthand for ChatGPT's live voice mode. The guide GPT Live vs Voice Mode explains that ChatGPT phrasing. Gemini Live Duplex 1 is Google's product name for a full-duplex audio-visual model. This page does not treat the two as the same feature.",
+          "Gemini Transcribe 1, also in this glossary, is Google's December 10, 2026 speech-to-text model, with the API ID gemini-transcribe-1. Google says Gemini Live Duplex 1 adopts the naming system introduced with that release. Transcribe 1 returns text. Duplex 1 holds a spoken, overlapping audio-visual conversation. They are different model IDs."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini Live Duplex 1?",
+        answer: "Gemini Live Duplex 1 is Google's full-duplex audio-visual model, announced on 16 December 2026 together with Gemini Live 1. Google describes it as its first full-duplex model that can see, listen, and talk at the same time. The Gemini API model code is gemini-live-duplex-1, released on v1beta through the Live Interactions API."
+      },
+      {
+        question: "When was Gemini Live Duplex 1 announced?",
+        answer: "Google's blog post is dated 16 December 2026. The post, by Slav Petrov and Tara Sainath of Google DeepMind, announces Gemini Live Duplex 1 together with Gemini Live 1. This review did not sign in to Google AI Studio to see when a given account could select the model."
+      },
+      {
+        question: "What is the API model ID for Gemini Live Duplex 1?",
+        answer: "The Gemini API model code is gemini-live-duplex-1. Google's model page and models list say it is released on v1beta through the Live Interactions API, on both the Free and Paid tiers. That code is a model ID, not a consumer Gemini app setting."
+      },
+      {
+        question: "How is Gemini Live Duplex 1 different from Gemini Live 1?",
+        answer: "Google's docs describe Gemini Live 1 as a GA/Stable model for turn-based conversational agents, with coverage across 70+ languages. Gemini Live Duplex 1 is released on v1beta for full-duplex, overlapping audio-visual peers, and is primarily optimized for English, with preset voices. Google's blog notes 2000+ voices. The announcement lists Gemini Live 1, not Duplex 1, as available on mobile in the Gemini app. Google says you can try both in Google AI Studio and build with them via the Live Interactions API. This glossary does not give Gemini Live 1 a separate page."
+      },
+      {
+        question: "How is it different from Gemini 4 Live?",
+        answer: "Gemini 4 Live (gemini-4-live) is Google's December 2, 2026 real-time audio model, already in this glossary. Google says Gemini Live Duplex 1 shares an upgraded foundation from that model. Duplex 1 is the later full-duplex model that can see, listen, and talk at the same time, with the model code gemini-live-duplex-1. The two IDs are not interchangeable."
+      },
+      {
+        question: "How much does Gemini Live Duplex 1 cost in the Gemini API?",
+        answer: "On the official Gemini API pricing page as read on 16 December 2026 (Pacific Time), the free tier lists session audio and session audio plus video as free of charge. Paid-tier audio is $0.09 per minute, billed per second. Paid-tier audio plus 1 FPS video is $0.105 per minute, billed per second ($0.09 audio plus $0.015 video). Paid-tier thinking tokens are $1.50 per 1 million input tokens and $7.50 per 1 million output tokens. A standby rate of $0.02 per minute is listed as coming soon, not as a current charge. These are list prices and can change. This review did not call the API."
+      }
+    ],
+    furtherReading: [
+      { label: "Google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (16 December 2026)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" },
+      { label: "Gemini API docs: Gemini Live Duplex 1 (gemini-live-duplex-1)", url: "https://aistudio.google.com/docs/models/gemini-live-duplex-1" },
+      { label: "Gemini API docs: Models", url: "https://ai.google.dev/gemini-api/docs/models" },
+      { label: "Gemini API docs: Live API overview", url: "https://ai.google.dev/gemini-api/docs/live-api" },
+      { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
+      { label: "AI Slang: GPT Live vs Voice Mode", url: "/articles/gpt-live-vs-voice-mode" }
+    ]
   }
 ];
