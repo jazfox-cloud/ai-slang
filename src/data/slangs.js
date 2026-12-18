@@ -5051,5 +5051,94 @@ export const slangs = [
       { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
       { label: "AI Slang: GPT Live vs Voice Mode", url: "/articles/gpt-live-vs-voice-mode" }
     ]
+  },
+  {
+    word: "Mistral 5",
+    definition: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models in the family, Mistral 5 Nano and Mistral 5 Flash, which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window.",
+    origin: "Mistral published \"Mistral 5. Nano and Flash\" on mistral.ai, dated 17 December 2026. The post says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\" It describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition, and notes they are preview releases with further improvements coming. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "The team downloaded Mistral 5 Nano to test an open-weight model on its own hardware.",
+      "The API request used Mistral 5 Flash for a long coding task."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Mistral's announcement on mistral.ai dated 17 December 2026, the Mistral documentation pages for Mistral 5 Flash and Mistral 5 Nano, the Hugging Face model cards for NemoChonk-Flash-422B-A24B-Preview and NemoChonk-Nano-95B-A7B-Preview, and their LICENSE.md files on 18 December 2026 (Beijing). Benchmark scores and comparisons are Mistral's own claims, not results from our own evaluation. We did not download the weights or call the API.",
+    sourceUrl: "https://mistral.ai/news/mistral-5/",
+    lastChecked: "2026-12-18",
+    dateModified: "2026-12-18",
+    plainEnglish: "Mistral 5 is Mistral's open-weight model family, starting with a smaller model and a larger one. Mistral 5 Nano has 95B total parameters, with 6.7B active per token (about 7B in Mistral's announcement), and Mistral says it can run on a single NVIDIA Hopper GPU (1x H100 or 1x H200) or through Mistral's API. Mistral 5 Flash has 422B total parameters, with 24B active, aimed at agentic and coding workloads. Both accept text and image inputs and output text, and because the weights are published on Hugging Face, teams can download and self-host them subject to the license. Both models are currently in Public Preview.",
+    relatedTerms: ["Voxtral 3", "Open-Weight AI", "Mixture of Experts (MoE)"],
+    seoTitle: "What Is Mistral 5? Mistral 5 Nano and Flash (NemoChonks) Explained",
+    seoDescription: "Mistral 5 explained: Mistral's December 17, 2026 open-weight preview models, Mistral 5 Nano and Flash (the NemoChonks), with specs and API prices.",
+    pageHeading: "What Is Mistral 5?",
+    extraSections: [
+      {
+        heading: "What Mistral announced",
+        paragraphs: [
+          "On 17 December 2026, Mistral previewed the first two models in the Mistral 5 family — Mistral 5 Nano (mistral-5-nano) and Mistral 5 Flash (mistral-5-flash), officially nicknamed the NemoChonks. Both are open-weight Mixture-of-Experts models jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, released in Public Preview.",
+          "The announcement, \"Mistral 5. Nano and Flash,\" says these are preview releases with further improvements coming. Mistral describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition. This review did not download the weights or call the API."
+        ]
+      },
+      {
+        heading: "Mistral 5 Nano vs Mistral 5 Flash",
+        paragraphs: [
+          "Mistral 5 Nano (mistral-5-nano) has 95B total parameters (95.2B in the docs) and 6.7B active in the model table (about 7B in the announcement). Mistral aims it at high-volume, latency- and cost-sensitive workloads, and says it runs on a single NVIDIA Hopper GPU (1x H100 or 1x H200).",
+          "Mistral 5 Flash (mistral-5-flash) has 422B total parameters (422.1B in the docs) and 24B active (24.1B in the docs). It is built for agentic and coding workloads. The Hugging Face model card lists 8xH100, 4xH200, 2xB200 or 2xB300 as required hardware.",
+          "Both share a 1M-token context window, a 256K maximum output, multimodal input (text and image in, text out), and configurable reasoning effort (low, high, max). They are two model IDs in one family, not two names for the same checkpoint."
+        ]
+      },
+      {
+        heading: "Weights, license, and official prices",
+        paragraphs: [
+          "The weights are downloadable on Hugging Face as mistralai/NemoChonk-Flash-422B-A24B-Preview and mistralai/NemoChonk-Nano-95B-A7B-Preview. Mistral's announcement also says the models are accessible via OpenRouter and the Mistral platform.",
+          "Each repo's LICENSE.md names the Mistral 5 Ecosystem Open-Weight License, a modified MIT license. It permits use, modification, distribution, and derivative training if the copyright and license notice are retained. Operating a Model as a Service (a hosted model service), or an organization with over $1 billion in combined trailing-12-month revenue, requires a separate commercial license from Mistral. That commercial-license requirement excludes temporary internal evaluation or testing that is not offered to third parties, and it excludes usage via Mistral's own products.",
+          "Official Public Preview API pricing from Mistral's blog: Mistral 5 Flash is $0.21 / 1M input tokens, $0.025 / 1M cached input tokens, and $0.60 / 1M output tokens; Mistral 5 Nano is $0.105 / 1M input tokens, $0.0125 / 1M cached input tokens, and $0.30 / 1M output tokens. These are list prices from the announcement and can change. This review did not call the API."
+        ]
+      },
+      {
+        heading: "How it differs from entries already in this glossary",
+        paragraphs: [
+          "Voxtral 3 (/terms/voxtral-3), already in this glossary, is Mistral's speech-to-text and text-to-speech model family. Mistral 5 is a separate open-weight family that takes text and images and returns text. A voice workflow that calls Voxtral 3 is not calling Mistral 5 Nano or Mistral 5 Flash.",
+          "Open-Weight AI (/terms/open-weight-ai) is the broader glossary term for models whose trained weights can be downloaded instead of used only through a vendor API. Mistral 5 is one product family in that category. That page explains the category and its limits. It is not a page about these two checkpoints or the Mistral 5 license thresholds.",
+          "Mixture of Experts (MoE) (/terms/mixture-of-experts-moe) is the architecture both Mistral 5 models use: a network split into specialist sub-models, with only some of them active on each token. Mistral 5 names a model family that uses that architecture. It is not a new name for MoE itself."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Mistral 5?",
+        answer: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models, Mistral 5 Nano (mistral-5-nano) and Mistral 5 Flash (mistral-5-flash), which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window."
+      },
+      {
+        question: "When was Mistral 5 released?",
+        answer: "Mistral's announcement, \"Mistral 5. Nano and Flash,\" is dated 17 December 2026. It presents Mistral 5 Nano and Mistral 5 Flash as Public Preview releases, with further improvements coming. This review did not download the weights or call the API."
+      },
+      {
+        question: "What is the difference between Mistral 5 Nano and Mistral 5 Flash?",
+        answer: "Mistral 5 Nano (mistral-5-nano) has 95B total parameters (95.2B in the docs) and 6.7B active in the model table (about 7B in the announcement). Mistral aims it at high-volume, latency- and cost-sensitive workloads and says it runs on a single NVIDIA Hopper GPU (1x H100 or 1x H200). Mistral 5 Flash (mistral-5-flash) has 422B total parameters (422.1B in the docs) and 24B active (24.1B in the docs), and is built for agentic and coding workloads. The Hugging Face card lists 8xH100, 4xH200, 2xB200 or 2xB300 as required hardware. Both share a 1M-token context window, 256K max output, text-and-image input with text output, and reasoning effort settings of low, high, and max."
+      },
+      {
+        question: "Are Mistral 5 models open-weight?",
+        answer: "Yes. The weights are published on Hugging Face, so teams can download and self-host them subject to the license. LICENSE.md names the Mistral 5 Ecosystem Open-Weight License, a modified MIT license that permits use, modification, distribution, and derivative training if the copyright and license notice are retained. Operating a Model as a Service (a hosted model service), or an organization with over $1 billion in combined trailing-12-month revenue, requires a separate commercial license from Mistral. That requirement does not cover temporary internal evaluation or testing that is not offered to third parties, or usage via Mistral's own products."
+      },
+      {
+        question: "What are the NemoChonks?",
+        answer: "NemoChonks is Mistral's official nickname for the first two Mistral 5 models, Mistral 5 Nano and Mistral 5 Flash. The 17 December 2026 announcement says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\""
+      },
+      {
+        question: "How much do Mistral 5 Nano and Flash cost?",
+        answer: "Mistral's 17 December 2026 announcement lists Public Preview API prices: Mistral 5 Flash is $0.21 / 1M input tokens, $0.025 / 1M cached input tokens, and $0.60 / 1M output tokens; Mistral 5 Nano is $0.105 / 1M input tokens, $0.0125 / 1M cached input tokens, and $0.30 / 1M output tokens. These are list prices and can change. This review did not call the API."
+      }
+    ],
+    furtherReading: [
+      { label: "Mistral: Mistral 5. Nano and Flash (17 December 2026)", url: "https://mistral.ai/news/mistral-5/" },
+      { label: "Mistral Docs: Mistral 5 Nano", url: "https://docs.mistral.ai/models/mistral-5-nano" },
+      { label: "Mistral Docs: Mistral 5 Flash", url: "https://docs.mistral.ai/models/mistral-5-flash" },
+      { label: "Hugging Face: NemoChonk-Nano-95B-A7B-Preview", url: "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" },
+      { label: "Hugging Face: NemoChonk-Flash-422B-A24B-Preview", url: "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" },
+      { label: "Hugging Face: NemoChonk-Nano LICENSE.md", url: "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md" },
+      { label: "Hugging Face: NemoChonk-Flash LICENSE.md", url: "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md" }
+    ]
   }
 ];
