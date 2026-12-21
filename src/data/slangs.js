@@ -5051,5 +5051,91 @@ export const slangs = [
       { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
       { label: "AI Slang: GPT Live vs Voice Mode", url: "/articles/gpt-live-vs-voice-mode" }
     ]
+  },
+  {
+    word: "Gemini Helium",
+    definition: "Gemini Helium is a Google AI model introduced on 18 December 2026 for speed, efficiency, and high-volume tasks. Google describes it as bringing \"best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks,\" and compares it with the earlier Gemini Hydrogen. Its API model code is gemini-helium.",
+    origin: "Google announced Gemini Helium in the blog post \"Introducing Gemini Helium,\" dated 18 December 2026 and written by Koray Kavukcuoglu (SVP, Google DeepMind and Chief AI Architect, Google). Google says Helium succeeds Gemini Hydrogen (gemini-4-hydrogen, which remains available with no shutdown date announced), delivering stronger performance with lower latency and cost, and matching Hydrogen's top intelligence score at its default thinking setting while using over 40% fewer output tokens. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: The agent workflow sent routine file lookups to gemini-helium and left planning to a larger model.",
+      "Illustrative usage example, not a quote: We switched the high-volume summarization job to Gemini Helium to lower latency and cost."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's announcement on the Google blog dated 18 December 2026, the Gemini API model page for Gemini Helium, and the Gemini API models list, on 21 December 2026 (Beijing). Benchmark scores, speed, and cost comparisons are Google's own claims, not results from our own evaluation. We did not call the API.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    lastChecked: "2026-12-21",
+    dateModified: "2026-12-21",
+    plainEnglish: "Gemini Helium is Google's newer fast model for work that runs often or in parallel, such as coding edits, tool calls, and multi-step everyday tasks. Google says it is faster and cheaper per task than Gemini Hydrogen while keeping strong quality. Developers call it with the model code gemini-helium, and it is also rolling out in the Gemini app and other Google products.",
+    relatedTerms: ["Gemini 4 Neon", "Gemini Live Duplex 1", "Gemini 4 Live", "Subagent"],
+    seoTitle: "What Is Gemini Helium? Google's Fast Model for High-Volume Work",
+    seoDescription: "Gemini Helium explained: Google's December 18, 2026 model for fast, low-cost, high-volume work, its gemini-helium API code, price, and comparison with Hydrogen.",
+    pageHeading: "What Is Gemini Helium?",
+    extraSections: [
+      {
+        heading: "What Google announced",
+        paragraphs: [
+          "Google released Gemini Helium on 18 December 2026. The announcement, \"Introducing Gemini Helium,\" is by Koray Kavukcuoglu, SVP of Google DeepMind and Chief AI Architect at Google. Google aims the model at high-volume workloads, parallel subagents, and complex everyday tasks.",
+          "Google says Helium succeeds Gemini Hydrogen (gemini-4-hydrogen). Hydrogen remains available, and Google has announced no shutdown date. Google reports that Helium delivers stronger performance with lower latency and cost, and that at its default thinking setting it matches Hydrogen's top intelligence score while using over 40% fewer output tokens.",
+          "Google also reports an AutomationBench v1.5 score of 52.0%, an Artificial Analysis Intelligence Index v5.1 score of 55, and 20%–30% lower coding costs. Those benchmark, speed, and cost figures are Google's own claims, not results from our own evaluation. We did not call the API."
+        ]
+      },
+      {
+        heading: "Model code, inputs, and limits",
+        paragraphs: [
+          "The stable Gemini API model code is gemini-helium. Documented inputs are text, image, video, audio, and documents. The documented output is text.",
+          "The model page lists a unified context window of 1,048,576 tokens. Max output is 65,536 tokens by default, and up to 1,048,576 tokens. Developers can set five thinking levels: minimal, low, medium, high (the default), and xhigh.",
+          "The same model page says Gemini Helium does not support audio generation, image generation, the Live API, or explicit caching. It does support implicit context caching, listed at $0.075 per 1 million tokens on the paid tier."
+        ]
+      },
+      {
+        heading: "Price and availability",
+        paragraphs: [
+          "Paid-tier list pricing on the Gemini Helium model page is $1.50 per 1 million input tokens and $7.50 per 1 million output tokens, including thinking tokens. A free tier is also listed. These are list prices and can change.",
+          "Gemini Hydrogen shares the same list token rates, $1.50 input and $7.50 output per 1 million tokens. Google's lower-cost claim therefore comes from using fewer output tokens per task, not from lower per-token list prices. That cost comparison is Google's claim, not a measurement from this site.",
+          "Google says Helium is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Google Search for Google AI Pro and Ultra subscribers. In the Gemini app, free-tier users get Helium via auto model selection when it is the appropriate model for the prompt. Google also says Helium is the default model for the new Gemini agent. This review did not sign in to those products or call the API."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Gemini 4 Neon, already in this glossary at /terms/gemini-4-neon, is Google's higher-tier Gemini 4 model for complex coding and analytical reasoning, with the API ID gemini-4-neon. Gemini Helium is the later fast model for high-volume work, with the model code gemini-helium. The two IDs are not interchangeable.",
+          "Gemini Live Duplex 1 (/terms/gemini-live-duplex-1) and Gemini 4 Live (/terms/gemini-4-live), also already in this glossary, are Google's real-time voice and video models. Gemini Helium's model page lists the Live API as not supported. Helium is a text-output model for high-volume tasks, not a live conversation model.",
+          "Subagent (/terms/subagent), also in this glossary, is the concept of a specialized helper agent that a main agent delegates work to. Google describes Gemini Helium as suited to parallel subagents. The model name is not a synonym for the subagent concept."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini Helium?",
+        answer: "Gemini Helium is a Google AI model introduced on 18 December 2026 for speed, efficiency, and high-volume tasks. Google describes it as bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. The API model code is gemini-helium."
+      },
+      {
+        question: "When was Gemini Helium released?",
+        answer: "Google announced Gemini Helium on 18 December 2026 in the blog post \"Introducing Gemini Helium,\" written by Koray Kavukcuoglu. This review did not sign in to Google products to see when a given account could select the model."
+      },
+      {
+        question: "What is the Gemini Helium model code?",
+        answer: "The stable Gemini API model code is gemini-helium. That code is a model ID, not a Gemini app plan name."
+      },
+      {
+        question: "How is Gemini Helium different from Gemini Hydrogen?",
+        answer: "Google says Helium succeeds Gemini Hydrogen (gemini-4-hydrogen), which remains available with no shutdown date announced. Google claims stronger performance with lower latency and cost, and says Helium matches Hydrogen's top intelligence score at its default thinking setting while using over 40% fewer output tokens. Those comparisons are Google's claims, not results from our own evaluation."
+      },
+      {
+        question: "How much does Gemini Helium cost?",
+        answer: "On the Gemini Helium model page, paid-tier list pricing is $1.50 per 1 million input tokens and $7.50 per 1 million output tokens, including thinking tokens, with a free tier also listed. Gemini Hydrogen shares those same list token rates, so Google's lower-cost claim comes from using fewer output tokens per task rather than lower per-token list prices. These are list prices and can change. We did not call the API."
+      },
+      {
+        question: "Where can I use Gemini Helium?",
+        answer: "Google says Helium is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Google Search for Google AI Pro and Ultra subscribers. In the Gemini app, free-tier users access it via auto model selection when it is the appropriate model. Google also says it is the default model for the new Gemini agent. This review did not sign in to those products."
+      }
+    ],
+    furtherReading: [
+      { label: "Google Blog — Introducing Gemini Helium", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" },
+      { label: "Google AI for Developers — Gemini Helium API docs", url: "https://ai.google.dev/gemini-api/docs/models/gemini-helium" },
+      { label: "SiliconANGLE — Foundation Friday: Google, OpenAI and Meta release new AI models", url: "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/" }
+    ]
   }
 ];
