@@ -5139,6 +5139,104 @@ export const slangs = [
     ]
   },
   {
+    word: "Claude Opus 5.6",
+    definition: "Claude Opus 5.6 is an Anthropic Claude model released on 21 December 2026 for long-running agentic coding and knowledge work. Anthropic describes it as a substantial improvement on Claude Opus 5.5 at the same price. It launched together with Claude Sonnet 5.6, a faster model for everyday coding and professional work. Its Claude API model ID is claude-opus-5-6.",
+    origin: "Anthropic announced Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026 in the announcement \"Claude Opus 5.6 and Claude Sonnet 5.6,\" and the Claude changelog lists both as generally available on that date. Anthropic says Opus 5.6 is more conscientious than Opus 5.5, reading sources deeply and doing more to check its work, and highlights improvements in vision and spatial awareness. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We moved the long refactoring agent from Opus 5.5 to claude-opus-5-6.",
+      "Illustrative usage example, not a quote: For routine bug fixes, the team used Claude Sonnet 5.6 and kept Opus 5.6 for the hardest reviews."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Anthropic's announcement dated 21 December 2026, the Claude changelog entry for Claude Opus 5.6 and Claude Sonnet 5.6, and the Claude Platform model pages for both models, on 22 December 2026 (Beijing). Benchmark scores and capability comparisons are Anthropic's own claims, not results from our own evaluation. We did not call the API.",
+    sourceUrl: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    lastChecked: "2026-12-22",
+    dateModified: "2026-12-22",
+    plainEnglish: "Claude Opus 5.6 is Anthropic's newest Opus model, meant for hard jobs that can run for hours, such as auditing a large codebase or tracing an outage. Claude Sonnet 5.6, released the same day, is the cheaper, faster option for everyday tasks like bug fixes and reports, and it is the default model on Claude's Free plan. Developers call them with the model IDs claude-opus-5-6 and claude-sonnet-5-6.",
+    relatedTerms: ["Claude Opus 5", "Claude Fable 5.2", "Claude Haiku 5.5"],
+    seoTitle: "What Is Claude Opus 5.6? Anthropic's December 2026 Opus Model",
+    seoDescription: "Claude Opus 5.6 explained: Anthropic's December 21, 2026 Opus model for long-running coding and knowledge work, its claude-opus-5-6 ID, price, and Sonnet 5.6.",
+    pageHeading: "What Is Claude Opus 5.6?",
+    extraSections: [
+      {
+        heading: "What Anthropic announced",
+        paragraphs: [
+          "Anthropic released Claude Opus 5.6 on 21 December 2026, together with Claude Sonnet 5.6. Anthropic describes Opus 5.6 as a substantial improvement on Claude Opus 5.5 at the same price. Anthropic says Opus 5.6 can work for hours with little steering on complex jobs, such as auditing a large codebase or tracing an outage to its root cause.",
+          "Anthropic describes Claude Sonnet 5.6 as built for everyday coding and high-volume professional work, including bug fixes, drafting reports, and filling in forms. Anthropic made Sonnet 5.6 the new default model on claude.ai's Free plan. Both models are also rolling out in Claude Duet, Anthropic's proactive agent for everyday work.",
+          "Anthropic published benchmark scores and capability comparisons in the announcement. Those figures are Anthropic's own claims, not results from our own evaluation. We did not call the API."
+        ]
+      },
+      {
+        heading: "Model IDs, context, and limits",
+        paragraphs: [
+          "The Claude Platform model IDs are claude-opus-5-6 and claude-sonnet-5-6. Amazon Bedrock lists the model IDs global.anthropic.claude-opus-5-6 and global.anthropic.claude-sonnet-5-6.",
+          "Claude Platform model pages list both models with a 1M-token context window, 128K max output tokens, text and image input, text output, and an October 2026 knowledge cutoff. Adaptive thinking is always on for both models and is controlled with effort. The documented default effort is medium.",
+          "Per the Claude changelog, on both models structured outputs no longer guarantee a schema match and thinking summaries no longer stream."
+        ]
+      },
+      {
+        heading: "Price and availability",
+        paragraphs: [
+          "List pricing matches the 5.5 generation. Opus 5.6 is $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 is $2 per million input tokens and $10 per million output tokens. Prompt caching is listed at $5 / $8 / $0.20 per million tokens for Opus 5.6 (5-minute cache write, 1-hour cache write, and cache read) and $2.50 / $4 / $0.10 for Sonnet 5.6. The Batch API is listed at a 50% discount. Opus 5.6 fast mode is listed at $8 per million input tokens and $40 per million output tokens, available on Google Cloud and coming soon to the Claude Platform. These are list prices and can change.",
+          "Anthropic says both models are available on the Claude Platform, AWS (Amazon Bedrock), Google Cloud, and Microsoft Foundry. On Microsoft Foundry, Claude Opus 5.6 requires selecting Hosted on Anthropic. In the Claude apps, both models are available on all paid plans, and the Free plan defaults to Sonnet 5.6.",
+          "On Enterprise, both models are off by default. An owner can enable them in Organization settings > Models. Anthropic says that on January 5, Enterprise access and defaults update based on current settings unless an owner opts out first. This review did not sign in to those products or call the API."
+        ]
+      },
+      {
+        heading: "Safeguards and data retention",
+        paragraphs: [
+          "Anthropic highlights safeguards covering biology, cybersecurity, a narrow set of AI research (LLM pretraining), and cryptography. In most cases, Anthropic says related requests are routed to earlier models. Anthropic also noted that it held back Opus 5.6's general release to strengthen protections.",
+          "Self-serve Claude Platform customers using Opus 5.6 require 30-day data retention unless their organization is eligible for zero data retention (ZDR). Anthropic's announcement also notes that Enterprise Frontier Safeguards (EFS) is not required for Opus 5.6. Sonnet 5.6 has no 30-day data retention requirement."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Claude Opus 5, already in this glossary at /terms/claude-opus-5, is Anthropic's July 2026 Opus-class model, with the Claude API ID claude-opus-5. Claude Opus 5.6 is the December 2026 Opus model, with the API ID claude-opus-5-6. The two IDs are not interchangeable.",
+          "Claude Fable 5.2 (/terms/claude-fable-5-2), also already in this glossary, is Anthropic's higher-priced generally available tier, listed at $8 per million input tokens and $40 per million output tokens in Anthropic's docs. Claude Opus 5.6 is listed at $4 / $20. Fable 5.2 is a different model name and ID, not a version of Opus 5.6.",
+          "Claude Haiku 5.5 (/terms/claude-haiku-5-5), also in this glossary, is Anthropic's lower-priced tier, listed from $0.10 per million input tokens and $0.50 per million output tokens. Haiku 5.5 is aimed at fast, high-volume work. Claude Opus 5.6 is the higher-capability Opus model for long-running coding and knowledge work. For a task-by-task comparison of Anthropic models, see /articles/best-anthropic-model-by-task."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Claude Opus 5.6?",
+        answer: "Claude Opus 5.6 is an Anthropic Claude model released on 21 December 2026 for long-running agentic coding and knowledge work. Anthropic describes it as a substantial improvement on Claude Opus 5.5 at the same price. The Claude API model ID is claude-opus-5-6."
+      },
+      {
+        question: "When was Claude Opus 5.6 released?",
+        answer: "Anthropic announced Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026. The Claude changelog lists both models as generally available on that date."
+      },
+      {
+        question: "What is the Claude Opus 5.6 model ID?",
+        answer: "The Claude Platform model ID is claude-opus-5-6. Amazon Bedrock lists global.anthropic.claude-opus-5-6. That ID is a model identifier, not a Claude subscription plan name."
+      },
+      {
+        question: "What is Claude Sonnet 5.6?",
+        answer: "Claude Sonnet 5.6 is the faster Claude model Anthropic released with Opus 5.6 on 21 December 2026 for everyday coding and professional work. Its Claude API model ID is claude-sonnet-5-6. Anthropic made it the default model on claude.ai's Free plan."
+      },
+      {
+        question: "How much do Claude Opus 5.6 and Sonnet 5.6 cost?",
+        answer: "Anthropic lists Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 per million input tokens and $10 per million output tokens, matching the 5.5 generation. Prompt caching, Batch API, and Opus 5.6 fast-mode rates are listed separately. These are list prices and can change. We did not call the API."
+      },
+      {
+        question: "Where can I use Claude Opus 5.6?",
+        answer: "Anthropic says Claude Opus 5.6 is available on the Claude Platform, AWS (Amazon Bedrock), Google Cloud, and Microsoft Foundry, where it requires selecting Hosted on Anthropic. In the Claude apps, it is available on all paid plans. On Enterprise, it is off by default until an owner enables it. This review did not sign in to those products."
+      }
+    ],
+    furtherReading: [
+      { label: "AI Slang: Claude Opus 5", url: "/terms/claude-opus-5" },
+      { label: "AI Slang: Claude Fable 5.2", url: "/terms/claude-fable-5-2" },
+      { label: "AI Slang: Claude Haiku 5.5", url: "/terms/claude-haiku-5-5" },
+      { label: "AI Slang: Best Anthropic Model by Task", url: "/articles/best-anthropic-model-by-task" },
+      { label: "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+      { label: "Claude changelog: Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" },
+      { label: "Claude Platform: Claude Opus 5.6", url: "https://platform.claude.com/docs/en/models/opus-5-6/overview.md" },
+      { label: "Claude Platform: Claude Sonnet 5.6", url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md" }
+    ]
+  },
+  {
     word: "Mistral 5",
     definition: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models in the family, Mistral 5 Nano and Mistral 5 Flash, which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window.",
     origin: "Mistral published \"Mistral 5. Nano and Flash\" on mistral.ai, dated 17 December 2026. The post says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\" It describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition, and notes they are preview releases with further improvements coming. This is a vendor product name, not a term coined by the AI slang community.",
