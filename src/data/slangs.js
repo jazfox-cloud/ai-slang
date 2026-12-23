@@ -4959,6 +4959,285 @@ export const slangs = [
     ]
   },
   {
+    word: "Gemini Live Duplex 1",
+    definition: "Gemini Live Duplex 1 is Google's full-duplex audio-visual model, announced on the Google blog on 16 December 2026 together with Gemini Live 1. Google describes it as its first full-duplex model that can see, listen, and talk at the same time, so a conversation does not have to wait for each speaker to finish. In the Gemini API, the model code is gemini-live-duplex-1, released on v1beta through the Live Interactions API.",
+    origin: "Google published \"Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\" on blog.google, dated 16 December 2026, by Slav Petrov and Tara Sainath of Google DeepMind. The post says both models share an upgraded foundation from Gemini 4 Live and adopt the naming system introduced with Gemini Transcribe 1. Gemini Live 1 is the sibling model for production voice agents and turn-based conversation (GA/Stable); this glossary entry covers Gemini Live Duplex 1 (released on v1beta) and mentions Gemini Live 1 only to tell the two names apart. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "The demo used Gemini Live Duplex 1, so the model kept talking while the sketch was still being drawn.",
+      "The API session set the model to gemini-live-duplex-1 for a full-duplex voice and camera call."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's announcement on blog.google dated 16 December 2026, the Gemini API model page for gemini-live-duplex-1, the Gemini API models list, the Live API overview, and the Gemini API pricing page, on 17 December 2026 (Beijing). Benchmark rankings and capability claims are Google's own descriptions or results Google cites, not results from our own evaluation. We did not sign in to Google AI Studio or call the API.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    lastChecked: "2026-12-17",
+    dateModified: "2026-12-17",
+    plainEnglish: "Gemini Live Duplex 1 is a Google model for spoken conversation that can keep listening and watching while it talks. Google says users can pause, drop in quick acknowledgements, or interrupt without forcing the model to stop and wait for its turn, while the model can also respond naturally as it listens. It can collaborate over a live 1 FPS camera or screen feed. Developers call it in the Gemini API as gemini-live-duplex-1. Google says it is optimized for English; for broad coverage across 70+ languages, Google points developers to Gemini Live 1.",
+    relatedTerms: ["Gemini 4 Live", "GPT Live", "Gemini Transcribe 1"],
+    seoTitle: "What Is Gemini Live Duplex 1? Google's Full-Duplex Audio-Visual Model",
+    seoDescription: "Gemini Live Duplex 1 explained: Google's December 16, 2026 full-duplex model that can see, listen, and talk at once, plus its API ID.",
+    pageHeading: "What Is Gemini Live Duplex 1?",
+    extraSections: [
+      {
+        heading: "What Google announced",
+        paragraphs: [
+          "Google announced Gemini Live Duplex 1 on 16 December 2026, together with Gemini Live 1. The blog post, “Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1,” is by Slav Petrov and Tara Sainath of Google DeepMind. Google describes Gemini Live Duplex 1 as its first full-duplex model that can see, listen, and talk at the same time on a single continuous timeline, so a conversation does not have to wait for each speaker to finish.",
+          "Google says you can try both models in Google AI Studio and build with them via the Live Interactions API. The same post says Gemini Live 1 is available on mobile in the Gemini app. It does not say that Gemini Live Duplex 1 is available in the consumer Gemini app. This entry does not treat Duplex 1 as a generally available mobile-app release.",
+          "The post says both models share an upgraded foundation from Gemini 4 Live and adopt the naming system introduced with Gemini Transcribe 1. Those statements are Google's. This review did not sign in to Google AI Studio or call the API."
+        ]
+      },
+      {
+        heading: "How it differs from Gemini Live 1",
+        paragraphs: [
+          "Google's docs describe Gemini Live 1 as a GA/Stable model for turn-based conversational agents, with coverage across 70+ languages. Gemini Live Duplex 1 is a different model. It is released on v1beta, for full-duplex, overlapping audio-visual peers, and primarily optimized for English. Google's blog says it supports 2000+ voices. The Live API overview describes those as preset voices and says voice replication is not supported on Duplex 1. The overview also says performance, consistency, and voice quality in other languages may vary, and points developers who need broad coverage across 70+ languages to Gemini Live 1.",
+          "Gemini Live 1 is the sibling name from the same 16 December 2026 announcement. This glossary mentions it only to tell the two names apart. It does not give Gemini Live 1 a separate term page, and it does not treat the two model codes as interchangeable."
+        ]
+      },
+      {
+        heading: "Model ID, availability, and official prices",
+        paragraphs: [
+          "The Gemini API model code is gemini-live-duplex-1. The model page and the models list say it is released on v1beta through the Live Interactions API, and that it is available on both the Free and Paid tiers. The Live API overview says third-party partner platforms do not yet support gemini-live-duplex-1 or the Live Interactions API. This entry does not treat those partner platforms as a current way to call Duplex 1.",
+          "Official Gemini API prices, as read on 16 December 2026 (Pacific Time), in U.S. dollars: on the free tier, session audio and session audio plus video are free of charge. On the paid tier, audio is $0.09 per minute, billed per second. Audio plus 1 FPS video is $0.105 per minute, billed per second, which the pricing table breaks out as $0.09 for audio plus $0.015 for video. Paid-tier thinking tokens are $1.50 per 1 million input tokens and $7.50 per 1 million output tokens. The pricing table lists a standby rate of $0.02 per minute as coming soon. That standby rate is not a current charge. These are list prices and can change. This review did not call the API."
+        ]
+      },
+      {
+        heading: "Limits Google documents",
+        paragraphs: [
+          "Google's model page says Gemini Live Duplex 1 should not be used for always-on applications, because continuous listening can capture bystanders' audio and video. It says developers must inform users and obtain any consent the law requires.",
+          "Documented API limits include concurrent session limits. Sessions require \"store\": false. The model page says voice replication is not supported, and that cross-session resumption is not supported. Those limits are Google's documentation. This review did not sign in to check a live account quota."
+        ]
+      },
+      {
+        heading: "How it differs from entries already in this glossary",
+        paragraphs: [
+          "Gemini 4 Live, already in this glossary, is Google's December 2, 2026 real-time audio model, with the API ID gemini-4-live. Google's announcement says Gemini Live Duplex 1 and Gemini Live 1 share an upgraded foundation from that earlier live audio model. Duplex 1 is a later full-duplex model with its own model code, gemini-live-duplex-1. It is not a new name for gemini-4-live.",
+          "GPT Live, also in this glossary, is this site's shorthand for ChatGPT's live voice mode. The guide GPT Live vs Voice Mode explains that ChatGPT phrasing. Gemini Live Duplex 1 is Google's product name for a full-duplex audio-visual model. This page does not treat the two as the same feature.",
+          "Gemini Transcribe 1, also in this glossary, is Google's December 10, 2026 speech-to-text model, with the API ID gemini-transcribe-1. Google says Gemini Live Duplex 1 adopts the naming system introduced with that release. Transcribe 1 returns text. Duplex 1 holds a spoken, overlapping audio-visual conversation. They are different model IDs."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini Live Duplex 1?",
+        answer: "Gemini Live Duplex 1 is Google's full-duplex audio-visual model, announced on 16 December 2026 together with Gemini Live 1. Google describes it as its first full-duplex model that can see, listen, and talk at the same time. The Gemini API model code is gemini-live-duplex-1, released on v1beta through the Live Interactions API."
+      },
+      {
+        question: "When was Gemini Live Duplex 1 announced?",
+        answer: "Google's blog post is dated 16 December 2026. The post, by Slav Petrov and Tara Sainath of Google DeepMind, announces Gemini Live Duplex 1 together with Gemini Live 1. This review did not sign in to Google AI Studio to see when a given account could select the model."
+      },
+      {
+        question: "What is the API model ID for Gemini Live Duplex 1?",
+        answer: "The Gemini API model code is gemini-live-duplex-1. Google's model page and models list say it is released on v1beta through the Live Interactions API, on both the Free and Paid tiers. That code is a model ID, not a consumer Gemini app setting."
+      },
+      {
+        question: "How is Gemini Live Duplex 1 different from Gemini Live 1?",
+        answer: "Google's docs describe Gemini Live 1 as a GA/Stable model for turn-based conversational agents, with coverage across 70+ languages. Gemini Live Duplex 1 is released on v1beta for full-duplex, overlapping audio-visual peers, and is primarily optimized for English, with preset voices. Google's blog notes 2000+ voices. The announcement lists Gemini Live 1, not Duplex 1, as available on mobile in the Gemini app. Google says you can try both in Google AI Studio and build with them via the Live Interactions API. This glossary does not give Gemini Live 1 a separate page."
+      },
+      {
+        question: "How is it different from Gemini 4 Live?",
+        answer: "Gemini 4 Live (gemini-4-live) is Google's December 2, 2026 real-time audio model, already in this glossary. Google says Gemini Live Duplex 1 shares an upgraded foundation from that model. Duplex 1 is the later full-duplex model that can see, listen, and talk at the same time, with the model code gemini-live-duplex-1. The two IDs are not interchangeable."
+      },
+      {
+        question: "How much does Gemini Live Duplex 1 cost in the Gemini API?",
+        answer: "On the official Gemini API pricing page as read on 16 December 2026 (Pacific Time), the free tier lists session audio and session audio plus video as free of charge. Paid-tier audio is $0.09 per minute, billed per second. Paid-tier audio plus 1 FPS video is $0.105 per minute, billed per second ($0.09 audio plus $0.015 video). Paid-tier thinking tokens are $1.50 per 1 million input tokens and $7.50 per 1 million output tokens. A standby rate of $0.02 per minute is listed as coming soon, not as a current charge. These are list prices and can change. This review did not call the API."
+      }
+    ],
+    furtherReading: [
+      { label: "Google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (16 December 2026)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" },
+      { label: "Gemini API docs: Gemini Live Duplex 1 (gemini-live-duplex-1)", url: "https://aistudio.google.com/docs/models/gemini-live-duplex-1" },
+      { label: "Gemini API docs: Models", url: "https://ai.google.dev/gemini-api/docs/models" },
+      { label: "Gemini API docs: Live API overview", url: "https://ai.google.dev/gemini-api/docs/live-api" },
+      { label: "Gemini Developer API pricing", url: "https://ai.google.dev/gemini-api/docs/pricing" },
+      { label: "AI Slang: GPT Live vs Voice Mode", url: "/articles/gpt-live-vs-voice-mode" }
+    ]
+  },
+  {
+    word: "Gemini Helium",
+    definition: "Gemini Helium is a Google AI model introduced on 18 December 2026 for speed, efficiency, and high-volume tasks. Google describes it as bringing \"best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks,\" and compares it with the earlier Gemini Hydrogen. Its API model code is gemini-helium.",
+    origin: "Google announced Gemini Helium in the blog post \"Introducing Gemini Helium,\" dated 18 December 2026 and written by Koray Kavukcuoglu (SVP, Google DeepMind and Chief AI Architect, Google). Google says Helium succeeds Gemini Hydrogen (gemini-4-hydrogen, which remains available with no shutdown date announced), delivering stronger performance with lower latency and cost, and matching Hydrogen's top intelligence score at its default thinking setting while using over 40% fewer output tokens. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: The agent workflow sent routine file lookups to gemini-helium and left planning to a larger model.",
+      "Illustrative usage example, not a quote: We switched the high-volume summarization job to Gemini Helium to lower latency and cost."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Google's announcement on the Google blog dated 18 December 2026, the Gemini API model page for Gemini Helium, and the Gemini API models list, on 21 December 2026 (Beijing). Benchmark scores, speed, and cost comparisons are Google's own claims, not results from our own evaluation. We did not call the API.",
+    sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    lastChecked: "2026-12-21",
+    dateModified: "2026-12-21",
+    plainEnglish: "Gemini Helium is Google's newer fast model for work that runs often or in parallel, such as coding edits, tool calls, and multi-step everyday tasks. Google says it is faster and cheaper per task than Gemini Hydrogen while keeping strong quality. Developers call it with the model code gemini-helium, and it is also rolling out in the Gemini app and other Google products.",
+    relatedTerms: ["Gemini 4 Neon", "Gemini Live Duplex 1", "Gemini 4 Live", "Subagent"],
+    seoTitle: "What Is Gemini Helium? Google's Fast Model for High-Volume Work",
+    seoDescription: "Gemini Helium explained: Google's December 18, 2026 model for fast, low-cost, high-volume work, its gemini-helium API code, price, and comparison with Hydrogen.",
+    pageHeading: "What Is Gemini Helium?",
+    extraSections: [
+      {
+        heading: "What Google announced",
+        paragraphs: [
+          "Google released Gemini Helium on 18 December 2026. The announcement, \"Introducing Gemini Helium,\" is by Koray Kavukcuoglu, SVP of Google DeepMind and Chief AI Architect at Google. Google aims the model at high-volume workloads, parallel subagents, and complex everyday tasks.",
+          "Google says Helium succeeds Gemini Hydrogen (gemini-4-hydrogen). Hydrogen remains available, and Google has announced no shutdown date. Google reports that Helium delivers stronger performance with lower latency and cost, and that at its default thinking setting it matches Hydrogen's top intelligence score while using over 40% fewer output tokens.",
+          "Google also reports an AutomationBench v1.5 score of 52.0%, an Artificial Analysis Intelligence Index v5.1 score of 55, and 20%–30% lower coding costs. Those benchmark, speed, and cost figures are Google's own claims, not results from our own evaluation. We did not call the API."
+        ]
+      },
+      {
+        heading: "Model code, inputs, and limits",
+        paragraphs: [
+          "The stable Gemini API model code is gemini-helium. Documented inputs are text, image, video, audio, and documents. The documented output is text.",
+          "The model page lists a unified context window of 1,048,576 tokens. Max output is 65,536 tokens by default, and up to 1,048,576 tokens. Developers can set five thinking levels: minimal, low, medium, high (the default), and xhigh.",
+          "The same model page says Gemini Helium does not support audio generation, image generation, the Live API, or explicit caching. It does support implicit context caching, listed at $0.075 per 1 million tokens on the paid tier."
+        ]
+      },
+      {
+        heading: "Price and availability",
+        paragraphs: [
+          "Paid-tier list pricing on the Gemini Helium model page is $1.50 per 1 million input tokens and $7.50 per 1 million output tokens, including thinking tokens. A free tier is also listed. These are list prices and can change.",
+          "Gemini Hydrogen shares the same list token rates, $1.50 input and $7.50 output per 1 million tokens. Google's lower-cost claim therefore comes from using fewer output tokens per task, not from lower per-token list prices. That cost comparison is Google's claim, not a measurement from this site.",
+          "Google says Helium is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Google Search for Google AI Pro and Ultra subscribers. In the Gemini app, free-tier users get Helium via auto model selection when it is the appropriate model for the prompt. Google also says Helium is the default model for the new Gemini agent. This review did not sign in to those products or call the API."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Gemini 4 Neon, already in this glossary at /terms/gemini-4-neon, is Google's higher-tier Gemini 4 model for complex coding and analytical reasoning, with the API ID gemini-4-neon. Gemini Helium is the later fast model for high-volume work, with the model code gemini-helium. The two IDs are not interchangeable.",
+          "Gemini Live Duplex 1 (/terms/gemini-live-duplex-1) and Gemini 4 Live (/terms/gemini-4-live), also already in this glossary, are Google's real-time voice and video models. Gemini Helium's model page lists the Live API as not supported. Helium is a text-output model for high-volume tasks, not a live conversation model.",
+          "Subagent (/terms/subagent), also in this glossary, is the concept of a specialized helper agent that a main agent delegates work to. Google describes Gemini Helium as suited to parallel subagents. The model name is not a synonym for the subagent concept."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Gemini Helium?",
+        answer: "Gemini Helium is a Google AI model introduced on 18 December 2026 for speed, efficiency, and high-volume tasks. Google describes it as bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. The API model code is gemini-helium."
+      },
+      {
+        question: "When was Gemini Helium released?",
+        answer: "Google announced Gemini Helium on 18 December 2026 in the blog post \"Introducing Gemini Helium,\" written by Koray Kavukcuoglu. This review did not sign in to Google products to see when a given account could select the model."
+      },
+      {
+        question: "What is the Gemini Helium model code?",
+        answer: "The stable Gemini API model code is gemini-helium. That code is a model ID, not a Gemini app plan name."
+      },
+      {
+        question: "How is Gemini Helium different from Gemini Hydrogen?",
+        answer: "Google says Helium succeeds Gemini Hydrogen (gemini-4-hydrogen), which remains available with no shutdown date announced. Google claims stronger performance with lower latency and cost, and says Helium matches Hydrogen's top intelligence score at its default thinking setting while using over 40% fewer output tokens. Those comparisons are Google's claims, not results from our own evaluation."
+      },
+      {
+        question: "How much does Gemini Helium cost?",
+        answer: "On the Gemini Helium model page, paid-tier list pricing is $1.50 per 1 million input tokens and $7.50 per 1 million output tokens, including thinking tokens, with a free tier also listed. Gemini Hydrogen shares those same list token rates, so Google's lower-cost claim comes from using fewer output tokens per task rather than lower per-token list prices. These are list prices and can change. We did not call the API."
+      },
+      {
+        question: "Where can I use Gemini Helium?",
+        answer: "Google says Helium is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Google Search for Google AI Pro and Ultra subscribers. In the Gemini app, free-tier users access it via auto model selection when it is the appropriate model. Google also says it is the default model for the new Gemini agent. This review did not sign in to those products."
+      }
+    ],
+    furtherReading: [
+      { label: "Google Blog — Introducing Gemini Helium", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" },
+      { label: "Google AI for Developers — Gemini Helium API docs", url: "https://ai.google.dev/gemini-api/docs/models/gemini-helium" },
+      { label: "SiliconANGLE — Foundation Friday: Google, OpenAI and Meta release new AI models", url: "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/" }
+    ]
+  },
+  {
+    word: "Claude Opus 5.6",
+    definition: "Claude Opus 5.6 is an Anthropic Claude model released on 21 December 2026 for long-running agentic coding and knowledge work. Anthropic describes it as a substantial improvement on Claude Opus 5.5 at the same price. It launched together with Claude Sonnet 5.6, a faster model for everyday coding and professional work. Its Claude API model ID is claude-opus-5-6.",
+    origin: "Anthropic announced Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026 in the announcement \"Claude Opus 5.6 and Claude Sonnet 5.6,\" and the Claude changelog lists both as generally available on that date. Anthropic says Opus 5.6 is more conscientious than Opus 5.5, reading sources deeply and doing more to check its work, and highlights improvements in vision and spatial awareness. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We moved the long refactoring agent from Opus 5.5 to claude-opus-5-6.",
+      "Illustrative usage example, not a quote: For routine bug fixes, the team used Claude Sonnet 5.6 and kept Opus 5.6 for the hardest reviews."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Anthropic's announcement dated 21 December 2026, the Claude changelog entry for Claude Opus 5.6 and Claude Sonnet 5.6, and the Claude Platform model pages for both models, on 22 December 2026 (Beijing). Benchmark scores and capability comparisons are Anthropic's own claims, not results from our own evaluation. We did not call the API.",
+    sourceUrl: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    lastChecked: "2026-12-22",
+    dateModified: "2026-12-22",
+    plainEnglish: "Claude Opus 5.6 is Anthropic's newest Opus model, meant for hard jobs that can run for hours, such as auditing a large codebase or tracing an outage. Claude Sonnet 5.6, released the same day, is the cheaper, faster option for everyday tasks like bug fixes and reports, and it is the default model on Claude's Free plan. Developers call them with the model IDs claude-opus-5-6 and claude-sonnet-5-6.",
+    relatedTerms: ["Claude Opus 5", "Claude Fable 5.2", "Claude Haiku 5.5"],
+    seoTitle: "What Is Claude Opus 5.6? Anthropic's December 2026 Opus Model",
+    seoDescription: "Claude Opus 5.6 explained: Anthropic's December 21, 2026 Opus model for long-running coding and knowledge work, its claude-opus-5-6 ID, price, and Sonnet 5.6.",
+    pageHeading: "What Is Claude Opus 5.6?",
+    extraSections: [
+      {
+        heading: "What Anthropic announced",
+        paragraphs: [
+          "Anthropic released Claude Opus 5.6 on 21 December 2026, together with Claude Sonnet 5.6. Anthropic describes Opus 5.6 as a substantial improvement on Claude Opus 5.5 at the same price. Anthropic says Opus 5.6 can work for hours with little steering on complex jobs, such as auditing a large codebase or tracing an outage to its root cause.",
+          "Anthropic describes Claude Sonnet 5.6 as built for everyday coding and high-volume professional work, including bug fixes, drafting reports, and filling in forms. Anthropic made Sonnet 5.6 the new default model on claude.ai's Free plan. Both models are also rolling out in Claude Duet, Anthropic's proactive agent for everyday work.",
+          "Anthropic published benchmark scores and capability comparisons in the announcement. Those figures are Anthropic's own claims, not results from our own evaluation. We did not call the API."
+        ]
+      },
+      {
+        heading: "Model IDs, context, and limits",
+        paragraphs: [
+          "The Claude Platform model IDs are claude-opus-5-6 and claude-sonnet-5-6. Amazon Bedrock lists the model IDs global.anthropic.claude-opus-5-6 and global.anthropic.claude-sonnet-5-6.",
+          "Claude Platform model pages list both models with a 1M-token context window, 128K max output tokens, text and image input, text output, and an October 2026 knowledge cutoff. Adaptive thinking is always on for both models and is controlled with effort. The documented default effort is medium.",
+          "Per the Claude changelog, on both models structured outputs no longer guarantee a schema match and thinking summaries no longer stream."
+        ]
+      },
+      {
+        heading: "Price and availability",
+        paragraphs: [
+          "List pricing matches the 5.5 generation. Opus 5.6 is $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 is $2 per million input tokens and $10 per million output tokens. Prompt caching is listed at $5 / $8 / $0.20 per million tokens for Opus 5.6 (5-minute cache write, 1-hour cache write, and cache read) and $2.50 / $4 / $0.10 for Sonnet 5.6. The Batch API is listed at a 50% discount. Opus 5.6 fast mode is listed at $8 per million input tokens and $40 per million output tokens, available on Google Cloud and coming soon to the Claude Platform. These are list prices and can change.",
+          "Anthropic says both models are available on the Claude Platform, AWS (Amazon Bedrock), Google Cloud, and Microsoft Foundry. On Microsoft Foundry, Claude Opus 5.6 requires selecting Hosted on Anthropic. In the Claude apps, both models are available on all paid plans, and the Free plan defaults to Sonnet 5.6.",
+          "On Enterprise, both models are off by default. An owner can enable them in Organization settings > Models. Anthropic says that on January 5, Enterprise access and defaults update based on current settings unless an owner opts out first. This review did not sign in to those products or call the API."
+        ]
+      },
+      {
+        heading: "Safeguards and data retention",
+        paragraphs: [
+          "Anthropic highlights safeguards covering biology, cybersecurity, a narrow set of AI research (LLM pretraining), and cryptography. In most cases, Anthropic says related requests are routed to earlier models. Anthropic also noted that it held back Opus 5.6's general release to strengthen protections.",
+          "Self-serve Claude Platform customers using Opus 5.6 require 30-day data retention unless their organization is eligible for zero data retention (ZDR). Anthropic's announcement also notes that Enterprise Frontier Safeguards (EFS) is not required for Opus 5.6. Sonnet 5.6 has no 30-day data retention requirement."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Claude Opus 5, already in this glossary at /terms/claude-opus-5, is Anthropic's July 2026 Opus-class model, with the Claude API ID claude-opus-5. Claude Opus 5.6 is the December 2026 Opus model, with the API ID claude-opus-5-6. The two IDs are not interchangeable.",
+          "Claude Fable 5.2 (/terms/claude-fable-5-2), also already in this glossary, is Anthropic's higher-priced generally available tier, listed at $8 per million input tokens and $40 per million output tokens in Anthropic's docs. Claude Opus 5.6 is listed at $4 / $20. Fable 5.2 is a different model name and ID, not a version of Opus 5.6.",
+          "Claude Haiku 5.5 (/terms/claude-haiku-5-5), also in this glossary, is Anthropic's lower-priced tier, listed from $0.10 per million input tokens and $0.50 per million output tokens. Haiku 5.5 is aimed at fast, high-volume work. Claude Opus 5.6 is the higher-capability Opus model for long-running coding and knowledge work. For a task-by-task comparison of Anthropic models, see /articles/best-anthropic-model-by-task."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Claude Opus 5.6?",
+        answer: "Claude Opus 5.6 is an Anthropic Claude model released on 21 December 2026 for long-running agentic coding and knowledge work. Anthropic describes it as a substantial improvement on Claude Opus 5.5 at the same price. The Claude API model ID is claude-opus-5-6."
+      },
+      {
+        question: "When was Claude Opus 5.6 released?",
+        answer: "Anthropic announced Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026. The Claude changelog lists both models as generally available on that date."
+      },
+      {
+        question: "What is the Claude Opus 5.6 model ID?",
+        answer: "The Claude Platform model ID is claude-opus-5-6. Amazon Bedrock lists global.anthropic.claude-opus-5-6. That ID is a model identifier, not a Claude subscription plan name."
+      },
+      {
+        question: "What is Claude Sonnet 5.6?",
+        answer: "Claude Sonnet 5.6 is the faster Claude model Anthropic released with Opus 5.6 on 21 December 2026 for everyday coding and professional work. Its Claude API model ID is claude-sonnet-5-6. Anthropic made it the default model on claude.ai's Free plan."
+      },
+      {
+        question: "How much do Claude Opus 5.6 and Sonnet 5.6 cost?",
+        answer: "Anthropic lists Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 per million input tokens and $10 per million output tokens, matching the 5.5 generation. Prompt caching, Batch API, and Opus 5.6 fast-mode rates are listed separately. These are list prices and can change. We did not call the API."
+      },
+      {
+        question: "Where can I use Claude Opus 5.6?",
+        answer: "Anthropic says Claude Opus 5.6 is available on the Claude Platform, AWS (Amazon Bedrock), Google Cloud, and Microsoft Foundry, where it requires selecting Hosted on Anthropic. In the Claude apps, it is available on all paid plans. On Enterprise, it is off by default until an owner enables it. This review did not sign in to those products."
+      }
+    ],
+    furtherReading: [
+      { label: "AI Slang: Claude Opus 5", url: "/terms/claude-opus-5" },
+      { label: "AI Slang: Claude Fable 5.2", url: "/terms/claude-fable-5-2" },
+      { label: "AI Slang: Claude Haiku 5.5", url: "/terms/claude-haiku-5-5" },
+      { label: "AI Slang: Best Anthropic Model by Task", url: "/articles/best-anthropic-model-by-task" },
+      { label: "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+      { label: "Claude changelog: Claude Opus 5.6 and Claude Sonnet 5.6", url: "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" },
+      { label: "Claude Platform: Claude Opus 5.6", url: "https://platform.claude.com/docs/en/models/opus-5-6/overview.md" },
+      { label: "Claude Platform: Claude Sonnet 5.6", url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md" }
+    ]
+  }
+,
+  {
     word: "That's AI",
     definition: "A slang put-down, reported mostly among teenagers and gen Alpha, for something that seems fake, unbelievable, inauthentic, or cheap. The Guardian, in a 24 September 2026 column, described the kids' usage as “Something inauthentic, unbelievable or rubbish,” and noted that the thing being dismissed does not have to have been made by AI. According to the New York Times article of 13 December 2026, as republished by DNYUZ, over the past year the phrase “has become a popular pejorative, a way for young people to distance themselves from what appears fake or bogus.” The same words are also used literally, to say that a picture, video, or voice was generated by AI, so the meaning depends on context.",
     origin: "Who first said it is not established. The Guardian column of 24 September 2026 gave the phrase's age as “Brand new” and its appearance as “Primary schools everywhere,” describing gen Alpha as having “broadened the definition of AI to make it equivalent to “bullshit”.” According to the New York Times article of 13 December 2026, as republished by DNYUZ, about a year before that article Nicole Holliday, an associate professor of linguistics at the University of California, Berkeley, nominated “That's A.I.” for the American Dialect Society's Word of the Year, and said “it's pejorative in the same way that ‘fake news’ is.” The phrase was not the society's 2025 word of the year, which was “slop,” but it won top votes in the “most useful” category.",
