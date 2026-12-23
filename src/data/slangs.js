@@ -5235,5 +5235,91 @@ export const slangs = [
       { label: "Claude Platform: Claude Opus 5.6", url: "https://platform.claude.com/docs/en/models/opus-5-6/overview.md" },
       { label: "Claude Platform: Claude Sonnet 5.6", url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md" }
     ]
+  },
+  {
+    word: "RAMageddon",
+    definition: "RAMageddon is a nickname for the shortage of memory chips, such as the RAM used in laptops, phones, and other devices, that has driven up prices and limited availability. It is a blend of RAM, short for random-access memory, and Armageddon. Much of the shortage is tied to AI: data centers built for AI need huge amounts of memory, and chipmakers have shifted supply toward them and away from consumer electronics. CNET named RAMageddon its 2026 Word of the Year on 22 December 2026.",
+    origin: "RAMageddon combines RAM with Armageddon, and Wiktionary lists its etymology as RAM plus -ageddon. CNET says the term first emerged at the turn of 2026, and Wikipedia's article on the 2025–present global memory supply shortage notes that media outlets have also called the shortage RAMmageddon or the RAMpocalypse. Tech outlets used the word through 2026, including Tom's Guide in February and CNET in a May explainer. On 22 December 2026, CNET chose RAMageddon as its first Word of the Year. This glossary does not identify who coined the word.",
+    examples: [
+      "Illustrative usage example, not a quote: RAMageddon hit my upgrade budget, and a basic RAM kit now costs more than my old laptop did.",
+      "Illustrative usage example, not a quote: Between RAMageddon and higher phone prices, we decided to keep our current devices for another year."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "community",
+    sourceNote: "Verified on 23 December 2026 (Beijing) against CNET's 2026 Word of the Year article (22 December 2026), CNET's explainer \"What Is RAMageddon?\" (15 May 2026), the Wiktionary entry for RAMageddon, and Tom's Guide (23 February 2026). Spelling variants RAMmageddon and RAMpocalypse are noted from Wikipedia's \"2025–present global memory supply shortage\" article and Yahoo Tech. Statements about prices, supply, and forecasts are the cited outlets' reporting, not measurements by this site. This entry does not predict when memory prices will fall.",
+    sourceUrl: "https://www.cnet.com/tech/word-of-the-year-2026/",
+    lastChecked: "2026-12-23",
+    dateModified: "2026-12-23",
+    plainEnglish: "RAMageddon is a dramatic name for the memory-chip crunch. AI data centers need a lot of memory, including a fast type called high-bandwidth memory (HBM), so memory makers have put more of their production toward AI and server customers. That leaves less supply for the memory inside everyday products, and prices for laptops, phones, graphics cards, and RAM upgrades have gone up. The word is sometimes spelled RAMmageddon.",
+    relatedTerms: ["GPU Rich / GPU Poor", "LLM Burnout", "Slopaganda"],
+    seoTitle: "What Is RAMageddon? The AI Memory Shortage Nickname",
+    seoDescription: "RAMageddon meaning: the nickname for the AI-driven memory-chip shortage that pushed up laptop and phone prices, why it happens, and the RAMmageddon spelling.",
+    pageHeading: "What Is RAMageddon?",
+    extraSections: [
+      {
+        heading: "What RAMageddon means",
+        paragraphs: [
+          "RAMageddon is a nickname for the global memory-chip supply shortage that has driven up prices and limited availability of laptops, phones, graphics cards, and other devices. CNET describes it as a nickname for the AI-driven memory shortage affecting consumer electronics.",
+          "Wiktionary defines RAMageddon as a colloquial term for a critical, widespread shortage of RAM chips, resulting in significantly increased prices and limited availability for electronic devices."
+        ]
+      },
+      {
+        heading: "Why AI is part of the story",
+        paragraphs: [
+          "CNET reports that AI data centers need large amounts of memory, especially high-bandwidth memory (HBM), a faster, more expensive type of memory used in AI chips and high-performance data centers.",
+          "CNET quotes Jitesh Ubrani, research manager for IDC's Worldwide Device Trackers, saying \"There is a lot of memory out there. It's more of an issue of allocation.\" CNET's reporting is that chipmakers have shifted production toward data-center demand and left less supply for consumer electronics. Those statements are CNET's and IDC's reporting, not independent market research by this site.",
+          "Tom's Guide likewise reported in February 2026 that demand from AI and data-center companies was a leading force behind the consumer RAM crunch."
+        ]
+      },
+      {
+        heading: "Spellings and related names",
+        paragraphs: [
+          "The spelling used by CNET, Tom's Guide, and Wiktionary is RAMageddon.",
+          "Wikipedia's article on the 2025–present global memory supply shortage notes that media outlets have also called the shortage RAMmageddon or the RAMpocalypse. Yahoo Tech uses RAMageddon in its headline and RAMmageddon in body copy. Hot Hardware has used RAMmageddon in article titles."
+        ]
+      },
+      {
+        heading: "CNET's 2026 Word of the Year",
+        paragraphs: [
+          "On 22 December 2026, CNET chose RAMageddon as its first-ever Word of the Year. CNET said its editors started with a shortlist of more than 20 contenders.",
+          "Other runners-up listed in CNET's article included broligarchy, hopescrolling, and meat proxy. CNET also noted that slopaganda, Oxford's Word of the Year, came close."
+        ]
+      },
+      {
+        heading: "How it relates to other AI slang",
+        paragraphs: [
+          "GPU Rich / GPU Poor, already in this glossary, describes the compute gap between labs with large accelerator clusters and builders with tighter hardware limits. LLM Burnout covers AI cost and workflow fatigue; see also /articles/llm-burnout-ai-cost-fatigue.",
+          "RAMageddon captures a different spillover: CNET and other outlets report that AI infrastructure demand has pushed up everyday consumer hardware prices. Slopaganda, also in this glossary, is Oxford's 2026 Word of the Year and was among the terms CNET said came close to its own list."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What does RAMageddon mean?",
+        answer: "RAMageddon is a nickname for the shortage of memory chips, such as the RAM used in laptops, phones, and other devices, that has driven up prices and limited availability. It blends RAM, short for random-access memory, with Armageddon. Wiktionary defines it as a colloquial term for a critical, widespread shortage of RAM chips."
+      },
+      {
+        question: "Why is RAMageddon linked to AI?",
+        answer: "CNET reports that AI data centers need huge amounts of memory, especially high-bandwidth memory (HBM), and that chipmakers have shifted supply toward data centers and away from consumer electronics. CNET quotes IDC's Jitesh Ubrani saying the issue is more about allocation than a total lack of memory."
+      },
+      {
+        question: "Is it spelled RAMageddon or RAMmageddon?",
+        answer: "CNET, Tom's Guide, and Wiktionary use RAMageddon. Wikipedia notes that media outlets have also called the shortage RAMmageddon or the RAMpocalypse. Yahoo Tech uses RAMmageddon in body copy."
+      },
+      {
+        question: "Why are laptops and phones more expensive during RAMageddon?",
+        answer: "CNET reports that as chipmakers prioritize data-center and AI customers, less memory supply is left for consumer electronics, which has pushed up prices for laptops, phones, graphics cards, and other devices. This glossary attributes those price effects to the cited outlets and does not publish its own price measurements."
+      },
+      {
+        question: "Did RAMageddon win a Word of the Year award?",
+        answer: "Yes. On 22 December 2026, CNET named RAMageddon its first-ever Word of the Year, describing it as a nickname for the AI-driven memory shortage affecting consumer electronics."
+      }
+    ],
+    furtherReading: [
+      { label: "CNET's 2026 Word of the Year", url: "https://www.cnet.com/tech/word-of-the-year-2026/" },
+      { label: "CNET: What Is RAMageddon?", url: "https://www.cnet.com/tech/services-and-software/what-is-ramageddon-why-ai-is-making-laptops-and-phones-more-expensive/" },
+      { label: "Wiktionary: RAMageddon", url: "https://en.wiktionary.org/wiki/RAMageddon" }
+    ]
   }
 ];
