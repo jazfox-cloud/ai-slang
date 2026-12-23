@@ -22,7 +22,8 @@ for (const item of slangs) {
     throw new Error(`Duplicate word: ${item.word}`);
   }
   seen.add(item.word.toLowerCase());
-  const slug = item.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  const slugText = item.word.toLowerCase() === "that's ai" ? "thats ai" : item.word;
+  const slug = slugText.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
   if (seenSlugs.has(slug)) {
     throw new Error(`Duplicate slug: ${item.word} and ${seenSlugs.get(slug)} both produce ${slug}`);
   }

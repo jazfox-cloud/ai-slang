@@ -38,7 +38,9 @@ const copyBtn = document.querySelector("#copy-btn");
 const themeToggle = document.querySelector("#theme-toggle");
 
 function slugify(value) {
-  return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  // "That's AI" is published at /terms/thats-ai. Other apostrophes still become hyphens.
+  const text = value.toLowerCase() === "that's ai" ? "thats ai" : value;
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 
 function getTermUrl(item) {
