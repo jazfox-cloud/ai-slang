@@ -131,6 +131,8 @@ textarea {
 
 .tab,
 .plain-button {
+  display: inline-flex;
+  align-items: center;
   min-height: 36px;
   padding: 0 13px;
   font-size: var(--step-0);
@@ -391,6 +393,137 @@ main {
 .guide-strip a:hover {
   background: var(--text);
   color: var(--bg);
+}
+
+.playbooks-showcase {
+  margin-top: 12px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+}
+
+.playbooks-showcase-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: end;
+}
+
+.playbooks-showcase h2 {
+  margin: 8px 0 0;
+  font-size: var(--step-3);
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.playbooks-badge {
+  display: inline-flex;
+  align-items: center;
+  margin: 10px 0 0;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: var(--step-0);
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+.playbooks-copy {
+  max-width: 640px;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: var(--step-1);
+  line-height: 1.6;
+}
+
+.playbooks-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.playbooks-primary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--text);
+  color: var(--bg);
+  font-size: var(--step-0);
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: var(--radius);
+}
+
+.playbooks-primary:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.playbooks-zh {
+  color: var(--accent);
+  font-size: var(--step-0);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.playbooks-zh:hover {
+  text-decoration: underline;
+}
+
+.playbooks-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.playbook-card {
+  display: grid;
+  gap: 8px;
+  min-height: 168px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  text-decoration: none;
+  border-radius: var(--radius);
+}
+
+.playbook-card:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.playbook-kicker {
+  color: var(--accent);
+  font-size: var(--step-0);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.playbook-card:hover .playbook-kicker {
+  color: var(--bg);
+}
+
+.playbook-card strong {
+  font-size: var(--step-1);
+  line-height: 1.35;
+}
+
+.playbook-card small {
+  color: inherit;
+  opacity: 0.78;
+  font-size: var(--step-0);
+  line-height: 1.5;
 }
 
 .dictionary-grid {
@@ -896,6 +1029,12 @@ textarea,
   color: var(--bg);
 }
 
+@media (max-width: 1100px) {
+  .playbooks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 900px) {
   .site-header,
   .site-footer {
@@ -910,8 +1049,14 @@ textarea,
   .dictionary-masthead,
   .dictionary-grid,
   .humanizer-shell,
-  .about-layout {
+  .about-layout,
+  .playbooks-showcase-head,
+  .playbooks-grid {
     grid-template-columns: 1fr;
+  }
+
+  .playbooks-cta {
+    justify-content: flex-start;
   }
 
   .term-list,

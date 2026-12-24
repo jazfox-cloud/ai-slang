@@ -21,7 +21,7 @@ const state = {
   query: ""
 };
 
-const tabs = document.querySelectorAll(".tab");
+const tabs = document.querySelectorAll(".tab[data-view]");
 const panels = document.querySelectorAll(".view");
 const termList = document.querySelector("#term-list");
 const wordOfDay = document.querySelector("#word-of-day");
