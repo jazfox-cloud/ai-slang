@@ -5235,5 +5235,98 @@ export const slangs = [
       { label: "Claude Platform: Claude Opus 5.6", url: "https://platform.claude.com/docs/en/models/opus-5-6/overview.md" },
       { label: "Claude Platform: Claude Sonnet 5.6", url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md" }
     ]
+  },
+  {
+    word: "Kimi K3.2 Flash",
+    definition: "Kimi K3.2 Flash is a Moonshot AI model announced on 22 December 2026. Moonshot calls it its first Flash model, built as a smaller model focused on speed and cost for everyday work. It has a 1 million token context window and native support for image and video inputs. Moonshot says K3.1 Pro is still stronger on more demanding tasks.",
+    origin: "Moonshot AI announced Kimi K3.2 Flash in the technical blog post \"Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work.\" The company said many users had asked, after Kimi K3, for a faster and more affordable model for everyday use. Both Moonshot's blog metadata and SiliconANGLE dated the announcement 22 December 2026. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We used Kimi K3.2 Flash for the document extraction pass and kept K3.1 Pro for the final review.",
+      "Illustrative usage example, not a quote: The coding agent sent codebase exploration to Kimi K3.2 Flash subagents."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Moonshot's Kimi K3.2 Flash technical blog (dated 22 December 2026 in its JSON-LD and blog index), the Kimi API platform guide for Kimi K3.2 Flash, and SiliconANGLE's 22 December 2026 report, on 24 December 2026 (Beijing). Capability and benchmark statements are Moonshot's own claims, not results from our own evaluation. We did not call the API.",
+    sourceUrl: "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    lastChecked: "2026-12-24",
+    dateModified: "2026-12-24",
+    plainEnglish: "Kimi K3.2 Flash is Moonshot's smaller, faster Kimi model for frequent everyday tasks such as document processing, extraction, and classification, and for work where low delay matters. Moonshot positions K3.1 Pro as the model for harder planning and review, and describes K3.2 Flash as a parallel helper, or subagent, beside it. At announcement, the model rolled out in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app. Moonshot said API access and open weights would come in the following weeks, and the Kimi API platform page stated kimi-k3.2-flash was not yet available there.",
+    relatedTerms: ["MiniMax M4", "Subagent", "Open-Weight AI"],
+    seoTitle: "What Is Kimi K3.2 Flash? Moonshot's First Flash Model",
+    seoDescription: "Kimi K3.2 Flash is Moonshot AI's first Flash model, announced 22 December 2026, with a 1M context window, image/video input, and API access still coming.",
+    pageHeading: "What Is Kimi K3.2 Flash?",
+    extraSections: [
+      {
+        heading: "What Moonshot announced",
+        paragraphs: [
+          "Moonshot AI announced Kimi K3.2 Flash on 22 December 2026 as its first Flash model. Moonshot describes it as a smaller model focused on speed and cost for everyday work, with a 1 million token context window and native support for image and video inputs.",
+          "Moonshot says that, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and that a performance gap remains between K3.2 Flash and other frontier models. Those capability comparisons are Moonshot's own claims, not results from our own evaluation."
+        ]
+      },
+      {
+        heading: "Where it was available",
+        paragraphs: [
+          "At announcement, Moonshot said Kimi K3.2 Flash was rolling out in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app, and that the rollout could take up to 12 hours to reach all users.",
+          "Moonshot said API access and open weights would come in the coming weeks. The Kimi API platform guide for Kimi K3.2 Flash states that kimi-k3.2-flash is not yet live on the API platform. This entry does not treat the API or the weights as already available. This review did not sign in to those products or call the API."
+        ]
+      },
+      {
+        heading: "Announced API price",
+        paragraphs: [
+          "Moonshot's English technical blog lists announced API pricing of $0.30 per million input tokens, $1.20 per million output tokens, and $0.006 per million cached input tokens, which Moonshot describes as 98% less than uncached input. These are announced prices. The Kimi API is not yet live for kimi-k3.2-flash.",
+          "The Chinese Kimi API platform docs list ¥2.00 per million tokens for input, ¥8.00 per million tokens for output, and ¥0.04 per million tokens for cached input. This entry records those announced figures as published and does not convert currencies. Announced prices can change before the API goes live."
+        ]
+      },
+      {
+        heading: "Known limitations Moonshot listed",
+        paragraphs: [
+          "Moonshot listed three known limitations from day-to-day use of K3.2 Flash. First, over-explaining: Moonshot says the model tends to over-explain, sometimes returning an essay when asked for a sentence.",
+          "Second, overthinking at Max reasoning effort: Moonshot says K3.2 Flash tends to overthink at Max reasoning effort. Third, scope overreach: Moonshot says the model may occasionally explore files or directories outside the scope of a task. These limitations are Moonshot's own statements, not findings from our own evaluation."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "MiniMax M4, already in this glossary at /terms/minimax-m4, is MiniMax's flagship model entry. That page mentions Kimi K3.1 only in passing, in a vendor throughput comparison. Kimi K3.2 Flash is Moonshot AI's first Flash model, not a MiniMax product and not a synonym for MiniMax M4.",
+          "Subagent, already in this glossary at /terms/subagent, is the parallel-helper pattern in which a main agent delegates bounded work. Moonshot highlights that pattern for K3.2 Flash, describing it as a subagent beside K3.1 Pro for parallel tasks such as codebase exploration. The glossary term Subagent is the general pattern, not this model name.",
+          "Open-Weight AI, already in this glossary at /terms/open-weight-ai, usually means trained weights are publicly released for download. Moonshot announced that K3.2 Flash weights would be opened in the coming weeks. As of this review, those weights are announced for later and are not yet open."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Kimi K3.2 Flash?",
+        answer: "Kimi K3.2 Flash is a Moonshot AI model announced on 22 December 2026. Moonshot calls it its first Flash model, built as a smaller model focused on speed and cost for everyday work. It has a 1 million token context window and native support for image and video inputs."
+      },
+      {
+        question: "When was Kimi K3.2 Flash announced?",
+        answer: "Moonshot AI announced Kimi K3.2 Flash on 22 December 2026. Both Moonshot's blog metadata and SiliconANGLE dated the announcement that day."
+      },
+      {
+        question: "How is Kimi K3.2 Flash different from Kimi K3.1 Pro?",
+        answer: "Moonshot positions K3.1 Pro as still stronger on more demanding tasks, including harder planning and review. Moonshot describes K3.2 Flash as the smaller, faster model for everyday work and as a parallel helper, or subagent, beside K3.1 Pro."
+      },
+      {
+        question: "Is the Kimi K3.2 Flash API available?",
+        answer: "Not yet, as of this review on 24 December 2026. Moonshot said API access would come in the coming weeks, and the Kimi API platform page stated that kimi-k3.2-flash was not yet available there. We did not call the API."
+      },
+      {
+        question: "Are Kimi K3.2 Flash weights open?",
+        answer: "Not yet, as of this review. Moonshot said it would open the model weights in the coming weeks. This entry does not treat the weights as already published."
+      },
+      {
+        question: "What is the context window of Kimi K3.2 Flash?",
+        answer: "Moonshot says Kimi K3.2 Flash has a 1 million token context window, with native support for image and video inputs. That figure is Moonshot's published claim."
+      }
+    ],
+    furtherReading: [
+      { label: "AI Slang: MiniMax M4", url: "/terms/minimax-m4" },
+      { label: "AI Slang: Subagent", url: "/terms/subagent" },
+      { label: "AI Slang: Open-Weight AI", url: "/terms/open-weight-ai" },
+      { label: "Moonshot AI: Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work", url: "https://www.kimi.ai/blog/kimi-k3-2-flash" },
+      { label: "Kimi API: Kimi K3.2 Flash quickstart", url: "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart" },
+      { label: "SiliconANGLE: Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work", url: "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/" }
+    ]
   }
 ];
