@@ -1151,6 +1151,10 @@ textarea,
     grid-template-rows: auto;
   }
 
+  .search-input {
+    font-size: 16px;
+  }
+
   .execute-button {
     min-height: 56px;
     writing-mode: horizontal-tb;

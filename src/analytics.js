@@ -184,7 +184,7 @@ function placementForTermLink(link) {
 function bindContentEvents() {
   document.addEventListener("click", (event) => {
     const termLink = event.target.closest("a[href^='/terms/'], button[data-word]");
-    if (termLink?.dataset.analyticsTracked !== "false") {
+    if (termLink && termLink.dataset.analyticsTracked !== "false") {
       const slug = normalizeSlug(termLink.dataset.slug || termLink.dataset.word || termLink.getAttribute("href"));
       const placement = placementForTermLink(termLink);
       if (slug && validPlacements.has(placement)) {
