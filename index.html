@@ -10,6 +10,9 @@
     <title>AI Slang & Humanizer Hub</title>
     <meta name="description" content="Explore a sharp dictionary of AI slang, model jargon, and GPT writing tells, plus a lightweight humanizer for editing stiff AI-generated prose.">
     <link rel="canonical" href="https://ai-slang.com/">
+    <link rel="alternate" hreflang="en" href="https://ai-slang.com/">
+    <link rel="alternate" hreflang="zh" href="https://ai-slang.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://ai-slang.com/">
     <meta property="og:title" content="AI Slang &amp; Humanizer Hub">
     <meta property="og:description" content="Explore a sharp dictionary of AI slang, model jargon, and GPT writing tells, plus a lightweight humanizer for editing stiff AI-generated prose.">
     <meta property="og:url" content="https://ai-slang.com/">
@@ -32,9 +35,15 @@
           <button class="tab" data-view="humanizer" type="button"><span aria-hidden="true">✎</span> Humanizer</button>
           <button class="tab" data-view="about" type="button"><span aria-hidden="true">?</span> About</button>
         </nav>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
-          <span class="theme-swatch" aria-hidden="true"></span>
-        </button>
+        <div class="header-tools">
+          <nav class="lang-switch" aria-label="Language">
+            <a href="/" aria-current="page" hreflang="en">EN</a>
+            <a href="/zh/" hreflang="zh">中文</a>
+          </nav>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+            <span class="theme-swatch" aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </header>
 

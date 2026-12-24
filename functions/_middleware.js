@@ -17,6 +17,9 @@ export async function onRequest(context) {
   } else if (lowerPath === "/terms.html" || lowerPath === "/terms") {
     url.pathname = "/terms-of-use";
     shouldRedirect = true;
+  } else if (lowerPath === "/zh" || lowerPath === "/zh/index.html" || lowerPath === "/zh/index") {
+    url.pathname = "/zh/";
+    shouldRedirect = true;
   } else if (lowerPath.endsWith(".html")) {
     url.pathname = lowerPath === "/index.html"
       ? "/"

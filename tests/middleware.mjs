@@ -21,6 +21,14 @@ const oldHome = await run("https://ai-slang.com/index.html");
 assert.equal(oldHome.status, 301);
 assert.equal(oldHome.headers.get("location"), "https://ai-slang.com/");
 
+const zhHomeAlias = await run("https://ai-slang.com/zh");
+assert.equal(zhHomeAlias.status, 301);
+assert.equal(zhHomeAlias.headers.get("location"), "https://ai-slang.com/zh/");
+
+const zhHomeHtml = await run("https://ai-slang.com/zh/index.html");
+assert.equal(zhHomeHtml.status, 301);
+assert.equal(zhHomeHtml.headers.get("location"), "https://ai-slang.com/zh/");
+
 for (const legacyDisclosure of [
   "https://ai-slang.com/terms/ai-generated-content-disclosure",
   "https://ai-slang.com/terms/ai-generated-content-disclosure.html",
@@ -51,6 +59,8 @@ assert.equal(canonical.status, 200);
 const redirects = readFileSync("_redirects", "utf8");
 for (const rule of [
   "/index.html / 301",
+  "/zh /zh/ 301",
+  "/zh/index.html /zh/ 301",
   "/terms.html /terms-of-use 301",
   "/articles/:slug.html /articles/:slug 301",
   "/terms/:slug.html /terms/:slug 301"

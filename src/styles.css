@@ -13,7 +13,7 @@
   --yellow: #ffe45c;
   --green: #1769e0;
   --warning: #c77d00;
-  --font: Arial, Helvetica, sans-serif;
+  --font: Arial, Helvetica, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --mono: "SFMono-Regular", "JetBrains Mono", "Fira Code", Consolas, monospace;
   --step-0: 13px;
   --step-1: 15px;
@@ -115,6 +115,54 @@ textarea {
   gap: 8px;
   flex-wrap: wrap;
   justify-content: flex-end;
+}
+
+.header-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.lang-switch a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 0 12px;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--step-0);
+  font-weight: 700;
+}
+
+.lang-switch a[aria-current="page"] {
+  background: var(--text);
+  color: var(--bg);
+}
+
+html[lang="zh-Hans"] .dictionary-masthead h1,
+html[lang="zh-Hans"] .about-layout h2,
+html[lang="zh-Hans"] .playbooks-showcase h2 {
+  letter-spacing: 0;
+}
+
+.dict-lang-note {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: var(--step-0);
+  line-height: 1.5;
+}
+
+.term-detail .dict-lang-note {
+  margin: 0;
+  padding: 0 18px 14px;
 }
 
 .tab,
@@ -1055,7 +1103,7 @@ textarea,
     display: contents;
   }
 
-  .theme-toggle {
+  .header-tools {
     grid-column: 2;
     grid-row: 1;
     justify-self: end;
@@ -1101,6 +1149,10 @@ textarea,
 
   .execute-column {
     grid-template-rows: auto;
+  }
+
+  .search-input {
+    font-size: 16px;
   }
 
   .execute-button {
