@@ -482,16 +482,26 @@ html[lang="zh-Hans"] .list-header {
   box-shadow: var(--shadow);
 }
 
-.alphabet-strip span {
+.alphabet-strip span,
+.alphabet-strip button {
   display: grid;
   place-items: center;
   width: 36px;
   height: 34px;
+  border: 0;
   border-right: 1px solid var(--line);
+  background: transparent;
   color: var(--muted);
   font-family: var(--mono);
   font-size: 12px;
   font-weight: 650;
+  cursor: pointer;
+}
+
+.alphabet-strip button:hover,
+.alphabet-strip button.is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
 }
 
 .guide-strip {
@@ -689,6 +699,7 @@ html[lang="zh-Hans"] .playbook-kicker {
   grid-template-columns: minmax(285px, 350px) minmax(0, 1fr);
   gap: 16px;
   margin-top: 16px;
+  align-items: start;
 }
 
 .term-list,
@@ -702,10 +713,16 @@ html[lang="zh-Hans"] .playbook-kicker {
 }
 
 .term-list {
-  min-height: 620px;
+  min-height: 0;
   padding: 16px;
   box-shadow: var(--shadow);
   border-radius: var(--radius);
+}
+
+.term-list-toggle {
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
 }
 
 .list-header {
@@ -783,7 +800,11 @@ html[lang="zh-Hans"] .term-card small {
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
   border-radius: var(--radius);
-  overflow: hidden;
+  overflow: auto;
+  position: sticky;
+  top: 84px;
+  align-self: start;
+  max-height: calc(100vh - 100px);
 }
 
 .detail-top {
@@ -1409,6 +1430,12 @@ html[lang="zh-Hans"] .detected-bar {
   .term-detail,
   .text-panel {
     min-height: auto;
+  }
+
+  .term-detail {
+    position: static;
+    max-height: none;
+    overflow: hidden;
   }
 
   .execute-column {

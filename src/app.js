@@ -1,4 +1,5 @@
 import { slangs } from "./data/slangs.js";
+import { slangsZh } from "./data/slangs-zh.js";
 
 const highRiskWords = [
   "delve",
@@ -19,7 +20,7 @@ const highRiskWords = [
 const isZh = document.documentElement.lang.toLowerCase().startsWith("zh");
 const copy = isZh ? {
   termCount: (count) => `${count} 个词条`,
-  gradeLabel: (item) => `${item.trend} / AI 味 ${item.aiGrade}`,
+  gradeLabel: (item) => `${trendLabel(item.trend)} / AI 味 ${item.aiGrade}`,
   tasteTitle: "AI 味评分",
   entryEyebrow: "词条",
   byline: "来自",
@@ -47,7 +48,9 @@ const copy = isZh ? {
   downvote: "不行",
   upvoteAria: "点赞",
   downvoteAria: "点踩",
-  englishNote: "完整释义页目前仍为英文。",
+  englishNote: "",
+  showAll: (count) => `展开全部 ${count} 个词条`,
+  showTop: "收起至 Top 15",
   chars: (count) => `${count} 字`,
   running: "处理中",
   execute: "开始去味",
@@ -89,6 +92,8 @@ const copy = isZh ? {
   upvoteAria: "Upvote",
   downvoteAria: "Downvote",
   englishNote: "",
+  showAll: (count) => `Show all ${count} terms`,
+  showTop: "Show Top 15",
   chars: (count) => `${count}_CHARS`,
   running: "RUNNING",
   execute: "EXECUTE_HUMANIZE",
@@ -101,9 +106,14 @@ const copy = isZh ? {
   notEnglish: "This does not look like readable English prose, so I will not guess."
 };
 
+const TOP_LIMIT = 15;
+const trendNames = { HIGH: "高热", MID: "中热", LOW: "低热", NEW: "新词" };
+
 const state = {
   selected: slangs[0],
-  query: ""
+  query: "",
+  letter: "",
+  expanded: false
 };
 
 const tabs = document.querySelectorAll(".tab[data-view]");
@@ -121,6 +131,8 @@ const scoreBox = document.querySelector("#score-box");
 const detectedBar = document.querySelector("#detected-words");
 const copyBtn = document.querySelector("#copy-btn");
 const themeToggle = document.querySelector("#theme-toggle");
+const listToggle = document.querySelector("#term-list-toggle");
+const alphabetButtons = document.querySelectorAll(".alphabet-strip [data-letter]");
 
 function slugify(value) {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
@@ -153,6 +165,22 @@ const icons = {
   wand: icon('<path d="m15 4-1 1"/><path d="m19 8-1-1"/><path d="M9.5 6.5 8 5"/><path d="M14 12.5 4 22"/><path d="m9 11 4 4"/><path d="M15 9h.01"/><path d="M18.5 3.5 20 5"/><path d="m3 21 2.5-2.5"/>')
 };
 
+function trendLabel(trend) {
+  return isZh ? (trendNames[trend] || trend) : trend;
+}
+
+function localized(item) {
+  if (!isZh) return item;
+  const zh = slangsZh[item.word] || {};
+  return {
+    ...item,
+    definition: zh.definition || item.definition,
+    origin: zh.origin || item.origin,
+    examples: zh.examples || item.examples,
+    sourceNote: zh.sourceNote || item.sourceNote
+  };
+}
+
 function relatedTermsFor(item) {
   const related = item.relatedTerms?.length ? item.relatedTerms : slangs.filter((other) => other.word !== item.word).slice(0, 6).map((other) => other.word);
   return related
@@ -161,35 +189,61 @@ function relatedTermsFor(item) {
     .slice(0, 6);
 }
 
+function matchesLetter(item, letter) {
+  if (!letter) return true;
+  const first = item.word.trim().charAt(0).toUpperCase();
+  if (letter === "#") return !/[A-Z]/.test(first);
+  return first === letter;
+}
+
 function filteredSlangs() {
   const q = state.query.trim().toLowerCase();
-  if (!q) return slangs;
   return slangs.filter((item) => {
-    return [item.word, item.definition, item.origin, item.trend].some((value) => value.toLowerCase().includes(q));
+    if (!matchesLetter(item, state.letter)) return false;
+    if (!q) return true;
+    const view = localized(item);
+    return [item.word, view.definition, view.origin, item.trend, trendLabel(item.trend), ...(view.examples || [])]
+      .some((value) => String(value).toLowerCase().includes(q));
   });
+}
+
+function visibleSlangs(items) {
+  const browsingAll = Boolean(state.query.trim() || state.letter || state.expanded);
+  return browsingAll ? items : items.slice(0, TOP_LIMIT);
 }
 
 function renderList() {
   const items = filteredSlangs();
+  const visible = visibleSlangs(items);
+  const featured = localized(slangs[0]);
   termCount.textContent = copy.termCount(items.length);
   wordOfDay.innerHTML = `
     <button class="term-card featured" type="button" data-word="${slangs[0].word}" data-slug="${slugify(slangs[0].word)}" data-analytics-placement="home_featured">
       <b>★</b>
       <span>${slangs[0].word}</span>
-      <small>${slangs[0].definition}</small>
+      <small>${featured.definition}</small>
     </button>
   `;
-  termList.innerHTML = items.map((item, index) => `
+  termList.innerHTML = visible.map((item, index) => `
     <a class="term-card ${state.selected.word === item.word ? "is-selected" : ""}" href="/terms/${slugify(item.word)}" data-word="${item.word}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
       <b>${String(index + 1).padStart(2, "0")}</b>
       <span>${item.word}</span>
       <small>${copy.gradeLabel(item)}</small>
     </a>
   `).join("");
+  if (listToggle) {
+    const canToggle = !state.query.trim() && !state.letter && items.length > TOP_LIMIT;
+    listToggle.hidden = !canToggle;
+    listToggle.textContent = state.expanded ? copy.showTop : copy.showAll(slangs.length);
+  }
+  alphabetButtons.forEach((button) => {
+    button.classList.toggle("is-active", button.dataset.letter === state.letter);
+    button.setAttribute("aria-pressed", String(button.dataset.letter === state.letter));
+  });
 }
 
 function renderDetail() {
-  const item = state.selected;
+  const item = localized(state.selected);
   const termUrl = getTermUrl(item);
   const encodedUrl = encodeURIComponent(termUrl);
   const encodedText = encodeURIComponent(`${item.word}: ${item.definition}`);
@@ -238,7 +292,7 @@ function renderDetail() {
     <div class="vote-row">
       <button class="vote-button vote-up" type="button" aria-label="${copy.upvoteAria}"><span>▲</span><strong>${copy.upvote}</strong></button>
       <button class="vote-button vote-down" type="button" aria-label="${copy.downvoteAria}"><span>▼</span><strong>${copy.downvote}</strong></button>
-      <span class="vote-meta">TREND=${item.trend} / AI_TASTE=${item.aiGrade}/5</span>
+      <span class="vote-meta">${isZh ? `热度=${trendLabel(item.trend)} / AI 味=${item.aiGrade}/5` : `TREND=${item.trend} / AI_TASTE=${item.aiGrade}/5`}</span>
     </div>
   `;
 }
@@ -320,6 +374,17 @@ searchInput.addEventListener("input", (event) => {
   if (first) state.selected = first;
   renderList();
   renderDetail();
+});
+alphabetButtons.forEach((button) => button.addEventListener("click", () => {
+  state.letter = state.letter === button.dataset.letter ? "" : button.dataset.letter;
+  const first = filteredSlangs()[0];
+  if (first) state.selected = first;
+  renderList();
+  renderDetail();
+}));
+listToggle?.addEventListener("click", () => {
+  state.expanded = !state.expanded;
+  renderList();
 });
 searchInput.addEventListener("search", () => {
   if (state.query.trim()) {

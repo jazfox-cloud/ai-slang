@@ -1,4 +1,5 @@
 import { slangs } from "../src/data/slangs.js";
+import { slangsZh } from "../src/data/slangs-zh.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 const seen = new Set();
@@ -568,6 +569,26 @@ if (!redirects.includes("/terms/ai-generated-content-disclosure /terms/ai-conten
     !redirects.includes("/terms/ai-generated-content-disclosure.html /terms/ai-content-disclosure 301") ||
     !redirects.includes("/terms/ai-content-disclosure.html /terms/ai-content-disclosure 301")) {
   throw new Error("Legacy AI content disclosure URL redirect is missing");
+}
+
+if (Object.keys(slangsZh).length !== slangs.length) {
+  throw new Error(`Chinese dictionary has ${Object.keys(slangsZh).length} entries, expected ${slangs.length}`);
+}
+for (const item of slangs) {
+  const zh = slangsZh[item.word];
+  if (!zh) throw new Error(`Missing Chinese translation for ${item.word}`);
+  for (const key of ["definition", "origin", "sourceNote"]) {
+    if (!zh[key] || !String(zh[key]).trim()) throw new Error(`${item.word} is missing Chinese ${key}`);
+    if (zh[key] === item[key]) throw new Error(`${item.word} Chinese ${key} is still the English source text`);
+  }
+  if (!Array.isArray(zh.examples) || zh.examples.length < 2 || zh.examples.some((example) => !String(example).trim())) {
+    throw new Error(`${item.word} needs at least two Chinese examples`);
+  }
+}
+
+const zhHomepage = read("zh/index.html");
+if (zhHomepage.includes("完整释义页目前仍为英文") || zhHomepage.includes("完整释义页面目前仍为英文")) {
+  throw new Error("Chinese homepage still shows the English-definition placeholder notice");
 }
 
 console.log(`Validated ${slangs.length} slang entries.`);

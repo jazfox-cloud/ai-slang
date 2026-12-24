@@ -26,5 +26,6 @@ for (const file of ["analytics.js", "app.js", "styles.css"]) {
   copyFileSync(`src/${file}`, `${outputDir}/src/${file}`);
 }
 copyFileSync("src/data/slangs.js", `${outputDir}/src/data/slangs.js`);
+copyFileSync("src/data/slangs-zh.js", `${outputDir}/src/data/slangs-zh.js`);
 
 console.log("Built the public Cloudflare Pages artifact in dist/.");

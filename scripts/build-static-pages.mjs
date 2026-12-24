@@ -781,10 +781,13 @@ const homepageTermLinksPattern = /(?<=<!-- GENERATED_TERM_LINKS_START -->)[\s\S]
 function renderHomepageTermLinks(locale) {
   return slangs.map((item, index) => {
     const gradeLabel = locale === "zh" ? `AI 味 ${item.aiGrade}` : `AI_GRADE ${item.aiGrade}`;
+    const trendLabel = locale === "zh"
+      ? ({ HIGH: "高热", MID: "中热", LOW: "低热", NEW: "新词" }[item.trend] || item.trend)
+      : item.trend;
     return `                <a class="term-card" href="${termPath(item)}" data-word="${escapeHtml(item.word)}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
                   <b>${String(index + 1).padStart(2, "0")}</b>
                   <span>${escapeHtml(item.word)}</span>
-                  <small>${escapeHtml(item.trend)} / ${gradeLabel}</small>
+                  <small>${escapeHtml(trendLabel)} / ${gradeLabel}</small>
                 </a>`;
   }).join("\n");
 }
