@@ -137,8 +137,21 @@ function setView(view) {
 }
 
 function gradeStars(value) {
-  return "█".repeat(value) + "░".repeat(5 - value);
+  return `<span class="grade-meter" aria-hidden="true">${Array.from({ length: 5 }, (_, index) => `<i class="${index < value ? "is-on" : ""}"></i>`).join("")}</span>`;
 }
+
+function icon(paths) {
+  return `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+}
+
+const icons = {
+  copy: icon('<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>'),
+  share: icon('<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" x2="12" y1="2" y2="15"/>'),
+  flag: icon('<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/>'),
+  spark: icon('<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>'),
+  link: icon('<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>'),
+  wand: icon('<path d="m15 4-1 1"/><path d="m19 8-1-1"/><path d="M9.5 6.5 8 5"/><path d="M14 12.5 4 22"/><path d="m9 11 4 4"/><path d="M15 9h.01"/><path d="M18.5 3.5 20 5"/><path d="m3 21 2.5-2.5"/>')
+};
 
 function relatedTermsFor(item) {
   const related = item.relatedTerms?.length ? item.relatedTerms : slangs.filter((other) => other.word !== item.word).slice(0, 6).map((other) => other.word);
@@ -183,22 +196,22 @@ function renderDetail() {
   termDetail.innerHTML = `
     <div class="detail-top">
       <p class="eyebrow">${copy.entryEyebrow}</p>
-      <span class="grade" title="${copy.tasteTitle}">${gradeStars(item.aiGrade)}</span>
+      <span class="grade" title="${copy.tasteTitle}">${icons.spark}${gradeStars(item.aiGrade)}</span>
     </div>
     <h1>${item.word}</h1>
     <div class="entry-meta">
       <span>${copy.byline} <strong>AI Slang Hub</strong></span>
       <span>${copy.checked} ${item.lastChecked}</span>
       <span>${copy.source} ${item.sourceType}</span>
-      <a href="/terms/${slugify(item.word)}">${copy.permalink}</a>
+      <a href="/terms/${slugify(item.word)}">${icons.link}${copy.permalink}</a>
     </div>
     <p class="definition">${item.definition}</p>
     ${copy.englishNote ? `<p class="dict-lang-note">${copy.englishNote}</p>` : ""}
     <div class="entry-actions">
-      <button class="mini-action icon-action" type="button" data-share-link="${termUrl}" aria-label="${copy.copyLinkAria}"><span aria-hidden="true">↗</span><em>${copy.copyLink}</em></button>
-      <a class="mini-action icon-action" href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}" target="_blank" rel="noreferrer" aria-label="${copy.shareX}" data-share-method="x"><span aria-hidden="true">𝕏</span><em>X</em></a>
-      <a class="mini-action icon-action" href="https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedText}" target="_blank" rel="noreferrer" aria-label="${copy.shareReddit}" data-share-method="reddit"><span aria-hidden="true">r/</span><em>Reddit</em></a>
-      <button class="mini-action icon-action" type="button" aria-label="${copy.flagAria}"><span aria-hidden="true">!</span><em>${copy.flag}</em></button>
+      <button class="mini-action icon-action" type="button" data-share-link="${termUrl}" aria-label="${copy.copyLinkAria}">${icons.copy}<em>${copy.copyLink}</em></button>
+      <a class="mini-action icon-action" href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}" target="_blank" rel="noreferrer" aria-label="${copy.shareX}" data-share-method="x">${icons.share}<em>X</em></a>
+      <a class="mini-action icon-action" href="https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedText}" target="_blank" rel="noreferrer" aria-label="${copy.shareReddit}" data-share-method="reddit">${icons.share}<em>Reddit</em></a>
+      <button class="mini-action icon-action" type="button" aria-label="${copy.flagAria}">${icons.flag}<em>${copy.flag}</em></button>
     </div>
     <section>
       <h2>${copy.origin}</h2>
@@ -214,7 +227,7 @@ function renderDetail() {
       <h2>${copy.provenance}</h2>
       <p><strong>${copy.sourceType}:</strong> ${item.sourceType || copy.unknown} / <strong>${copy.lastChecked}:</strong> ${item.lastChecked || copy.pending}</p>
       <p>${item.sourceNote || copy.notePending}</p>
-      ${item.sourceUrl ? `<a class="source-link" href="${item.sourceUrl}" target="_blank" rel="noreferrer">${copy.openSource}</a>` : ""}
+      ${item.sourceUrl ? `<a class="source-link" href="${item.sourceUrl}" target="_blank" rel="noreferrer">${icons.link}${copy.openSource}</a>` : ""}
     </section>
     <section>
       <h2>${copy.related}</h2>
@@ -274,7 +287,7 @@ async function humanize() {
   const text = rawText.value;
   rawCount.textContent = copy.chars(text.length);
   humanizeBtn.disabled = true;
-  humanizeBtn.textContent = copy.running;
+  humanizeBtn.innerHTML = `${icons.wand}${copy.running}`;
 
   try {
     const response = await fetch("/api/humanize", {
@@ -289,7 +302,7 @@ async function humanize() {
     applyHumanizerResult(localHumanize(text));
   } finally {
     humanizeBtn.disabled = false;
-    humanizeBtn.textContent = copy.execute;
+    humanizeBtn.innerHTML = `${icons.wand}${copy.execute}`;
   }
 }
 
@@ -323,8 +336,9 @@ document.addEventListener("click", (event) => {
   if (shareButton) {
     navigator.clipboard.writeText(shareButton.dataset.shareLink);
     window.aiSlangAnalytics?.trackShare("copy_link");
-    shareButton.textContent = copy.copied;
-    setTimeout(() => { shareButton.textContent = copy.copyLink; }, 900);
+    const original = shareButton.innerHTML;
+    shareButton.innerHTML = `${icons.copy}<em>${copy.copied}</em>`;
+    setTimeout(() => { shareButton.innerHTML = original; }, 900);
     return;
   }
 
@@ -346,11 +360,13 @@ rawText.addEventListener("input", () => {
 humanizeBtn.addEventListener("click", humanize);
 copyBtn.addEventListener("click", async () => {
   await navigator.clipboard.writeText(output.textContent);
-  copyBtn.textContent = copy.copied;
-  setTimeout(() => { copyBtn.textContent = copy.copy; }, 900);
+  copyBtn.innerHTML = `${icons.copy}${copy.copied}`;
+  setTimeout(() => { copyBtn.innerHTML = `${icons.copy}${copy.copy}`; }, 900);
 });
 themeToggle.addEventListener("click", () => {
-  const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";
+  const currentTheme = document.body.dataset.theme || document.documentElement.dataset.theme || "light";
+  const nextTheme = currentTheme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = nextTheme;
   document.body.dataset.theme = nextTheme;
   themeToggle.setAttribute("aria-pressed", String(nextTheme === "light"));
   localStorage.setItem("theme", nextTheme);
@@ -358,6 +374,8 @@ themeToggle.addEventListener("click", () => {
 
 renderList();
 renderDetail();
-document.body.dataset.theme = localStorage.getItem("theme") || "light";
-themeToggle.setAttribute("aria-pressed", String(document.body.dataset.theme === "light"));
+const initialTheme = localStorage.getItem("theme") || "light";
+document.documentElement.dataset.theme = initialTheme;
+document.body.dataset.theme = initialTheme;
+themeToggle.setAttribute("aria-pressed", String(initialTheme === "light"));
 setView(location.hash.replace("#", "") || "dictionary");
