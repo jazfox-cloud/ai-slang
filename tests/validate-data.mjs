@@ -85,6 +85,7 @@ function assertNoPublicHtmlUrls(path, content) {
 
 const generatedFiles = [
   ...readdirSync(".").filter((file) => file.endsWith(".html")),
+  "zh/index.html",
   "sitemap.xml",
   ...readdirSync("terms").map((file) => `terms/${file}`),
   ...readdirSync("articles").map((file) => `articles/${file}`)
@@ -556,6 +557,10 @@ for (const requirement of [
 
 if (!sitemap.includes("https://ai-slang.com/articles/best-anthropic-model-by-task")) {
   throw new Error("Best Anthropic Model sitemap URL is missing");
+}
+
+if (!sitemap.includes("https://ai-slang.com/zh/")) {
+  throw new Error("Chinese homepage sitemap URL is missing");
 }
 
 const redirects = read("_redirects");

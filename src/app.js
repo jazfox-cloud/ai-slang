@@ -16,6 +16,91 @@ const highRiskWords = [
   "leverage"
 ];
 
+const isZh = document.documentElement.lang.toLowerCase().startsWith("zh");
+const copy = isZh ? {
+  termCount: (count) => `${count} 个词条`,
+  gradeLabel: (item) => `${item.trend} / AI 味 ${item.aiGrade}`,
+  tasteTitle: "AI 味评分",
+  entryEyebrow: "词条",
+  byline: "来自",
+  checked: "核对",
+  source: "来源",
+  permalink: "固定链接",
+  copyLink: "复制",
+  copied: "已复制",
+  copyLinkAria: "复制链接",
+  shareX: "分享到 X",
+  shareReddit: "分享到 Reddit",
+  flag: "标记",
+  flagAria: "标记词条",
+  origin: "来源说明",
+  examples: "用例",
+  provenance: "出处",
+  sourceType: "来源类型",
+  lastChecked: "最近核对",
+  unknown: "未知",
+  pending: "待补",
+  notePending: "编辑说明待补。",
+  openSource: "打开来源",
+  related: "相关词条",
+  upvote: "赞",
+  downvote: "不行",
+  upvoteAria: "点赞",
+  downvoteAria: "点踩",
+  englishNote: "完整释义页目前仍为英文。",
+  chars: (count) => `${count} 字`,
+  running: "处理中",
+  execute: "开始去味",
+  score: (value) => `分数：${value}`,
+  detected: (value) => `检出：${value}`,
+  none: "无",
+  noOutput: "没有输出。",
+  copy: "复制",
+  emptyInput: "没有可读的输入。请先贴一段真正的文字。",
+  notEnglish: "这段文字看起来不像可读的英文，所以我不会乱猜。"
+} : {
+  termCount: (count) => `${count}_TERMS`,
+  gradeLabel: (item) => `${item.trend} / AI_GRADE ${item.aiGrade}`,
+  tasteTitle: "AI taste score",
+  entryEyebrow: "AI_SLANG_ENTRY",
+  byline: "by",
+  checked: "checked",
+  source: "source",
+  permalink: "permalink",
+  copyLink: "Copy",
+  copied: "COPIED",
+  copyLinkAria: "Copy link",
+  shareX: "Share on X",
+  shareReddit: "Share on Reddit",
+  flag: "Flag",
+  flagAria: "Flag entry",
+  origin: "ORIGIN",
+  examples: "EXAMPLES",
+  provenance: "PROVENANCE",
+  sourceType: "SOURCE_TYPE",
+  lastChecked: "LAST_CHECKED",
+  unknown: "unknown",
+  pending: "pending",
+  notePending: "Editorial note pending.",
+  openSource: "OPEN_SOURCE",
+  related: "RELATED TERMS",
+  upvote: "Based",
+  downvote: "Slop",
+  upvoteAria: "Upvote",
+  downvoteAria: "Downvote",
+  englishNote: "",
+  chars: (count) => `${count}_CHARS`,
+  running: "RUNNING",
+  execute: "EXECUTE_HUMANIZE",
+  score: (value) => `SCORE: ${value}`,
+  detected: (value) => `DETECTED: ${value}`,
+  none: "none",
+  noOutput: "No output.",
+  copy: "COPY",
+  emptyInput: "No readable input. Paste a real paragraph first.",
+  notEnglish: "This does not look like readable English prose, so I will not guess."
+};
+
 const state = {
   selected: slangs[0],
   query: ""
@@ -73,7 +158,7 @@ function filteredSlangs() {
 
 function renderList() {
   const items = filteredSlangs();
-  termCount.textContent = `${items.length}_TERMS`;
+  termCount.textContent = copy.termCount(items.length);
   wordOfDay.innerHTML = `
     <button class="term-card featured" type="button" data-word="${slangs[0].word}" data-slug="${slugify(slangs[0].word)}" data-analytics-placement="home_featured">
       <b>★</b>
@@ -85,7 +170,7 @@ function renderList() {
     <a class="term-card ${state.selected.word === item.word ? "is-selected" : ""}" href="/terms/${slugify(item.word)}" data-word="${item.word}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
       <b>${String(index + 1).padStart(2, "0")}</b>
       <span>${item.word}</span>
-      <small>${item.trend} / AI_GRADE ${item.aiGrade}</small>
+      <small>${copy.gradeLabel(item)}</small>
     </a>
   `).join("");
 }
@@ -97,48 +182,49 @@ function renderDetail() {
   const encodedText = encodeURIComponent(`${item.word}: ${item.definition}`);
   termDetail.innerHTML = `
     <div class="detail-top">
-      <p class="eyebrow">AI_SLANG_ENTRY</p>
-      <span class="grade" title="AI taste score">${gradeStars(item.aiGrade)}</span>
+      <p class="eyebrow">${copy.entryEyebrow}</p>
+      <span class="grade" title="${copy.tasteTitle}">${gradeStars(item.aiGrade)}</span>
     </div>
     <h1>${item.word}</h1>
     <div class="entry-meta">
-      <span>by <strong>AI Slang Hub</strong></span>
-      <span>checked ${item.lastChecked}</span>
-      <span>source ${item.sourceType}</span>
-      <a href="/terms/${slugify(item.word)}">permalink</a>
+      <span>${copy.byline} <strong>AI Slang Hub</strong></span>
+      <span>${copy.checked} ${item.lastChecked}</span>
+      <span>${copy.source} ${item.sourceType}</span>
+      <a href="/terms/${slugify(item.word)}">${copy.permalink}</a>
     </div>
     <p class="definition">${item.definition}</p>
+    ${copy.englishNote ? `<p class="dict-lang-note">${copy.englishNote}</p>` : ""}
     <div class="entry-actions">
-      <button class="mini-action icon-action" type="button" data-share-link="${termUrl}" aria-label="Copy link"><span aria-hidden="true">↗</span><em>Copy</em></button>
-      <a class="mini-action icon-action" href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}" target="_blank" rel="noreferrer" aria-label="Share on X" data-share-method="x"><span aria-hidden="true">𝕏</span><em>X</em></a>
-      <a class="mini-action icon-action" href="https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedText}" target="_blank" rel="noreferrer" aria-label="Share on Reddit" data-share-method="reddit"><span aria-hidden="true">r/</span><em>Reddit</em></a>
-      <button class="mini-action icon-action" type="button" aria-label="Flag entry"><span aria-hidden="true">!</span><em>Flag</em></button>
+      <button class="mini-action icon-action" type="button" data-share-link="${termUrl}" aria-label="${copy.copyLinkAria}"><span aria-hidden="true">↗</span><em>${copy.copyLink}</em></button>
+      <a class="mini-action icon-action" href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}" target="_blank" rel="noreferrer" aria-label="${copy.shareX}" data-share-method="x"><span aria-hidden="true">𝕏</span><em>X</em></a>
+      <a class="mini-action icon-action" href="https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedText}" target="_blank" rel="noreferrer" aria-label="${copy.shareReddit}" data-share-method="reddit"><span aria-hidden="true">r/</span><em>Reddit</em></a>
+      <button class="mini-action icon-action" type="button" aria-label="${copy.flagAria}"><span aria-hidden="true">!</span><em>${copy.flag}</em></button>
     </div>
     <section>
-      <h2>ORIGIN</h2>
+      <h2>${copy.origin}</h2>
       <p>${item.origin}</p>
     </section>
     <section>
-      <h2>EXAMPLES</h2>
+      <h2>${copy.examples}</h2>
       <ul>
         ${item.examples.map((example) => `<li>${example}</li>`).join("")}
       </ul>
     </section>
     <section>
-      <h2>PROVENANCE</h2>
-      <p><strong>SOURCE_TYPE:</strong> ${item.sourceType || "unknown"} / <strong>LAST_CHECKED:</strong> ${item.lastChecked || "pending"}</p>
-      <p>${item.sourceNote || "Editorial note pending."}</p>
-      ${item.sourceUrl ? `<a class="source-link" href="${item.sourceUrl}" target="_blank" rel="noreferrer">OPEN_SOURCE</a>` : ""}
+      <h2>${copy.provenance}</h2>
+      <p><strong>${copy.sourceType}:</strong> ${item.sourceType || copy.unknown} / <strong>${copy.lastChecked}:</strong> ${item.lastChecked || copy.pending}</p>
+      <p>${item.sourceNote || copy.notePending}</p>
+      ${item.sourceUrl ? `<a class="source-link" href="${item.sourceUrl}" target="_blank" rel="noreferrer">${copy.openSource}</a>` : ""}
     </section>
     <section>
-      <h2>RELATED TERMS</h2>
+      <h2>${copy.related}</h2>
       <div class="related-grid">
         ${relatedTermsFor(item).map((other) => `<a href="/terms/${slugify(other.word)}" data-slug="${slugify(other.word)}" data-analytics-placement="related_terms">${other.word}</a>`).join("")}
       </div>
     </section>
     <div class="vote-row">
-      <button class="vote-button vote-up" type="button" aria-label="Upvote"><span>▲</span><strong>Based</strong></button>
-      <button class="vote-button vote-down" type="button" aria-label="Downvote"><span>▼</span><strong>Slop</strong></button>
+      <button class="vote-button vote-up" type="button" aria-label="${copy.upvoteAria}"><span>▲</span><strong>${copy.upvote}</strong></button>
+      <button class="vote-button vote-down" type="button" aria-label="${copy.downvoteAria}"><span>▼</span><strong>${copy.downvote}</strong></button>
       <span class="vote-meta">TREND=${item.trend} / AI_TASTE=${item.aiGrade}/5</span>
     </div>
   `;
@@ -155,10 +241,10 @@ function selectTerm(word) {
 function localHumanize(text) {
   const clean = text.trim();
   if (!clean) {
-    return { score: 0, detected_words: [], humanized_text: "No readable input. Paste a real paragraph first." };
+    return { score: 0, detected_words: [], humanized_text: copy.emptyInput };
   }
   if (!/[a-zA-Z]{3,}/.test(clean)) {
-    return { score: 0, detected_words: [], humanized_text: "This does not look like readable English prose, so I will not guess." };
+    return { score: 0, detected_words: [], humanized_text: copy.notEnglish };
   }
 
   const detected = highRiskWords.filter((word) => new RegExp(`\\b${word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(clean));
@@ -186,9 +272,9 @@ function localHumanize(text) {
 
 async function humanize() {
   const text = rawText.value;
-  rawCount.textContent = `${text.length}_CHARS`;
+  rawCount.textContent = copy.chars(text.length);
   humanizeBtn.disabled = true;
-  humanizeBtn.textContent = "RUNNING";
+  humanizeBtn.textContent = copy.running;
 
   try {
     const response = await fetch("/api/humanize", {
@@ -203,15 +289,15 @@ async function humanize() {
     applyHumanizerResult(localHumanize(text));
   } finally {
     humanizeBtn.disabled = false;
-    humanizeBtn.textContent = "EXECUTE_HUMANIZE";
+    humanizeBtn.textContent = copy.execute;
   }
 }
 
 function applyHumanizerResult(result) {
-  output.textContent = result.humanized_text || "No output.";
-  scoreBox.textContent = `SCORE: ${result.score ?? "--"}`;
-  const detected = result.detected_words?.length ? result.detected_words.join(", ") : "none";
-  detectedBar.textContent = `DETECTED: ${detected}`;
+  output.textContent = result.humanized_text || copy.noOutput;
+  scoreBox.textContent = copy.score(result.score ?? "--");
+  const detected = result.detected_words?.length ? result.detected_words.join(", ") : copy.none;
+  detectedBar.textContent = copy.detected(detected);
 }
 
 tabs.forEach((tab) => tab.addEventListener("click", () => setView(tab.dataset.view)));
@@ -237,8 +323,8 @@ document.addEventListener("click", (event) => {
   if (shareButton) {
     navigator.clipboard.writeText(shareButton.dataset.shareLink);
     window.aiSlangAnalytics?.trackShare("copy_link");
-    shareButton.textContent = "COPIED";
-    setTimeout(() => { shareButton.textContent = "COPY_LINK"; }, 900);
+    shareButton.textContent = copy.copied;
+    setTimeout(() => { shareButton.textContent = copy.copyLink; }, 900);
     return;
   }
 
@@ -255,13 +341,13 @@ document.addEventListener("click", (event) => {
   }
 });
 rawText.addEventListener("input", () => {
-  rawCount.textContent = `${rawText.value.length}_CHARS`;
+  rawCount.textContent = copy.chars(rawText.value.length);
 });
 humanizeBtn.addEventListener("click", humanize);
 copyBtn.addEventListener("click", async () => {
   await navigator.clipboard.writeText(output.textContent);
-  copyBtn.textContent = "COPIED";
-  setTimeout(() => { copyBtn.textContent = "COPY"; }, 900);
+  copyBtn.textContent = copy.copied;
+  setTimeout(() => { copyBtn.textContent = copy.copy; }, 900);
 });
 themeToggle.addEventListener("click", () => {
   const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";

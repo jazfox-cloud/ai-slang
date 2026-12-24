@@ -99,9 +99,15 @@ function pageShell({ title, description, canonical, body, jsonLd = "" }) {
           <a class="tab" href="/#humanizer"><span aria-hidden="true">✎</span> Humanizer</a>
           <a class="tab" href="/#about"><span aria-hidden="true">?</span> About</a>
         </nav>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
-          <span class="theme-swatch" aria-hidden="true"></span>
-        </button>
+        <div class="header-tools">
+          <nav class="lang-switch" aria-label="Language">
+            <a href="/" aria-current="page" hreflang="en">EN</a>
+            <a href="/zh/" hreflang="zh">中文</a>
+          </nav>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+            <span class="theme-swatch" aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </header>
     <main class="static-page">
@@ -746,6 +752,7 @@ function policyPage(page) {
 
 mkdirSync("terms", { recursive: true });
 mkdirSync("articles", { recursive: true });
+mkdirSync("zh", { recursive: true });
 
 for (const item of slangs) {
   writeFileSync(`terms/${slugify(item.word)}.html`, termPage(item));
@@ -759,25 +766,36 @@ for (const page of policyPages) {
   writeFileSync(page.file, policyPage(page));
 }
 
-const homepage = readFileSync("index.html", "utf8");
 const homepageTermLinksPattern = /(?<=<!-- GENERATED_TERM_LINKS_START -->)[\s\S]*?(?=<!-- GENERATED_TERM_LINKS_END -->)/;
-if (!homepageTermLinksPattern.test(homepage)) {
-  throw new Error("Homepage term-link markers are missing");
-}
-const homepageTermLinks = slangs.map((item, index) => `                <a class="term-card" href="${termPath(item)}" data-word="${escapeHtml(item.word)}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
+
+function renderHomepageTermLinks(locale) {
+  return slangs.map((item, index) => {
+    const gradeLabel = locale === "zh" ? `AI 味 ${item.aiGrade}` : `AI_GRADE ${item.aiGrade}`;
+    return `                <a class="term-card" href="${termPath(item)}" data-word="${escapeHtml(item.word)}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
                   <b>${String(index + 1).padStart(2, "0")}</b>
                   <span>${escapeHtml(item.word)}</span>
-                  <small>${escapeHtml(item.trend)} / AI_GRADE ${item.aiGrade}</small>
-                </a>`).join("\n");
-const homepageWithTerms = homepage.replace(
-  homepageTermLinksPattern,
-  `\n${homepageTermLinks}\n              `
-);
+                  <small>${escapeHtml(item.trend)} / ${gradeLabel}</small>
+                </a>`;
+  }).join("\n");
+}
 
-writeFileSync("index.html", homepageWithTerms);
+function writeHomepageWithTerms(file, locale) {
+  const homepage = readFileSync(file, "utf8");
+  if (!homepageTermLinksPattern.test(homepage)) {
+    throw new Error(`${file} term-link markers are missing`);
+  }
+  writeFileSync(file, homepage.replace(
+    homepageTermLinksPattern,
+    `\n${renderHomepageTermLinks(locale)}\n              `
+  ));
+}
+
+writeHomepageWithTerms("index.html", "en");
+writeHomepageWithTerms("zh/index.html", "zh");
 
 const sitemapUrls = [
   `${siteUrl}/`,
+  `${siteUrl}/zh/`,
   ...slangs.map((item) => canonicalUrl(termPath(item))),
   ...articlePages.map((article) => canonicalUrl(cleanPath(article.file))),
   ...policyPages.map((page) => canonicalUrl(cleanPath(page.file)))
@@ -789,7 +807,7 @@ const homepageLastmod = hasTermUpdateToday
   : existingSitemapLastmods.get(`${siteUrl}/`) || sitemapLastmodDate;
 
 function sitemapLastmod(url) {
-  if (url === `${siteUrl}/`) return homepageLastmod;
+  if (url === `${siteUrl}/` || url === `${siteUrl}/zh/`) return homepageLastmod;
   const term = slangs.find((item) => canonicalUrl(termPath(item)) === url);
   return existingSitemapLastmods.get(url) || term?.dateModified || sitemapLastmodDate;
 }
@@ -806,4 +824,4 @@ Allow: /
 Sitemap: ${siteUrl}/sitemap.xml
 `);
 
-console.log(`Generated ${slangs.length} term pages, ${articlePages.length} articles, ${policyPages.length} policy pages, robots.txt, and sitemap.xml.`);
+console.log(`Generated ${slangs.length} term pages, ${articlePages.length} articles, ${policyPages.length} policy pages, zh homepage, robots.txt, and sitemap.xml.`);

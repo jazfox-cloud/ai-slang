@@ -15,6 +15,7 @@ assert.equal(
 
 for (const file of [
   "dist/index.html",
+  "dist/zh/index.html",
   "dist/404.html",
   "dist/robots.txt",
   "dist/sitemap.xml",
