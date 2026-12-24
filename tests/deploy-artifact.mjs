@@ -26,7 +26,8 @@ for (const file of [
   "dist/terms/slop.html",
   "dist/src/app.js",
   "dist/src/analytics.js",
-  "dist/src/styles.css"
+  "dist/src/styles.css",
+  "dist/src/data/slangs.js"
 ]) {
   assert.ok(existsSync(file), `Deploy artifact is missing ${file}`);
 }
@@ -38,11 +39,16 @@ for (const path of [
   "dist/scripts",
   "dist/tests",
   "dist/schema.sql",
-  "dist/package.json",
-  "dist/src/data"
+  "dist/package.json"
 ]) {
   assert.ok(!existsSync(path), `Private repository path leaked into deploy artifact: ${path}`);
 }
+
+assert.match(
+  readFileSync("dist/src/app.js", "utf8"),
+  /from "\.\/data\/slangs\.js"/,
+  "Homepage app.js must load dictionary data from the deployed /src/data/slangs.js module"
+);
 
 assert.equal(
   readdirSync("dist/terms").filter((file) => file.endsWith(".html")).length,
