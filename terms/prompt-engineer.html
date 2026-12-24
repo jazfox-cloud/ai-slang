@@ -7,6 +7,12 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png?v=3">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png?v=3">
     <link rel="apple-touch-icon" sizes="32x32" href="/assets/brand/favicon-32.png?v=3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light"; } catch (e) {}
+    </script>
     <title>Prompt Engineer Meaning: AI Slang Definition, Origin, and Examples</title>
     <meta name="description" content="Prompt engineer meaning in AI: a person who designs and tests instructions, context, and examples to improve model output.">
     <link rel="canonical" href="https://ai-slang.com/terms/prompt-engineer">
@@ -28,10 +34,10 @@
       <a class="logo" href="/"><span>AI</span> Slang</a>
       <div class="header-actions">
         <nav class="tabs" aria-label="Primary">
-          <a class="tab is-active" href="/"><span aria-hidden="true">⌂</span> Dictionary</a>
-          <a class="tab" href="https://playbooks.ai-slang.com/"><span aria-hidden="true">☰</span> Playbooks</a>
-          <a class="tab" href="/#humanizer"><span aria-hidden="true">✎</span> Humanizer</a>
-          <a class="tab" href="/#about"><span aria-hidden="true">?</span> About</a>
+          <a class="tab is-active" href="/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Dictionary</a>
+          <a class="tab" href="https://playbooks.ai-slang.com/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.5-8.58 3.91a2 2 0 0 1-1.66 0L2 12.5"/><path d="m22 17.5-8.58 3.91a2 2 0 0 1-1.66 0L2 17.5"/></svg> Playbooks</a>
+          <a class="tab" href="/#humanizer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 4-1 1"/><path d="m19 8-1-1"/><path d="M9.5 6.5 8 5"/><path d="M14 12.5 4 22"/><path d="m9 11 4 4"/><path d="M15 9h.01"/><path d="M18.5 3.5 20 5"/><path d="m3 21 2.5-2.5"/></svg> Humanizer</a>
+          <a class="tab" href="/#about"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> About</a>
         </nav>
         <div class="header-tools">
           <nav class="lang-switch" aria-label="Language">
@@ -39,7 +45,8 @@
             <a href="/zh/" hreflang="zh">中文</a>
           </nav>
           <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
-            <span class="theme-swatch" aria-hidden="true"></span>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
           </button>
         </div>
       </div>
@@ -50,9 +57,9 @@
         <h1>Prompt Engineer Meaning</h1>
         <p class="article-lead">Someone paid to discover that precise words matter, then write them into a box with enough structure that the model stops freelancing.</p>
         <div class="vote-row">
-          <span>AI_TASTE=3/5</span>
-          <span>███░░</span>
-          <span>TREND=MID</span>
+          <span class="meta-badge">AI_TASTE=3/5</span>
+          <span class="grade"><span class="grade-meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i></span></span>
+          <span class="meta-badge">TREND=MID</span>
         </div>
         <section>
           <h2>What does Prompt Engineer mean?</h2>
@@ -92,10 +99,13 @@
     </footer>
     <script>
       const themeToggle = document.querySelector("#theme-toggle");
-      document.body.dataset.theme = localStorage.getItem("theme") || "light";
-      themeToggle.setAttribute("aria-pressed", String(document.body.dataset.theme === "light"));
+      const currentTheme = localStorage.getItem("theme") || "light";
+      document.documentElement.dataset.theme = currentTheme;
+      document.body.dataset.theme = currentTheme;
+      themeToggle.setAttribute("aria-pressed", String(currentTheme === "light"));
       themeToggle.addEventListener("click", () => {
-        const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";
+        const nextTheme = (document.body.dataset.theme || document.documentElement.dataset.theme) === "light" ? "dark" : "light";
+        document.documentElement.dataset.theme = nextTheme;
         document.body.dataset.theme = nextTheme;
         themeToggle.setAttribute("aria-pressed", String(nextTheme === "light"));
         localStorage.setItem("theme", nextTheme);

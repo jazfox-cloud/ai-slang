@@ -27,7 +27,8 @@ for (const file of [
   "dist/src/app.js",
   "dist/src/analytics.js",
   "dist/src/styles.css",
-  "dist/src/data/slangs.js"
+  "dist/src/data/slangs.js",
+  "dist/src/data/slangs-zh.js"
 ]) {
   assert.ok(existsSync(file), `Deploy artifact is missing ${file}`);
 }
@@ -48,6 +49,12 @@ assert.match(
   readFileSync("dist/src/app.js", "utf8"),
   /from "\.\/data\/slangs\.js"/,
   "Homepage app.js must load dictionary data from the deployed /src/data/slangs.js module"
+);
+
+assert.match(
+  readFileSync("dist/src/app.js", "utf8"),
+  /from "\.\/data\/slangs-zh\.js"/,
+  "Homepage app.js must load Chinese dictionary copy from the deployed /src/data/slangs-zh.js module"
 );
 
 assert.equal(
