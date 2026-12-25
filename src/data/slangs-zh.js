@@ -598,5 +598,11 @@ export const slangsZh = {
     origin: "Meta 在日期为 2026 年 12 月 21 日的新闻稿《Muse Network: Connect Your Muses and Get More Done Together》中介绍了 Muse Network。SiliconANGLE 于同一天报道了该公告，The Verge 于 2026 年 12 月 22 日进行了报道。这是 Meta 的产品功能名，不是 AI 俚语社区创造的词。",
     examples: ["示例用法，并非引语：我们在 Muse Network 上连接了各自的 Muse，好让它们在订行程前先比较日历。", "示例用法，并非引语：她的 Muse 问我的 Muse 哪些晚上有空，我在连接页上查看了这段对话。"],
     sourceNote: "已于 2026 年 12 月 25 日（北京时间）对照 Meta 日期为 2026 年 12 月 21 日的 Muse Network 新闻稿、SiliconANGLE 2026 年 12 月 21 日报道，以及 The Verge 2026 年 12 月 22 日报道核实。隐私、加密和可用性表述是 Meta 自己的描述，不是我们自己实测的结果。我们没有使用 Muse 应用。WhatsApp 可用性由 Meta 描述为即将提供。"
+  },
+  "Mistral 5": {
+    definition: "Mistral 5 是 Mistral AI 的开放权重 AI 模型家族。2026 年 12 月 17 日，Mistral 宣布该家族的前两款模型 Mistral 5 Nano 和 Mistral 5 Flash 进入公开预览，并称它们为 NemoChonks。两者都是混合专家模型。Mistral 称它们通过 Nemotron Coalition 与 NVIDIA 联合预训练，并由 Mistral 做后训练，上下文窗口为 100 万 token。",
+    origin: "Mistral 在 mistral.ai 发布了日期为 2026 年 12 月 17 日的《Mistral 5. Nano and Flash》。文章写道：“We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.” 文章称这些模型是与 NVIDIA 和 Nemotron Coalition 密切合作开发的，并说明它们是预览版本，后续还会改进。这是厂商产品名，不是 AI 俚语社区创造的词。",
+    examples: ["示例用法，并非引语：团队下载了 Mistral 5 Nano，在自己的硬件上测试一款开放权重模型。", "示例用法，并非引语：这次 API 请求用 Mistral 5 Flash 处理一项较长的编程任务。"],
+    sourceNote: "已于 2026 年 12 月 18 日（北京时间）对照 Mistral 日期为 2026 年 12 月 17 日的公告、Mistral 5 Flash 与 Mistral 5 Nano 的文档页、Hugging Face 上 NemoChonk-Flash-422B-A24B-Preview 与 NemoChonk-Nano-95B-A7B-Preview 的模型卡，以及它们的 LICENSE.md 核实。基准分数和比较是 Mistral 自己的说法，不是我们自己的评估。我们没有下载权重，也没有调用 API。"
   }
 };
