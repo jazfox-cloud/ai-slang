@@ -5330,6 +5330,97 @@ export const slangs = [
     ]
   },
   {
+    word: "Muse Network",
+    definition: "Muse Network is a Meta feature announced on 21 December 2026. It lets a person connect their Muse, Meta's personal AI agent, with the Muses of people they trust, such as a partner, family, friends, or colleagues. The connected Muses can coordinate plans, relay information, and handle follow-ups in the background. Each person keeps their own Muse, preferences, and context.",
+    origin: "Meta introduced Muse Network in the newsroom post \"Muse Network: Connect Your Muses and Get More Done Together,\" dated 21 December 2026. SiliconANGLE reported the announcement the same day, and The Verge covered it on 22 December 2026. This is a Meta product feature name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We connected our Muses on Muse Network so they could compare calendars before we booked the trip.",
+      "Illustrative usage example, not a quote: Her Muse asked my Muse which evenings were free, and I reviewed the conversation on the connection page."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Meta's Muse Network newsroom post dated 21 December 2026, SiliconANGLE's 21 December 2026 report, and The Verge's 22 December 2026 report, on 25 December 2026 (Beijing). Privacy, encryption, and availability statements are Meta's own descriptions, not results from our own testing. We did not use the Muse app. WhatsApp availability is described by Meta as forthcoming.",
+    sourceUrl: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    lastChecked: "2026-12-25",
+    dateModified: "2026-12-25",
+    plainEnglish: "Muse Network is Meta's way for two people's Muse agents to work together on shared logistics, such as comparing calendars, planning a trip, or coordinating a pickup. You start from the Network tab in the Muse app, or by asking your Muse to send an invite, and the other person has to accept. Meta says the agents communicate over an encrypted channel, that you can follow the conversation on the connection page, and that you choose who to connect with and what your Muse can share. Meta said Muse Network and shared spaces would be available everywhere Muse is, and that Muse Network would also be available directly in WhatsApp. Those availability statements are Meta's announcement wording, not a check that every country or WhatsApp already has the feature.",
+    relatedTerms: ["Muse", "A2A", "Workspace Agent"],
+    seoTitle: "What Is Muse Network? Meta's Agent-to-Agent Feature",
+    seoDescription: "Muse Network meaning: Meta feature from 21 December 2026 that lets your Muse coordinate with Muses of people you trust, with controls over sharing.",
+    pageHeading: "What Is Muse Network?",
+    extraSections: [
+      {
+        heading: "What Meta announced",
+        paragraphs: [
+          "Meta announced Muse Network on 21 December 2026. SiliconANGLE reported the announcement the same day as announced by Meta Chief AI Officer Alexandr Wang. The Verge covered it on 22 December 2026.",
+          "Muse Network lets a person connect their Muse, Meta's personal AI agent, with the Muses of people they trust, such as a partner, family, friends, or colleagues. Meta says the connected Muses can coordinate plans, relay information, and handle follow-ups in the background. Each person keeps their own Muse, preferences, and context."
+        ]
+      },
+      {
+        heading: "How a connection starts",
+        paragraphs: [
+          "To start a connection, a person opens the Network tab in the Muse app's side menu, or asks their Muse to send an invite. The other person has to accept.",
+          "Meta says users can follow the agents' full conversation in real time on the connection page, guiding and reviewing interactions along the way. Those product-flow details are Meta's announcement description. We did not use the Muse app."
+        ]
+      },
+      {
+        heading: "Controls and privacy, as described by Meta",
+        paragraphs: [
+          "Meta says users choose who to connect with and what their Muse can share. By default, Meta says Muse coordinates shared plans and checks with the user before sharing details beyond what has been allowed for that connection.",
+          "Meta states that connected Muses communicate directly over an encrypted channel. These privacy, control, and encryption statements are Meta's announcement claims, not independently tested by us."
+        ]
+      },
+      {
+        heading: "Availability",
+        paragraphs: [
+          "Meta stated that Muse Network and shared spaces \"will be available everywhere Muse is,\" and that Muse Network \"will also be available directly in WhatsApp.\"",
+          "Those statements are Meta's announcement wording, kept here in future tense. This entry does not claim that every region or WhatsApp already has Muse Network live. We did not use the Muse app to check availability."
+        ]
+      },
+      {
+        heading: "How it differs from related terms",
+        paragraphs: [
+          "Muse, already in this glossary at /terms/muse, is Meta's personal AI agent itself. Muse Network is the feature that lets one person's Muse connect with the Muses of people they trust. It is not another name for Muse.",
+          "A2A, already in this glossary at /terms/a2a, is the general Agent2Agent protocol for agent interoperability. Muse Network is Meta's product feature for connecting Muses, not the A2A protocol.",
+          "Workspace Agent, already in this glossary at /terms/workspace-agent, is a shared agent for recurring team workflows. Muse Network connects a person's own Muse with trusted people's Muses; each person keeps their own Muse, preferences, and context.",
+          "Shared Spaces is a companion sharing feature introduced alongside Muse Network, not an alias for Muse Network. Meta described shared spaces as a separate way to share and collaborate on spaces, and said Muse Network and shared spaces would be available everywhere Muse is."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Muse Network?",
+        answer: "Muse Network is a Meta feature announced on 21 December 2026. It lets a person connect their Muse, Meta's personal AI agent, with the Muses of people they trust, such as a partner, family, friends, or colleagues. The connected Muses can coordinate plans, relay information, and handle follow-ups in the background. Each person keeps their own Muse, preferences, and context."
+      },
+      {
+        question: "When was Muse Network announced?",
+        answer: "Meta announced Muse Network on 21 December 2026 in the newsroom post \"Muse Network: Connect Your Muses and Get More Done Together.\" SiliconANGLE reported the announcement the same day, and The Verge covered it on 22 December 2026."
+      },
+      {
+        question: "How is Muse Network different from Muse?",
+        answer: "Muse is Meta's personal AI agent. Muse Network is the Meta feature that lets that Muse connect with the Muses of people the user trusts. Each person keeps their own Muse, preferences, and context."
+      },
+      {
+        question: "How do you connect two Muses?",
+        answer: "Meta says a person opens the Network tab in the Muse app's side menu, or asks their Muse to send an invite. The other person has to accept. Meta says users can then follow the agents' full conversation in real time on the connection page. We did not use the Muse app."
+      },
+      {
+        question: "What can a Muse share on Muse Network?",
+        answer: "Meta says users choose who to connect with and what their Muse can share. By default, Meta says Muse coordinates shared plans and checks with the user before sharing details beyond what has been allowed for that connection. These are Meta's announcement claims, not independently tested by us."
+      },
+      {
+        question: "Is Muse Network available on WhatsApp?",
+        answer: "Meta said Muse Network would also be available directly in WhatsApp. That is Meta's announcement wording, kept here in future tense. This entry does not claim that WhatsApp already has the feature, and we did not use the Muse app."
+      }
+    ],
+    furtherReading: [
+      { label: "Meta Newsroom (Dec 21, 2026): Muse Network: Connect Your Muses and Get More Done Together", url: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/" },
+      { label: "The Verge (Dec 22, 2026): Meta Muses can now talk to each other", url: "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" },
+      { label: "SiliconANGLE (Dec 21, 2026): Meta's Muse agents can now talk to other Muse Agents and collaborate on shared goals", url: "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/" }
+    ]
+  },
+  {
     word: "Mistral 5",
     definition: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models in the family, Mistral 5 Nano and Mistral 5 Flash, which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window.",
     origin: "Mistral published \"Mistral 5. Nano and Flash\" on mistral.ai, dated 17 December 2026. The post says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\" It describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition, and notes they are preview releases with further improvements coming. This is a vendor product name, not a term coined by the AI slang community.",

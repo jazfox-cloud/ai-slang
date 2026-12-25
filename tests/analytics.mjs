@@ -4,6 +4,7 @@ const measurementId = "G-HPH0NTQVX8";
 const productionHost = "ai-slang.com";
 const htmlFiles = [
   "index.html",
+  "zh/index.html",
   ...readdirSync("terms").filter((file) => file.endsWith(".html")).map((file) => `terms/${file}`),
   ...readdirSync("articles").filter((file) => file.endsWith(".html")).map((file) => `articles/${file}`),
   "privacy.html",
@@ -50,6 +51,7 @@ assert(privacy.includes("does not currently load Google AdSense ads or a Google-
 assert(terms.includes("does not currently load AdSense ads or a Google-certified advertising CMP"), "Terms must match current AdSense/CMP status");
 assert(!privacy.includes("Google-certified CMP is configured"), "Privacy policy must not claim a certified CMP is configured");
 assert(readFileSync("index.html", "utf8").includes('data-analytics-placement="home_index"'), "Homepage term-card analytics placement is missing");
+assert(readFileSync("zh/index.html", "utf8").includes('data-analytics-placement="home_index"'), "Chinese homepage term-card analytics placement is missing");
 assert(readFileSync("terms/slop.html", "utf8").includes('data-analytics-placement="related_terms"'), "Term related-link analytics placement is missing");
 
 console.log(`Validated GA4 consent integration for ${htmlFiles.length} HTML pages.`);

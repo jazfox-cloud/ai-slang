@@ -15,6 +15,7 @@ assert.equal(
 
 for (const file of [
   "dist/index.html",
+  "dist/zh/index.html",
   "dist/404.html",
   "dist/robots.txt",
   "dist/sitemap.xml",
@@ -25,7 +26,9 @@ for (const file of [
   "dist/terms/slop.html",
   "dist/src/app.js",
   "dist/src/analytics.js",
-  "dist/src/styles.css"
+  "dist/src/styles.css",
+  "dist/src/data/slangs.js",
+  "dist/src/data/slangs-zh.js"
 ]) {
   assert.ok(existsSync(file), `Deploy artifact is missing ${file}`);
 }
@@ -37,16 +40,27 @@ for (const path of [
   "dist/scripts",
   "dist/tests",
   "dist/schema.sql",
-  "dist/package.json",
-  "dist/src/data"
+  "dist/package.json"
 ]) {
   assert.ok(!existsSync(path), `Private repository path leaked into deploy artifact: ${path}`);
 }
 
+assert.match(
+  readFileSync("dist/src/app.js", "utf8"),
+  /from "\.\/data\/slangs\.js"/,
+  "Homepage app.js must load dictionary data from the deployed /src/data/slangs.js module"
+);
+
+assert.match(
+  readFileSync("dist/src/app.js", "utf8"),
+  /from "\.\/data\/slangs-zh\.js"/,
+  "Homepage app.js must load Chinese dictionary copy from the deployed /src/data/slangs-zh.js module"
+);
+
 assert.equal(
   readdirSync("dist/terms").filter((file) => file.endsWith(".html")).length,
-  100,
-  "Deploy artifact should contain all 100 generated term pages"
+  101,
+  "Deploy artifact should contain all 101 generated term pages"
 );
 
 assert.match(

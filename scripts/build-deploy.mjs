@@ -16,14 +16,16 @@ const rootFiles = [
 ];
 
 rmSync(outputDir, { recursive: true, force: true });
-mkdirSync(`${outputDir}/src`, { recursive: true });
+mkdirSync(`${outputDir}/src/data`, { recursive: true });
 
 for (const file of rootFiles) copyFileSync(file, `${outputDir}/${file}`);
-for (const directory of ["articles", "assets", "terms"]) {
+for (const directory of ["articles", "assets", "terms", "zh"]) {
   cpSync(directory, `${outputDir}/${directory}`, { recursive: true });
 }
 for (const file of ["analytics.js", "app.js", "styles.css"]) {
   copyFileSync(`src/${file}`, `${outputDir}/src/${file}`);
 }
+copyFileSync("src/data/slangs.js", `${outputDir}/src/data/slangs.js`);
+copyFileSync("src/data/slangs-zh.js", `${outputDir}/src/data/slangs-zh.js`);
 
 console.log("Built the public Cloudflare Pages artifact in dist/.");

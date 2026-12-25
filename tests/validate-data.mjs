@@ -1,4 +1,5 @@
 import { slangs } from "../src/data/slangs.js";
+import { slangsZh } from "../src/data/slangs-zh.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 const seen = new Set();
@@ -85,6 +86,7 @@ function assertNoPublicHtmlUrls(path, content) {
 
 const generatedFiles = [
   ...readdirSync(".").filter((file) => file.endsWith(".html")),
+  "zh/index.html",
   "sitemap.xml",
   ...readdirSync("terms").map((file) => `terms/${file}`),
   ...readdirSync("articles").map((file) => `articles/${file}`)
@@ -463,7 +465,7 @@ for (const [url, lastmod] of [
   ["https://ai-slang.com/terms/agentic", "2026-09-19"],
   ["https://ai-slang.com/terms/geo", "2026-07-28"],
   ["https://ai-slang.com/terms/grok-build", "2026-07-28"],
-  ["https://ai-slang.com/", "2026-12-24"],
+  ["https://ai-slang.com/", "2026-12-25"],
   ["https://ai-slang.com/terms/embeddinggemma-2", "2026-10-17"],
   ["https://ai-slang.com/terms/cekura-bench", "2026-10-17"]
 ]) {
@@ -558,11 +560,35 @@ if (!sitemap.includes("https://ai-slang.com/articles/best-anthropic-model-by-tas
   throw new Error("Best Anthropic Model sitemap URL is missing");
 }
 
+if (!sitemap.includes("https://ai-slang.com/zh/")) {
+  throw new Error("Chinese homepage sitemap URL is missing");
+}
+
 const redirects = read("_redirects");
 if (!redirects.includes("/terms/ai-generated-content-disclosure /terms/ai-content-disclosure 301") ||
     !redirects.includes("/terms/ai-generated-content-disclosure.html /terms/ai-content-disclosure 301") ||
     !redirects.includes("/terms/ai-content-disclosure.html /terms/ai-content-disclosure 301")) {
   throw new Error("Legacy AI content disclosure URL redirect is missing");
+}
+
+if (Object.keys(slangsZh).length !== slangs.length) {
+  throw new Error(`Chinese dictionary has ${Object.keys(slangsZh).length} entries, expected ${slangs.length}`);
+}
+for (const item of slangs) {
+  const zh = slangsZh[item.word];
+  if (!zh) throw new Error(`Missing Chinese translation for ${item.word}`);
+  for (const key of ["definition", "origin", "sourceNote"]) {
+    if (!zh[key] || !String(zh[key]).trim()) throw new Error(`${item.word} is missing Chinese ${key}`);
+    if (zh[key] === item[key]) throw new Error(`${item.word} Chinese ${key} is still the English source text`);
+  }
+  if (!Array.isArray(zh.examples) || zh.examples.length < 2 || zh.examples.some((example) => !String(example).trim())) {
+    throw new Error(`${item.word} needs at least two Chinese examples`);
+  }
+}
+
+const zhHomepage = read("zh/index.html");
+if (zhHomepage.includes("完整释义页目前仍为英文") || zhHomepage.includes("完整释义页面目前仍为英文")) {
+  throw new Error("Chinese homepage still shows the English-definition placeholder notice");
 }
 
 console.log(`Validated ${slangs.length} slang entries.`);

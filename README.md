@@ -78,7 +78,7 @@ The default production domain is `https://ai-slang.com`. Set `SITE_URL=https://y
 8. Optional later step: create a D1 database and apply `schema.sql`.
 9. Optional later step: add KV binding `RATE_LIMIT` for durable daily limits.
 
-The deploy build uses an explicit public-file allowlist. Repository-only material under `docs/` and `reports/`, source data, tests, scripts, and configuration files are not copied into `dist/` and are not published as static assets.
+The deploy build uses an explicit public-file allowlist. Repository-only material under `docs/` and `reports/`, tests, scripts, and configuration files are not copied into `dist/` and are not published as static assets. The homepage dictionary module `src/data/slangs.js` is copied to `dist/src/data/slangs.js` so `/` and `/zh/` can load all published terms.
 
 ## MVP scope
 
