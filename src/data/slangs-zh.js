@@ -592,5 +592,11 @@ export const slangsZh = {
     origin: "Moonshot AI 在技术博文《Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work》中发布 Kimi K3.2 Flash。公司称，Kimi K3 之后许多用户要求更快、更便宜的日常模型。Moonshot 博客元数据和 SiliconANGLE 都将发布日期记为 2026 年 12 月 22 日。这是厂商产品名，不是 AI 俚语社区创造的词。",
     examples: ["示例用法，并非引语：我们用 Kimi K3.2 Flash 做文档抽取，最终审阅留给 K3.1 Pro。", "示例用法，并非引语：编程 agent 把代码库探索交给了 Kimi K3.2 Flash subagent。"],
     sourceNote: "已于 2026 年 12 月 24 日（北京时间）对照 Moonshot 的 Kimi K3.2 Flash 技术博客（其 JSON-LD 和博客索引日期为 2026 年 12 月 22 日）、Kimi API 平台的 Kimi K3.2 Flash 指南，以及 SiliconANGLE 2026 年 12 月 22 日报道核实。能力和基准表述是 Moonshot 自己的说法，不是我们自己的评估。我们没有调用 API。"
+  },
+  "Muse Network": {
+    definition: "Muse Network 是 Meta 在 2026 年 12 月 21 日宣布的功能。它让一个人把自家的 Muse（Meta 的个人 AI agent）与其信任的人的 Muse 连接起来，例如伴侣、家人、朋友或同事。已连接的 Muse 可以在后台协调计划、转达信息并处理后续跟进。每个人仍保留自己的 Muse、偏好和上下文。使用上，两个人的 Muse 可以一起处理共同后勤，例如比较日历、规划行程或协调接送。连接从 Muse 应用的 Network 标签开始，或请自己的 Muse 发送邀请，对方必须接受。Meta 称双方 agent 通过加密通道通信，用户可以在连接页跟进对话，并自行选择与谁连接、以及自己的 Muse 可以分享什么。Meta 表示，Muse Network 和 shared spaces 将在 Muse 已覆盖的所有地方提供，并且 Muse Network 也将直接在 WhatsApp 中提供。这些可用性表述是 Meta 公告原文，采用将来时，并不表示每个国家或 WhatsApp 已经上线该功能。Shared Spaces 是与 Muse Network 一并推出的配套分享功能，不是 Muse Network 的别名。",
+    origin: "Meta 在日期为 2026 年 12 月 21 日的新闻稿《Muse Network: Connect Your Muses and Get More Done Together》中介绍了 Muse Network。SiliconANGLE 于同一天报道了该公告，The Verge 于 2026 年 12 月 22 日进行了报道。这是 Meta 的产品功能名，不是 AI 俚语社区创造的词。",
+    examples: ["示例用法，并非引语：我们在 Muse Network 上连接了各自的 Muse，好让它们在订行程前先比较日历。", "示例用法，并非引语：她的 Muse 问我的 Muse 哪些晚上有空，我在连接页上查看了这段对话。"],
+    sourceNote: "已于 2026 年 12 月 25 日（北京时间）对照 Meta 日期为 2026 年 12 月 21 日的 Muse Network 新闻稿、SiliconANGLE 2026 年 12 月 21 日报道，以及 The Verge 2026 年 12 月 22 日报道核实。隐私、加密和可用性表述是 Meta 自己的描述，不是我们自己实测的结果。我们没有使用 Muse 应用。WhatsApp 可用性由 Meta 描述为即将提供。"
   }
 };
