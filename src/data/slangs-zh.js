@@ -599,6 +599,12 @@ export const slangsZh = {
     examples: ["示例用法，并非引语：我们在 Muse Network 上连接了各自的 Muse，好让它们在订行程前先比较日历。", "示例用法，并非引语：她的 Muse 问我的 Muse 哪些晚上有空，我在连接页上查看了这段对话。"],
     sourceNote: "已于 2026 年 12 月 25 日（北京时间）对照 Meta 日期为 2026 年 12 月 21 日的 Muse Network 新闻稿、SiliconANGLE 2026 年 12 月 21 日报道，以及 The Verge 2026 年 12 月 22 日报道核实。隐私、加密和可用性表述是 Meta 自己的描述，不是我们自己实测的结果。我们没有使用 Muse 应用。WhatsApp 可用性由 Meta 描述为即将提供。"
   },
+  "Ling-3.3-flash": {
+    definition: "Ling-3.3-flash 是蚂蚁集团（Ant Group）的开放权重原生多模态混合专家模型，由 inclusionAI 发布。模型卡写明总参数 5600 亿、每个 token 激活 250 亿，支持文本、图像和视频输入，上下文窗口为 100 万 token。Hugging Face 仓库采用 MIT 许可证。使用上，这是一个可供下载和运行的大型开放权重模型，也可用于 agent 和多模态任务。它与 Ling-3.2-flash 保持相同的 560B 总参数 / 25B 激活规模。模型卡称其在 Artificial Analysis Intelligence Index v5.1.1 上得分 41，比 30 分高出 11 分。这些分数是发布方报告的结果，不是本站实测。经转载的蚂蚁集团新闻稿列出 API 价格为每百万输入 token 人民币 2.2 元、每百万输出 token 人民币 8.8 元，缓存输入为每百万 token 人民币 0.22 元。权重列于 Hugging Face 和 ModelScope，模型卡包含 SGLang 和 vLLM 快速入门。",
+    origin: "Hugging Face 仓库 inclusionAI/Ling-3.3-flash 创建于 2026 年 12 月 24 日（UTC）。蚂蚁集团的 Business Wire 新闻稿经 Korea Newswire 转载，转载页日期为 2026 年 12 月 27 日，并写明蚂蚁集团宣布以 MIT 许可证开源发布 Ling-3.3-flash。Sulat 于 2026 年 12 月 26 日报道了该发布。这是产品模型名，不是 AI 俚语社区创造的词。",
+    examples: ["示例用法，并非引语：我们从 Hugging Face 下载了 Ling-3.3-flash，因为权重采用 MIT 许可证。", "示例用法，并非引语：模型卡写明 Ling-3.3-flash 接受文本、图像和视频输入。"],
+    sourceNote: "已于 2026 年 12 月 28 日（北京时间）对照 inclusionAI 的 Ling-3.3-flash Hugging Face 模型卡、Korea Newswire 转载的蚂蚁集团 Business Wire 新闻稿，以及 Sulat 2026 年 12 月 26 日报道核实。基准分数、吞吐说法和 API 价格是发布方或报道中的陈述，不是我们自己实测的结果。我们没有运行该模型。本轮未能打开官方 Ant Ling 博客和 Business Wire 原文。"
+  },
   "Mistral 5": {
     definition: "Mistral 5 是 Mistral AI 的开放权重 AI 模型家族。2026 年 12 月 17 日，Mistral 宣布该家族的前两款模型 Mistral 5 Nano 和 Mistral 5 Flash 进入公开预览，并称它们为 NemoChonks。两者都是混合专家模型。Mistral 称它们通过 Nemotron Coalition 与 NVIDIA 联合预训练，并由 Mistral 做后训练，上下文窗口为 100 万 token。",
     origin: "Mistral 在 mistral.ai 发布了日期为 2026 年 12 月 17 日的《Mistral 5. Nano and Flash》。文章写道：“We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.” 文章称这些模型是与 NVIDIA 和 Nemotron Coalition 密切合作开发的，并说明它们是预览版本，后续还会改进。这是厂商产品名，不是 AI 俚语社区创造的词。",

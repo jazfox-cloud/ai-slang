@@ -5421,6 +5421,97 @@ export const slangs = [
     ]
   },
   {
+    word: "Ling-3.3-flash",
+    definition: "Ling-3.3-flash is an open-weight native multimodal mixture-of-experts model from Ant Group, published by inclusionAI. The model card describes 560 billion total parameters and 25 billion active parameters per token, with text, image, and video inputs and a 1 million token context window. The Hugging Face repository is licensed under MIT.",
+    origin: "The Hugging Face repository inclusionAI/Ling-3.3-flash was created on 24 December 2026 (UTC). Ant Group's Business Wire announcement, as republished by Korea Newswire and dated there 27 December 2026, says Ant Group announced the open-source release of Ling-3.3-flash under the MIT license. Sulat covered the release on 26 December 2026. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We downloaded Ling-3.3-flash from Hugging Face because the weights are under the MIT license.",
+      "Illustrative usage example, not a quote: The model card says Ling-3.3-flash accepts text, image, and video inputs."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the inclusionAI Hugging Face model card for Ling-3.3-flash, the Korea Newswire republication of Ant Group's Business Wire release, and Sulat's 26 December 2026 report, on 28 December 2026 (Beijing). Benchmark scores, throughput claims, and API prices are publisher or reporter statements, not results from our own testing. We did not run the model. The official Ant Ling blog and the Business Wire original could not be opened in this pass.",
+    sourceUrl: "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    lastChecked: "2026-12-28",
+    dateModified: "2026-12-28",
+    plainEnglish: "Ling-3.3-flash is a large open-weight model meant to be downloaded and run, including for agent and multimodal tasks. It keeps the same 560B total / 25B active scale as Ling-3.2-flash, and the model card says it scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30. Those scores are the publisher's reported results, not tests run by this site. The republished Ant Group release lists API pricing of RMB 2.2 per million input tokens and RMB 8.8 per million output tokens, with cached input at RMB 0.22 per million tokens. The weights are listed on Hugging Face and ModelScope, and the model card includes SGLang and vLLM quickstarts.",
+    relatedTerms: ["Kimi K3.2 Flash", "GLM-5.4", "Mixture of Experts (MoE)", "Open-Weight AI"],
+    seoTitle: "What Is Ling-3.3-flash? Ant Group's Open MoE Model",
+    seoDescription: "Ling-3.3-flash meaning: Ant Group open-weight multimodal MoE model, 560B total and 25B active parameters, MIT license, text, image, and video input.",
+    pageHeading: "What Is Ling-3.3-flash?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "The inclusionAI Hugging Face model card introduces Ling-3.3-flash as a native multimodal mixture-of-experts model with 560 billion total parameters and 25 billion active parameters per token. It supports text, image, and video inputs in a 1 million token context window. The model overview table lists the architecture as Hybrid-linear MoE.",
+          "The Hugging Face repository inclusionAI/Ling-3.3-flash is licensed under MIT. In this glossary, that is described as an open-weight release under the MIT license. The Korea Newswire republication of Ant Group's announcement uses the publisher's wording of an \"open-source release\" under the MIT license."
+        ]
+      },
+      {
+        heading: "Dates",
+        paragraphs: [
+          "The Hugging Face repository was created on 24 December 2026 at 06:30:25 UTC. Sulat published its report on 26 December 2026. Korea Newswire's republication of Ant Group's Business Wire announcement is dated 27 December 2026 at 14:49.",
+          "Those three dates are kept separate. This entry does not treat 27 December 2026 as the sole release date, and the republication's \"today announced\" wording is not used here as proof that the model first appeared on that day."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The model card says that, at the same parameter scale as Ling-3.2-flash, Ling-3.3-flash scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30. The Korea Newswire republication repeats that 41 score and 11-point gain, and says the model ranked first among open-weight Flash models and second among all open-weight models on that index.",
+          "The same republication claims up to 2.75 times the long-context throughput of Ling-3.2-flash at the same model scale. Those benchmark scores and throughput claims are publisher-reported results, not tests run by this site. We did not run the model."
+        ]
+      },
+      {
+        heading: "Availability and price",
+        paragraphs: [
+          "The republished Ant Group announcement says Ling-3.3-flash is available under the MIT license on Hugging Face and ModelScope, with SGLang and vLLM quickstarts in the model card. Sulat reported that the weights were on Hugging Face and that anyone can download them.",
+          "The same announcement lists API pricing of RMB 2.2 per million input tokens, RMB 8.8 per million output tokens, and RMB 0.22 per million cached input tokens. Those prices are the announcement's figures. This review did not open a separate billing page, and the prices are not converted to U.S. dollars here."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Kimi K3.2 Flash, already in this glossary at /terms/kimi-k3-2-flash, is Moonshot AI's Flash model. Ling-3.3-flash is Ant Group's model, not another name for Kimi K3.2 Flash.",
+          "GLM-5.4, already in this glossary at /terms/glm-5-4, is Z.ai's flagship model. Ling-3.3-flash is a separate Ant Group model, not a GLM release.",
+          "Mixture of Experts (MoE), already in this glossary at /terms/mixture-of-experts-moe, is the general architecture name. Ling-3.3-flash is one specific multimodal MoE model that uses that pattern.",
+          "Open-Weight AI, already in this glossary at /terms/open-weight-ai, is the general term for models whose trained weights are publicly released. Ling-3.3-flash is this specific Ant Group open-weight model under the MIT license, not the general category."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Ling-3.3-flash?",
+        answer: "Ling-3.3-flash is an open-weight native multimodal mixture-of-experts model from Ant Group, published by inclusionAI. The model card describes 560 billion total parameters and 25 billion active parameters per token, with text, image, and video inputs and a 1 million token context window. The Hugging Face repository is licensed under MIT."
+      },
+      {
+        question: "Who released Ling-3.3-flash?",
+        answer: "Ant Group released Ling-3.3-flash, and inclusionAI published the Hugging Face repository inclusionAI/Ling-3.3-flash. The Korea Newswire republication of Ant Group's announcement is labeled as news provided by Ant Group."
+      },
+      {
+        question: "Is Ling-3.3-flash open source?",
+        answer: "The Hugging Face repository is licensed under MIT, so this glossary describes Ling-3.3-flash as an open-weight model under the MIT license. Ant Group's announcement, as republished by Korea Newswire, calls it an open-source release under the MIT license. That is the publisher's wording."
+      },
+      {
+        question: "What inputs does Ling-3.3-flash support?",
+        answer: "The model card says Ling-3.3-flash supports text, image, and video inputs in a 1 million token context window."
+      },
+      {
+        question: "How is Ling-3.3-flash different from Ling-3.2-flash?",
+        answer: "The model card says Ling-3.3-flash keeps the same 560B total and 25B active parameter scale as Ling-3.2-flash. It reports a score of 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from Ling-3.2-flash's 30. Those scores are the publisher's reported results, not tests run by this site."
+      },
+      {
+        question: "Where can you download Ling-3.3-flash?",
+        answer: "The republished Ant Group announcement says the weights are available under the MIT license on Hugging Face and ModelScope. The Hugging Face repository is inclusionAI/Ling-3.3-flash, and the model card includes SGLang and vLLM quickstarts."
+      }
+    ],
+    furtherReading: [
+      { label: "Hugging Face: inclusionAI/Ling-3.3-flash model card", url: "https://huggingface.co/inclusionAI/Ling-3.3-flash" },
+      { label: "Korea Newswire (Dec 27, 2026): Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale", url: "https://www.newswire.co.kr/newsRead.php?no=1050344" },
+      { label: "Sulat (Dec 26, 2026): Ant Group releases Ling-3.3-flash as an open model", url: "https://news.sulat.com/2026/12/26/ling-3-3-flash/" }
+    ]
+  },
+  {
     word: "Mistral 5",
     definition: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models in the family, Mistral 5 Nano and Mistral 5 Flash, which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window.",
     origin: "Mistral published \"Mistral 5. Nano and Flash\" on mistral.ai, dated 17 December 2026. The post says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\" It describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition, and notes they are preview releases with further improvements coming. This is a vendor product name, not a term coined by the AI slang community.",
