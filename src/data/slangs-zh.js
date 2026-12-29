@@ -604,5 +604,11 @@ export const slangsZh = {
     origin: "Hugging Face 仓库 inclusionAI/Ling-3.3-flash 创建于 2026 年 12 月 24 日（UTC）。蚂蚁集团的 Business Wire 新闻稿经 Korea Newswire 转载，转载页日期为 2026 年 12 月 27 日，并写明蚂蚁集团宣布以 MIT 许可证开源发布 Ling-3.3-flash。Sulat 于 2026 年 12 月 26 日报道了该发布。这是产品模型名，不是 AI 俚语社区创造的词。",
     examples: ["示例用法，并非引语：我们从 Hugging Face 下载了 Ling-3.3-flash，因为权重采用 MIT 许可证。", "示例用法，并非引语：模型卡写明 Ling-3.3-flash 接受文本、图像和视频输入。"],
     sourceNote: "已于 2026 年 12 月 28 日（北京时间）对照 inclusionAI 的 Ling-3.3-flash Hugging Face 模型卡、Korea Newswire 转载的蚂蚁集团 Business Wire 新闻稿，以及 Sulat 2026 年 12 月 26 日报道核实。基准分数、吞吐说法和 API 价格是发布方或报道中的陈述，不是我们自己实测的结果。我们没有运行该模型。本轮未能打开官方 Ant Ling 博客和 Business Wire 原文。"
+  },
+  "Hy4.1 flash": {
+    definition: "Hy4.1 flash 是腾讯混元（Tencent Hunyuan）的开放权重混合专家模型。模型卡写明总参数 2200 亿，其中包括约 640 亿 Engram 参数，每个 token 激活 120 亿参数。它原生接受文本和图像输入，生成文本，并支持最长 100 万 token 的上下文窗口。Hugging Face 仓库采用 Tencent Hy License, Version 1.0。该许可证由 Apache 2.0 衍生，文本写明它不是 Apache 2.0；本词条也不把它写成 MIT 许可证。第 10 条对大型 MaaS 业务另有商业条款。使用上，这是一个可供下载的腾讯混元模型，面向幻灯片、文档、表格、前端生成和电脑操作等频繁生产力工作。模型卡称其定价与 Hy4 flash 相同。腾讯官方账号在腾讯新闻的文章列出该价格为每百万输入 token 0.5 元、每百万输出 token 2 元、每百万缓存输入 token 0.02 元。这些价格是发布方数字，不是本站核对过的账单。模型卡称权重位于 Hugging Face、ModelScope 和 AtomGit，并列出 INT4 版本 Hy4.1 flash-INT4。模型卡称其在 OSWorld 2.1 上的任务成功率为 74.9%，比 Hy4 flash 高 6.8 个百分点。该分数是发布方报告的结果，不是本站实测。",
+    origin: "Hugging Face 仓库 tencent/Hy4.1-flash 创建于 2026 年 12 月 22 日（UTC）。腾讯官方账号在腾讯新闻发布的文章日期为 2026 年 12 月 24 日，并写明腾讯混元当天正式发布并开源 Hy4.1 flash。这是产品模型名，不是 AI 俚语社区创造的词。",
+    examples: ["示例用法，并非引语：我们从 Hugging Face 下载了 Hy4.1 flash，并核对仓库采用 Tencent Hy License。", "示例用法，并非引语：模型卡写明 Hy4.1 flash 接受文本和图像输入。"],
+    sourceNote: "已于 2026 年 12 月 29 日（北京时间）对照腾讯 Hy4.1 flash 的 Hugging Face 模型卡、Tencent Hy License 文本，以及腾讯官方账号在腾讯新闻日期为 2026 年 12 月 24 日的文章核实。基准分数、速度说法和 API 价格是发布方陈述，不是我们自己实测的结果。我们没有运行该模型。本轮未能读取模型卡所链接的官方研究页。"
   }
 };
