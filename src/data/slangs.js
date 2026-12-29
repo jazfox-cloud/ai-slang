@@ -5512,6 +5512,98 @@ export const slangs = [
     ]
   },
   {
+    word: "Hy4.1 flash",
+    definition: "Hy4.1 flash is an open-weight mixture-of-experts model from Tencent Hunyuan. The model card describes 220 billion total parameters, including about 64 billion Engram parameters, and 12 billion active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1 million tokens. The Hugging Face repository is released under the Tencent Hy License.",
+    origin: "The Hugging Face repository tencent/Hy4.1-flash was created on 22 December 2026 (UTC). A Tencent official-account article on Tencent News, dated 24 December 2026, says Tencent Hunyuan officially released and open-sourced Hy4.1 flash that day. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We downloaded Hy4.1 flash from Hugging Face and checked that the repository uses the Tencent Hy License.",
+      "Illustrative usage example, not a quote: The model card says Hy4.1 flash accepts text and image inputs."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the Tencent Hugging Face model card for Hy4.1 flash, the Tencent Hy License text, and the Tencent official-account article on Tencent News dated 24 December 2026, on 29 December 2026 (Beijing). Benchmark scores, speed claims, and API prices are publisher statements, not results from our own testing. We did not run the model. The official research page linked from the model card could not be read in this pass.",
+    sourceUrl: "https://huggingface.co/tencent/Hy4.1-flash",
+    lastChecked: "2026-12-29",
+    dateModified: "2026-12-29",
+    plainEnglish: "Hy4.1 flash is a Tencent Hunyuan model whose weights are published for download, aimed at frequent productivity work such as slides, documents, spreadsheets, frontend generation, and computer use. The model card says it is priced the same as Hy4 flash. The Tencent official-account article lists that price as 0.5 yuan per million input tokens, 2 yuan per million output tokens, and 0.02 yuan per million cached input tokens. Those prices are the publisher's figures, not a bill checked by this site. The model card says the weights are on Hugging Face, ModelScope, and AtomGit, and it also lists an INT4 version.",
+    relatedTerms: ["Ling-3.3-flash", "Kimi K3.2 Flash", "Mixture of Experts (MoE)", "Open-Weight AI"],
+    seoTitle: "What Is Hy4.1 flash? Tencent's Open-Weight MoE Model",
+    seoDescription: "Hy4.1 flash meaning: Tencent Hunyuan open-weight MoE model, 220B total and 12B active parameters, text and image input, Tencent Hy License.",
+    pageHeading: "What Is Hy4.1 flash?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "The Tencent Hugging Face model card introduces Hy4.1 flash as a mixture-of-experts model with 220 billion total parameters, including about 64 billion Engram parameters, and 12 billion active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1 million tokens.",
+          "The same model card lists an INT4 version named Hy4.1 flash-INT4. The Hugging Face repository is released under the Tencent Hy License. In this glossary, that is described as an open-weight release under the Tencent Hy License. The model card uses the publisher's wording of open-weight models on Hugging Face, ModelScope, and AtomGit."
+        ]
+      },
+      {
+        heading: "Dates",
+        paragraphs: [
+          "The Hugging Face repository tencent/Hy4.1-flash was created on 22 December 2026 at 12:27:47 UTC and last modified on 24 December 2026 at 08:06:30 UTC. A Tencent official-account article on Tencent News, titled 腾讯 Hy4.1 flash 发布：更快，更强，价格不变, is dated 24 December 2026 at 12:31 and says Tencent Hunyuan officially released and open-sourced Hy4.1 flash that day.",
+          "Those dates are kept separate. This entry does not combine the Hugging Face repository creation time and the Tencent News article time into one first-release date."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The model card says Hy4.1 flash achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash. That score is a publisher-reported result, not a test run by this site.",
+          "The model card also says Hy4.1 flash is priced the same as Hy4 flash. We did not run the model, and this entry does not treat beta speed or token-reduction anecdotes as universal benchmarks."
+        ]
+      },
+      {
+        heading: "Availability, license, and price",
+        paragraphs: [
+          "The model card says Hy4.1 flash and Hy4.1 flash-INT4 are released as open-weight models on Hugging Face, ModelScope, and AtomGit.",
+          "The repository LICENSE file is titled Tencent Hy License, Version 1.0. The license text says it is derived from the Apache License, Version 2.0, with modifications, mainly additional commercial terms for large Model-as-a-Service businesses in Section 10. It also states that it is not the Apache License, Version 2.0. This glossary describes the release as open-weight under the Tencent Hy License, Version 1.0, and not as MIT or Apache 2.0.",
+          "The Tencent official-account article lists API pricing of 0.5 yuan per million input tokens, 2 yuan per million output tokens, and 0.02 yuan per million cached input tokens. Those prices are the publisher's figures. They are not converted to U.S. dollars here."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Ling-3.3-flash, already in this glossary at /terms/ling-3-3-flash, is Ant Group's model. Hy4.1 flash is Tencent Hunyuan's model, not another name for Ling-3.3-flash.",
+          "Kimi K3.2 Flash, already in this glossary at /terms/kimi-k3-2-flash, is Moonshot AI's Flash model. Hy4.1 flash is Tencent Hunyuan's model, not a Kimi release.",
+          "Mixture of Experts (MoE), already in this glossary at /terms/mixture-of-experts-moe, is the general architecture name. Hy4.1 flash is one specific MoE model that uses that pattern.",
+          "Open-Weight AI, already in this glossary at /terms/open-weight-ai, is the general term for models whose trained weights are publicly released. Hy4.1 flash is this specific Tencent Hunyuan open-weight model under the Tencent Hy License, not the general category."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Hy4.1 flash?",
+        answer: "Hy4.1 flash is an open-weight mixture-of-experts model from Tencent Hunyuan. The model card describes 220 billion total parameters, including about 64 billion Engram parameters, and 12 billion active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1 million tokens. The Hugging Face repository is released under the Tencent Hy License."
+      },
+      {
+        question: "Who released Hy4.1 flash?",
+        answer: "Tencent Hunyuan released Hy4.1 flash. A Tencent official-account article on Tencent News, dated 24 December 2026, says Tencent Hunyuan officially released and open-sourced Hy4.1 flash that day. The Hugging Face repository is tencent/Hy4.1-flash."
+      },
+      {
+        question: "Is Hy4.1 flash open source?",
+        answer: "The model card says Hy4.1 flash is released as an open-weight model, and the Hugging Face repository uses the Tencent Hy License. The Tencent official-account article uses the publisher's wording that Tencent Hunyuan open-sourced the model. This glossary describes it as an open-weight release under the Tencent Hy License."
+      },
+      {
+        question: "What inputs does Hy4.1 flash support?",
+        answer: "The model card says Hy4.1 flash natively accepts text and image inputs and generates text, with a context window of up to 1 million tokens."
+      },
+      {
+        question: "What license does Hy4.1 flash use?",
+        answer: "The Hugging Face repository is released under the Tencent Hy License, Version 1.0. The license text says it is derived from the Apache License, Version 2.0, and that it is not the Apache License, Version 2.0. Section 10 adds commercial terms for large Model-as-a-Service businesses."
+      },
+      {
+        question: "Where can you download Hy4.1 flash?",
+        answer: "The model card says the weights are on Hugging Face, ModelScope, and AtomGit. The Hugging Face repository is tencent/Hy4.1-flash, and the model card also lists an INT4 version named Hy4.1 flash-INT4."
+      }
+    ],
+    furtherReading: [
+      { label: "Hugging Face: tencent/Hy4.1-flash model card", url: "https://huggingface.co/tencent/Hy4.1-flash" },
+      { label: "Tencent Hy License (Version 1.0)", url: "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE" },
+      { label: "Tencent News (Dec 24, 2026): 腾讯 Hy4.1 flash 发布：更快，更强，价格不变", url: "https://news.qq.com/rain/a/20261224A09H9500" }
+    ]
+  },
+  {
     word: "Mistral 5",
     definition: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models in the family, Mistral 5 Nano and Mistral 5 Flash, which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window.",
     origin: "Mistral published \"Mistral 5. Nano and Flash\" on mistral.ai, dated 17 December 2026. The post says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\" It describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition, and notes they are preview releases with further improvements coming. This is a vendor product name, not a term coined by the AI slang community.",
