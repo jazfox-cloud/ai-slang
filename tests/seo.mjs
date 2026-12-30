@@ -21,7 +21,9 @@ const targetOrphans = [
 ];
 
 function pagePath(file) {
-  return file === "index.html" ? "/" : `/${file.replace(/\.html$/, "")}`;
+  if (file === "index.html") return "/";
+  if (file === "zh/index.html") return "/zh/";
+  return `/${file.replace(/\.html$/, "")}`;
 }
 
 function internalPath(href) {
@@ -39,6 +41,7 @@ function requireMatch(content, pattern, label, file) {
 
 const htmlFiles = [
   "index.html",
+  "zh/index.html",
   ...readdirSync("terms").filter((file) => file.endsWith(".html")).map((file) => `terms/${file}`),
   ...readdirSync("articles").filter((file) => file.endsWith(".html")).map((file) => `articles/${file}`),
   "privacy.html",
@@ -116,6 +119,40 @@ if (homepageH1s.length !== 1) throw new Error(`Homepage must contain exactly one
 for (const item of slangs) {
   const slug = item.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
   if (!homepage.includes(`href="/terms/${slug}"`)) throw new Error(`Homepage dictionary is missing a static link to ${item.word}`);
+}
+
+const zhHomepage = pages.get("/zh/").content;
+if (!zhHomepage.includes('<html lang="zh-Hans">')) throw new Error("Chinese homepage must use lang=zh-Hans");
+const zhHomepageH1s = [...zhHomepage.matchAll(/<h1\b[^>]*>/gi)];
+if (zhHomepageH1s.length !== 1) throw new Error(`Chinese homepage must contain exactly one h1, found ${zhHomepageH1s.length}`);
+for (const item of slangs) {
+  const slug = item.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  if (!zhHomepage.includes(`href="/terms/${slug}"`)) throw new Error(`Chinese homepage dictionary is missing a static link to ${item.word}`);
+}
+
+const hreflangTags = [
+  '<link rel="alternate" hreflang="en" href="https://ai-slang.com/">',
+  '<link rel="alternate" hreflang="zh" href="https://ai-slang.com/zh/">',
+  '<link rel="alternate" hreflang="x-default" href="https://ai-slang.com/">'
+];
+for (const tag of hreflangTags) {
+  if (!homepage.includes(tag)) throw new Error(`English homepage is missing ${tag}`);
+  if (!zhHomepage.includes(tag)) throw new Error(`Chinese homepage is missing ${tag}`);
+}
+if (!homepage.includes('href="/zh/"') || !homepage.includes(">中文</a>")) {
+  throw new Error("English homepage is missing the 中文 language switch");
+}
+if (!zhHomepage.includes('href="/"') || !zhHomepage.includes(">EN</a>")) {
+  throw new Error("Chinese homepage is missing the EN language switch");
+}
+for (const href of [
+  "https://playbooks.ai-slang.com/zh/",
+  "https://playbooks.ai-slang.com/zh/cases/six-single-job-bots/",
+  "https://playbooks.ai-slang.com/zh/cases/kill-it-first/",
+  "https://playbooks.ai-slang.com/zh/cases/credit-burn-usage-audit/",
+  "https://playbooks.ai-slang.com/zh/cases/buyer-psychology-voc/"
+]) {
+  if (!zhHomepage.includes(`href="${href}"`)) throw new Error(`Chinese homepage is missing ${href}`);
 }
 
 const redirects = readFileSync("_redirects", "utf8").split("\n").filter((line) => line.trim() && !line.startsWith("#"));

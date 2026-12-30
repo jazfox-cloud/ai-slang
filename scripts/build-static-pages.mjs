@@ -73,6 +73,12 @@ function pageShell({ title, description, canonical, body, jsonLd = "" }) {
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png?v=3">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-16.png?v=3">
     <link rel="apple-touch-icon" sizes="32x32" href="/assets/brand/favicon-32.png?v=3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "light"; } catch (e) {}
+    </script>
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}">
     <link rel="canonical" href="${canonical}">
@@ -94,13 +100,21 @@ function pageShell({ title, description, canonical, body, jsonLd = "" }) {
       <a class="logo" href="/"><span>AI</span> Slang</a>
       <div class="header-actions">
         <nav class="tabs" aria-label="Primary">
-          <a class="tab is-active" href="/"><span aria-hidden="true">⌂</span> Dictionary</a>
-          <a class="tab" href="/#humanizer"><span aria-hidden="true">✎</span> Humanizer</a>
-          <a class="tab" href="/#about"><span aria-hidden="true">?</span> About</a>
+          <a class="tab is-active" href="/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Dictionary</a>
+          <a class="tab" href="https://playbooks.ai-slang.com/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.5-8.58 3.91a2 2 0 0 1-1.66 0L2 12.5"/><path d="m22 17.5-8.58 3.91a2 2 0 0 1-1.66 0L2 17.5"/></svg> Playbooks</a>
+          <a class="tab" href="/#humanizer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 4-1 1"/><path d="m19 8-1-1"/><path d="M9.5 6.5 8 5"/><path d="M14 12.5 4 22"/><path d="m9 11 4 4"/><path d="M15 9h.01"/><path d="M18.5 3.5 20 5"/><path d="m3 21 2.5-2.5"/></svg> Humanizer</a>
+          <a class="tab" href="/#about"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> About</a>
         </nav>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
-          <span class="theme-swatch" aria-hidden="true"></span>
-        </button>
+        <div class="header-tools">
+          <nav class="lang-switch" aria-label="Language">
+            <a href="/" aria-current="page" hreflang="en">EN</a>
+            <a href="/zh/" hreflang="zh">中文</a>
+          </nav>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </button>
+        </div>
       </div>
     </header>
     <main class="static-page">
@@ -108,14 +122,17 @@ function pageShell({ title, description, canonical, body, jsonLd = "" }) {
     </main>
     <footer class="site-footer">
       <span>No legal, hiring, or investment advice. Just sharper words.</span>
-      <span><a href="/about">About</a> / <a href="/contact">Contact</a> / <a href="/privacy">Privacy</a> / <a href="#" data-privacy-choices>Privacy Choices</a> / <a href="/terms-of-use">Terms</a> / <a href="/editorial-policy">Editorial</a></span>
+      <span><a href="/">Dictionary</a> / <a href="https://playbooks.ai-slang.com/">Playbooks</a> / <a href="/#humanizer">Humanizer</a> / <a href="/about">About</a> / <a href="/contact">Contact</a> / <a href="/privacy">Privacy</a> / <a href="#" data-privacy-choices>Privacy Choices</a> / <a href="/terms-of-use">Terms</a> / <a href="/editorial-policy">Editorial</a></span>
     </footer>
     <script>
       const themeToggle = document.querySelector("#theme-toggle");
-      document.body.dataset.theme = localStorage.getItem("theme") || "light";
-      themeToggle.setAttribute("aria-pressed", String(document.body.dataset.theme === "light"));
+      const currentTheme = localStorage.getItem("theme") || "light";
+      document.documentElement.dataset.theme = currentTheme;
+      document.body.dataset.theme = currentTheme;
+      themeToggle.setAttribute("aria-pressed", String(currentTheme === "light"));
       themeToggle.addEventListener("click", () => {
-        const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";
+        const nextTheme = (document.body.dataset.theme || document.documentElement.dataset.theme) === "light" ? "dark" : "light";
+        document.documentElement.dataset.theme = nextTheme;
         document.body.dataset.theme = nextTheme;
         themeToggle.setAttribute("aria-pressed", String(nextTheme === "light"));
         localStorage.setItem("theme", nextTheme);
@@ -127,7 +144,7 @@ function pageShell({ title, description, canonical, body, jsonLd = "" }) {
 }
 
 function gradeBlocks(value) {
-  return "█".repeat(value) + "░".repeat(5 - value);
+  return `<span class="grade-meter" aria-hidden="true">${Array.from({ length: 5 }, (_, index) => `<i class="${index < value ? "is-on" : ""}"></i>`).join("")}</span>`;
 }
 
 function relatedTermsFor(item) {
@@ -205,9 +222,9 @@ function termPage(item) {
         <h1>${escapeHtml(item.pageHeading || `${item.word} Meaning`)}</h1>
         <p class="article-lead">${escapeHtml(item.definition)}</p>
         <div class="vote-row">
-          <span>AI_TASTE=${item.aiGrade}/5</span>
-          <span>${gradeBlocks(item.aiGrade)}</span>
-          <span>TREND=${escapeHtml(item.trend)}</span>
+          <span class="meta-badge">AI_TASTE=${item.aiGrade}/5</span>
+          <span class="grade">${gradeBlocks(item.aiGrade)}</span>
+          <span class="meta-badge">TREND=${escapeHtml(item.trend)}</span>
         </div>
         <section>
           <h2>What does ${escapeHtml(item.word)} mean?</h2>
@@ -745,6 +762,7 @@ function policyPage(page) {
 
 mkdirSync("terms", { recursive: true });
 mkdirSync("articles", { recursive: true });
+mkdirSync("zh", { recursive: true });
 
 for (const item of slangs) {
   writeFileSync(`terms/${slugify(item.word)}.html`, termPage(item));
@@ -758,25 +776,39 @@ for (const page of policyPages) {
   writeFileSync(page.file, policyPage(page));
 }
 
-const homepage = readFileSync("index.html", "utf8");
 const homepageTermLinksPattern = /(?<=<!-- GENERATED_TERM_LINKS_START -->)[\s\S]*?(?=<!-- GENERATED_TERM_LINKS_END -->)/;
-if (!homepageTermLinksPattern.test(homepage)) {
-  throw new Error("Homepage term-link markers are missing");
-}
-const homepageTermLinks = slangs.map((item, index) => `                <a class="term-card" href="${termPath(item)}" data-word="${escapeHtml(item.word)}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
+
+function renderHomepageTermLinks(locale) {
+  return slangs.map((item, index) => {
+    const gradeLabel = locale === "zh" ? `AI 味 ${item.aiGrade}` : `AI_GRADE ${item.aiGrade}`;
+    const trendLabel = locale === "zh"
+      ? ({ HIGH: "高热", MID: "中热", LOW: "低热", NEW: "新词" }[item.trend] || item.trend)
+      : item.trend;
+    return `                <a class="term-card" href="${termPath(item)}" data-word="${escapeHtml(item.word)}" data-slug="${slugify(item.word)}" data-analytics-placement="home_index">
                   <b>${String(index + 1).padStart(2, "0")}</b>
                   <span>${escapeHtml(item.word)}</span>
-                  <small>${escapeHtml(item.trend)} / AI_GRADE ${item.aiGrade}</small>
-                </a>`).join("\n");
-const homepageWithTerms = homepage.replace(
-  homepageTermLinksPattern,
-  `\n${homepageTermLinks}\n              `
-);
+                  <small>${escapeHtml(trendLabel)} / ${gradeLabel}</small>
+                </a>`;
+  }).join("\n");
+}
 
-writeFileSync("index.html", homepageWithTerms);
+function writeHomepageWithTerms(file, locale) {
+  const homepage = readFileSync(file, "utf8");
+  if (!homepageTermLinksPattern.test(homepage)) {
+    throw new Error(`${file} term-link markers are missing`);
+  }
+  writeFileSync(file, homepage.replace(
+    homepageTermLinksPattern,
+    `\n${renderHomepageTermLinks(locale)}\n              `
+  ));
+}
+
+writeHomepageWithTerms("index.html", "en");
+writeHomepageWithTerms("zh/index.html", "zh");
 
 const sitemapUrls = [
   `${siteUrl}/`,
+  `${siteUrl}/zh/`,
   ...slangs.map((item) => canonicalUrl(termPath(item))),
   ...articlePages.map((article) => canonicalUrl(cleanPath(article.file))),
   ...policyPages.map((page) => canonicalUrl(cleanPath(page.file)))
@@ -788,7 +820,7 @@ const homepageLastmod = hasTermUpdateToday
   : existingSitemapLastmods.get(`${siteUrl}/`) || sitemapLastmodDate;
 
 function sitemapLastmod(url) {
-  if (url === `${siteUrl}/`) return homepageLastmod;
+  if (url === `${siteUrl}/` || url === `${siteUrl}/zh/`) return homepageLastmod;
   const term = slangs.find((item) => canonicalUrl(termPath(item)) === url);
   return existingSitemapLastmods.get(url) || term?.dateModified || sitemapLastmodDate;
 }
@@ -805,4 +837,4 @@ Allow: /
 Sitemap: ${siteUrl}/sitemap.xml
 `);
 
-console.log(`Generated ${slangs.length} term pages, ${articlePages.length} articles, ${policyPages.length} policy pages, robots.txt, and sitemap.xml.`);
+console.log(`Generated ${slangs.length} term pages, ${articlePages.length} articles, ${policyPages.length} policy pages, zh homepage, robots.txt, and sitemap.xml.`);
