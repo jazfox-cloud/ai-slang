@@ -135,7 +135,9 @@ const listToggle = document.querySelector("#term-list-toggle");
 const alphabetButtons = document.querySelectorAll(".alphabet-strip [data-letter]");
 
 function slugify(value) {
-  return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  // "That's AI" is published at /terms/thats-ai. Other apostrophes still become hyphens.
+  const text = value.toLowerCase() === "that's ai" ? "thats ai" : value;
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 
 function getTermUrl(item) {

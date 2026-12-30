@@ -616,5 +616,11 @@ export const slangsZh = {
     origin: "字节跳动 Seed 于 2026 年 12 月 29 日在 Seed 官方中英文博客发布《World Model SeedWorld Launch》/《SeedWorld 世界模型发布》，宣布正式推出 SeedWorld 世界模型。这是一个产品模型名称，而非社区自造的流行语。",
     examples: ["用法示例（非原话引用）：SeedWorld 发布稿介绍的是一款可编程世界模型，而不是聊天模型。", "用法示例（非原话引用）：SeedWorld 1.0 Preview 目前仅面向受邀企业合作伙伴开放。"],
     sourceNote: "已于 2026 年 12 月 30 日（北京时间）核对字节跳动 Seed 2026 年 12 月 29 日发布的中英文官方博客。基准与机器人结果均为发布方陈述，本站未运行模型。"
+  },
+  "That's AI": {
+    definition: "一种俚语式的贬低说法，报道多称主要用于青少年和 gen Alpha，指看起来假、难以置信、不真实或廉价的事物。The Guardian 在 2026 年 9 月 24 日的专栏中，把孩子们的这种用法描述为 “Something inauthentic, unbelievable or rubbish”，并指出被这样否定的事物不一定由 AI 做成。根据 2026 年 12 月 13 日纽约时报文章的 DNYUZ 转载，过去一年里，这个说法 “has become a popular pejorative, a way for young people to distance themselves from what appears fake or bogus”。同样的话也有字面用法，用来表示某张图片、视频或声音是 AI 生成的，所以含义取决于语境。",
+    origin: "谁先说出这句话，目前无法确定。The Guardian 2026 年 9 月 24 日的专栏把这个说法的年龄写成 “Brand new”，出现场合写成 “Primary schools everywhere”，并描述 gen Alpha 已经 “broadened the definition of AI to make it equivalent to “bullshit””。根据 2026 年 12 月 13 日纽约时报文章的 DNYUZ 转载，在该文发表约一年前，加州大学伯克利分校语言学副教授 Nicole Holliday 提名 “That's A.I.” 为美国方言学会年度词汇，并说 “it's pejorative in the same way that ‘fake news’ is”。该说法没有成为该学会 2025 年年度词汇，当年的年度词汇是 “slop”，但它在 “most useful” 类别中获得最高票。",
+    examples: ["你拿到前排票了？That's AI。", "我爸说上个月会把自行车修好。That's so AI。"],
+    sourceNote: "已打开并核对 2026 年 9 月 24 日的 The Guardian 专栏。2026 年 12 月 13 日的纽约时报原文未能直接打开；归于该文的引语和美国方言学会细节，是对照 DNYUZ 转载核对的。该转载写明文章首先发表于 The New York Times。用法引语还对照了 Quartz 对该文的转述。示例是为说明用法而写，不是引语。"
   }
 };
