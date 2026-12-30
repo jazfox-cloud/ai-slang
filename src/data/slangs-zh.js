@@ -610,5 +610,11 @@ export const slangsZh = {
     origin: "Hugging Face 仓库 tencent/Hy4.1-flash 创建于 2026 年 12 月 22 日（UTC）。腾讯官方账号在腾讯新闻发布的文章日期为 2026 年 12 月 24 日，并写明腾讯混元当天正式发布并开源 Hy4.1 flash。这是产品模型名，不是 AI 俚语社区创造的词。",
     examples: ["示例用法，并非引语：我们从 Hugging Face 下载了 Hy4.1 flash，并核对仓库采用 Tencent Hy License。", "示例用法，并非引语：模型卡写明 Hy4.1 flash 接受文本和图像输入。"],
     sourceNote: "已于 2026 年 12 月 29 日（北京时间）对照腾讯 Hy4.1 flash 的 Hugging Face 模型卡、Tencent Hy License 文本，以及腾讯官方账号在腾讯新闻日期为 2026 年 12 月 24 日的文章核实。基准分数、速度说法和 API 价格是发布方陈述，不是我们自己实测的结果。我们没有运行该模型。本轮未能读取模型卡所链接的官方研究页。"
+  },
+  "SeedWorld": {
+    definition: "SeedWorld 是字节跳动 Seed 发布的世界模型。官方发布稿称，世界模型不仅要模拟世界的外观，还要模拟支配世界的底层规律，并称 SeedWorld 探索了 Programmable World Model 范式，用户可以精准控制数字世界中的空间布局、物体运动、相机视角和事件逻辑。",
+    origin: "字节跳动 Seed 于 2026 年 12 月 29 日在 Seed 官方中英文博客发布《World Model SeedWorld Launch》/《SeedWorld 世界模型发布》，宣布正式推出 SeedWorld 世界模型。这是一个产品模型名称，而非社区自造的流行语。",
+    examples: ["用法示例（非原话引用）：SeedWorld 发布稿介绍的是一款可编程世界模型，而不是聊天模型。", "用法示例（非原话引用）：SeedWorld 1.0 Preview 目前仅面向受邀企业合作伙伴开放。"],
+    sourceNote: "已于 2026 年 12 月 30 日（北京时间）核对字节跳动 Seed 2026 年 12 月 29 日发布的中英文官方博客。基准与机器人结果均为发布方陈述，本站未运行模型。"
   }
 };
