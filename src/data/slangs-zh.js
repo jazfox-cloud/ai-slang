@@ -610,5 +610,11 @@ export const slangsZh = {
     origin: "Hugging Face 仓库 tencent/Hy4.1-flash 创建于 2026 年 12 月 22 日（UTC）。腾讯官方账号在腾讯新闻发布的文章日期为 2026 年 12 月 24 日，并写明腾讯混元当天正式发布并开源 Hy4.1 flash。这是产品模型名，不是 AI 俚语社区创造的词。",
     examples: ["示例用法，并非引语：我们从 Hugging Face 下载了 Hy4.1 flash，并核对仓库采用 Tencent Hy License。", "示例用法，并非引语：模型卡写明 Hy4.1 flash 接受文本和图像输入。"],
     sourceNote: "已于 2026 年 12 月 29 日（北京时间）对照腾讯 Hy4.1 flash 的 Hugging Face 模型卡、Tencent Hy License 文本，以及腾讯官方账号在腾讯新闻日期为 2026 年 12 月 24 日的文章核实。基准分数、速度说法和 API 价格是发布方陈述，不是我们自己实测的结果。我们没有运行该模型。本轮未能读取模型卡所链接的官方研究页。"
+  },
+  "RAMageddon": {
+    definition: "RAMageddon 是对内存芯片短缺的戏称，例如笔记本、手机和其他设备所用的 RAM。这场短缺推高了价格，也限制了供应。它由 RAM（随机存取存储器）和 Armageddon（世界末日）拼合而成。短缺很大程度上与 AI 有关：为 AI 建设的数据中心需要大量内存，芯片厂商把供应转向它们，消费电子能拿到的更少。CNET 在 2026 年 12 月 22 日把 RAMageddon 选为 2026 年度词汇。",
+    origin: "RAMageddon 把 RAM 和 Armageddon 合在一起，Wiktionary 把它的词源记为 RAM 加 -ageddon。CNET 称这个词在 2026 年之交开始出现。维基百科“2025 年至今全球内存供应短缺”条目指出，媒体也曾把这场短缺称为 RAMmageddon 或 RAMpocalypse。2026 年多家科技媒体使用过这个词，包括 2 月的 Tom's Guide 和 5 月 CNET 的解释文章。2026 年 12 月 22 日，CNET 把 RAMageddon 选为它的第一个年度词汇。本词典不认定这个词是谁首创的。",
+    examples: ["示例用法，并非引语：RAMageddon 打乱了我的升级预算，一套普通内存条现在比我的旧笔记本还贵。", "示例用法，并非引语：碰上 RAMageddon 和更高的手机价格，我们决定现有设备再用一年。"],
+    sourceNote: "已于 2026 年 12 月 23 日（北京时间）对照 CNET 的 2026 年度词汇文章（2026 年 12 月 22 日）、CNET 解释文章《What Is RAMageddon?》（2026 年 5 月 15 日）、Wiktionary 的 RAMageddon 词条，以及 Tom's Guide（2026 年 2 月 23 日）核实。拼写变体 RAMmageddon 和 RAMpocalypse 来自维基百科“2025 年至今全球内存供应短缺”条目和 Yahoo Tech。关于价格、供应和预测的说法是所引媒体的报道，不是本站实测。本词条不预测内存价格何时会下降。"
   }
 };
