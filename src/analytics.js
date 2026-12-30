@@ -110,13 +110,27 @@ function hideBanner() {
   if (banner) banner.hidden = true;
 }
 
+function isChinesePage() {
+  return document.documentElement.lang.toLowerCase().startsWith("zh");
+}
+
 function renderConsentControls() {
   if (document.querySelector("[data-consent-banner]")) return;
   const banner = document.createElement("section");
   banner.className = "consent-banner";
   banner.dataset.consentBanner = "";
-  banner.setAttribute("aria-label", "Analytics privacy choices");
-  banner.innerHTML = `
+  const chinese = isChinesePage();
+  banner.setAttribute("aria-label", chinese ? "分析隐私选择" : "Analytics privacy choices");
+  banner.innerHTML = chinese ? `
+    <div>
+      <strong>分析选项</strong>
+      <p>GA4 用于统计汇总访问、词条浏览和来源点击。只有在你接受分析后才会加载。</p>
+    </div>
+    <div class="consent-actions">
+      <button type="button" class="plain-button" data-consent-reject>拒绝</button>
+      <button type="button" class="plain-button consent-primary" data-consent-accept>接受分析</button>
+    </div>
+  ` : `
     <div>
       <strong>Analytics choices</strong>
       <p>GA4 helps measure aggregate page visits, term navigation, and source clicks. It loads only after you accept analytics.</p>
@@ -170,7 +184,7 @@ function placementForTermLink(link) {
 function bindContentEvents() {
   document.addEventListener("click", (event) => {
     const termLink = event.target.closest("a[href^='/terms/'], button[data-word]");
-    if (termLink?.dataset.analyticsTracked !== "false") {
+    if (termLink && termLink.dataset.analyticsTracked !== "false") {
       const slug = normalizeSlug(termLink.dataset.slug || termLink.dataset.word || termLink.getAttribute("href"));
       const placement = placementForTermLink(termLink);
       if (slug && validPlacements.has(placement)) {

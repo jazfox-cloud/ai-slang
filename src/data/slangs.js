@@ -5235,6 +5235,446 @@ export const slangs = [
       { label: "Claude Platform: Claude Opus 5.6", url: "https://platform.claude.com/docs/en/models/opus-5-6/overview.md" },
       { label: "Claude Platform: Claude Sonnet 5.6", url: "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md" }
     ]
+  },
+  {
+    word: "Kimi K3.2 Flash",
+    definition: "Kimi K3.2 Flash is a Moonshot AI model announced on 22 December 2026. Moonshot calls it its first Flash model, built as a smaller model focused on speed and cost for everyday work. It has a 1 million token context window and native support for image and video inputs. Moonshot says K3.1 Pro is still stronger on more demanding tasks.",
+    origin: "Moonshot AI announced Kimi K3.2 Flash in the technical blog post \"Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work.\" The company said many users had asked, after Kimi K3, for a faster and more affordable model for everyday use. Both Moonshot's blog metadata and SiliconANGLE dated the announcement 22 December 2026. This is a vendor product name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We used Kimi K3.2 Flash for the document extraction pass and kept K3.1 Pro for the final review.",
+      "Illustrative usage example, not a quote: The coding agent sent codebase exploration to Kimi K3.2 Flash subagents."
+    ],
+    aiGrade: 4,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Moonshot's Kimi K3.2 Flash technical blog (dated 22 December 2026 in its JSON-LD and blog index), the Kimi API platform guide for Kimi K3.2 Flash, and SiliconANGLE's 22 December 2026 report, on 24 December 2026 (Beijing). Capability and benchmark statements are Moonshot's own claims, not results from our own evaluation. We did not call the API.",
+    sourceUrl: "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    lastChecked: "2026-12-24",
+    dateModified: "2026-12-24",
+    plainEnglish: "Kimi K3.2 Flash is Moonshot's smaller, faster Kimi model for frequent everyday tasks such as document processing, extraction, and classification, and for work where low delay matters. Moonshot positions K3.1 Pro as the model for harder planning and review, and describes K3.2 Flash as a parallel helper, or subagent, beside it. At announcement, the model rolled out in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app. Moonshot said API access and open weights would come in the following weeks, and the Kimi API platform page stated kimi-k3.2-flash was not yet available there.",
+    relatedTerms: ["MiniMax M4", "Subagent", "Open-Weight AI"],
+    seoTitle: "What Is Kimi K3.2 Flash? Moonshot's First Flash Model",
+    seoDescription: "Kimi K3.2 Flash is Moonshot AI's first Flash model, announced 22 December 2026, with a 1M context window, image/video input, and API access still coming.",
+    pageHeading: "What Is Kimi K3.2 Flash?",
+    extraSections: [
+      {
+        heading: "What Moonshot announced",
+        paragraphs: [
+          "Moonshot AI announced Kimi K3.2 Flash on 22 December 2026 as its first Flash model. Moonshot describes it as a smaller model focused on speed and cost for everyday work, with a 1 million token context window and native support for image and video inputs.",
+          "Moonshot says that, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and that a performance gap remains between K3.2 Flash and other frontier models. Those capability comparisons are Moonshot's own claims, not results from our own evaluation."
+        ]
+      },
+      {
+        heading: "Where it was available",
+        paragraphs: [
+          "At announcement, Moonshot said Kimi K3.2 Flash was rolling out in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app, and that the rollout could take up to 12 hours to reach all users.",
+          "Moonshot said API access and open weights would come in the coming weeks. The Kimi API platform guide for Kimi K3.2 Flash states that kimi-k3.2-flash is not yet live on the API platform. This entry does not treat the API or the weights as already available. This review did not sign in to those products or call the API."
+        ]
+      },
+      {
+        heading: "Announced API price",
+        paragraphs: [
+          "Moonshot's English technical blog lists announced API pricing of $0.30 per million input tokens, $1.20 per million output tokens, and $0.006 per million cached input tokens, which Moonshot describes as 98% less than uncached input. These are announced prices. The Kimi API is not yet live for kimi-k3.2-flash.",
+          "The Chinese Kimi API platform docs list ¥2.00 per million tokens for input, ¥8.00 per million tokens for output, and ¥0.04 per million tokens for cached input. This entry records those announced figures as published and does not convert currencies. Announced prices can change before the API goes live."
+        ]
+      },
+      {
+        heading: "Known limitations Moonshot listed",
+        paragraphs: [
+          "Moonshot listed three known limitations from day-to-day use of K3.2 Flash. First, over-explaining: Moonshot says the model tends to over-explain, sometimes returning an essay when asked for a sentence.",
+          "Second, overthinking at Max reasoning effort: Moonshot says K3.2 Flash tends to overthink at Max reasoning effort. Third, scope overreach: Moonshot says the model may occasionally explore files or directories outside the scope of a task. These limitations are Moonshot's own statements, not findings from our own evaluation."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "MiniMax M4, already in this glossary at /terms/minimax-m4, is MiniMax's flagship model entry. That page mentions Kimi K3.1 only in passing, in a vendor throughput comparison. Kimi K3.2 Flash is Moonshot AI's first Flash model, not a MiniMax product and not a synonym for MiniMax M4.",
+          "Subagent, already in this glossary at /terms/subagent, is the parallel-helper pattern in which a main agent delegates bounded work. Moonshot highlights that pattern for K3.2 Flash, describing it as a subagent beside K3.1 Pro for parallel tasks such as codebase exploration. The glossary term Subagent is the general pattern, not this model name.",
+          "Open-Weight AI, already in this glossary at /terms/open-weight-ai, usually means trained weights are publicly released for download. Moonshot announced that K3.2 Flash weights would be opened in the coming weeks. As of this review, those weights are announced for later and are not yet open."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Kimi K3.2 Flash?",
+        answer: "Kimi K3.2 Flash is a Moonshot AI model announced on 22 December 2026. Moonshot calls it its first Flash model, built as a smaller model focused on speed and cost for everyday work. It has a 1 million token context window and native support for image and video inputs."
+      },
+      {
+        question: "When was Kimi K3.2 Flash announced?",
+        answer: "Moonshot AI announced Kimi K3.2 Flash on 22 December 2026. Both Moonshot's blog metadata and SiliconANGLE dated the announcement that day."
+      },
+      {
+        question: "How is Kimi K3.2 Flash different from Kimi K3.1 Pro?",
+        answer: "Moonshot positions K3.1 Pro as still stronger on more demanding tasks, including harder planning and review. Moonshot describes K3.2 Flash as the smaller, faster model for everyday work and as a parallel helper, or subagent, beside K3.1 Pro."
+      },
+      {
+        question: "Is the Kimi K3.2 Flash API available?",
+        answer: "Not yet, as of this review on 24 December 2026. Moonshot said API access would come in the coming weeks, and the Kimi API platform page stated that kimi-k3.2-flash was not yet available there. We did not call the API."
+      },
+      {
+        question: "Are Kimi K3.2 Flash weights open?",
+        answer: "Not yet, as of this review. Moonshot said it would open the model weights in the coming weeks. This entry does not treat the weights as already published."
+      },
+      {
+        question: "What is the context window of Kimi K3.2 Flash?",
+        answer: "Moonshot says Kimi K3.2 Flash has a 1 million token context window, with native support for image and video inputs. That figure is Moonshot's published claim."
+      }
+    ],
+    furtherReading: [
+      { label: "AI Slang: MiniMax M4", url: "/terms/minimax-m4" },
+      { label: "AI Slang: Subagent", url: "/terms/subagent" },
+      { label: "AI Slang: Open-Weight AI", url: "/terms/open-weight-ai" },
+      { label: "Moonshot AI: Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work", url: "https://www.kimi.ai/blog/kimi-k3-2-flash" },
+      { label: "Kimi API: Kimi K3.2 Flash quickstart", url: "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart" },
+      { label: "SiliconANGLE: Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work", url: "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/" }
+    ]
+  },
+  {
+    word: "Muse Network",
+    definition: "Muse Network is a Meta feature announced on 21 December 2026. It lets a person connect their Muse, Meta's personal AI agent, with the Muses of people they trust, such as a partner, family, friends, or colleagues. The connected Muses can coordinate plans, relay information, and handle follow-ups in the background. Each person keeps their own Muse, preferences, and context.",
+    origin: "Meta introduced Muse Network in the newsroom post \"Muse Network: Connect Your Muses and Get More Done Together,\" dated 21 December 2026. SiliconANGLE reported the announcement the same day, and The Verge covered it on 22 December 2026. This is a Meta product feature name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We connected our Muses on Muse Network so they could compare calendars before we booked the trip.",
+      "Illustrative usage example, not a quote: Her Muse asked my Muse which evenings were free, and I reviewed the conversation on the connection page."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against Meta's Muse Network newsroom post dated 21 December 2026, SiliconANGLE's 21 December 2026 report, and The Verge's 22 December 2026 report, on 25 December 2026 (Beijing). Privacy, encryption, and availability statements are Meta's own descriptions, not results from our own testing. We did not use the Muse app. WhatsApp availability is described by Meta as forthcoming.",
+    sourceUrl: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    lastChecked: "2026-12-25",
+    dateModified: "2026-12-25",
+    plainEnglish: "Muse Network is Meta's way for two people's Muse agents to work together on shared logistics, such as comparing calendars, planning a trip, or coordinating a pickup. You start from the Network tab in the Muse app, or by asking your Muse to send an invite, and the other person has to accept. Meta says the agents communicate over an encrypted channel, that you can follow the conversation on the connection page, and that you choose who to connect with and what your Muse can share. Meta said Muse Network and shared spaces would be available everywhere Muse is, and that Muse Network would also be available directly in WhatsApp. Those availability statements are Meta's announcement wording, not a check that every country or WhatsApp already has the feature.",
+    relatedTerms: ["Muse", "A2A", "Workspace Agent"],
+    seoTitle: "What Is Muse Network? Meta's Agent-to-Agent Feature",
+    seoDescription: "Muse Network meaning: Meta feature from 21 December 2026 that lets your Muse coordinate with Muses of people you trust, with controls over sharing.",
+    pageHeading: "What Is Muse Network?",
+    extraSections: [
+      {
+        heading: "What Meta announced",
+        paragraphs: [
+          "Meta announced Muse Network on 21 December 2026. SiliconANGLE reported the announcement the same day as announced by Meta Chief AI Officer Alexandr Wang. The Verge covered it on 22 December 2026.",
+          "Muse Network lets a person connect their Muse, Meta's personal AI agent, with the Muses of people they trust, such as a partner, family, friends, or colleagues. Meta says the connected Muses can coordinate plans, relay information, and handle follow-ups in the background. Each person keeps their own Muse, preferences, and context."
+        ]
+      },
+      {
+        heading: "How a connection starts",
+        paragraphs: [
+          "To start a connection, a person opens the Network tab in the Muse app's side menu, or asks their Muse to send an invite. The other person has to accept.",
+          "Meta says users can follow the agents' full conversation in real time on the connection page, guiding and reviewing interactions along the way. Those product-flow details are Meta's announcement description. We did not use the Muse app."
+        ]
+      },
+      {
+        heading: "Controls and privacy, as described by Meta",
+        paragraphs: [
+          "Meta says users choose who to connect with and what their Muse can share. By default, Meta says Muse coordinates shared plans and checks with the user before sharing details beyond what has been allowed for that connection.",
+          "Meta states that connected Muses communicate directly over an encrypted channel. These privacy, control, and encryption statements are Meta's announcement claims, not independently tested by us."
+        ]
+      },
+      {
+        heading: "Availability",
+        paragraphs: [
+          "Meta stated that Muse Network and shared spaces \"will be available everywhere Muse is,\" and that Muse Network \"will also be available directly in WhatsApp.\"",
+          "Those statements are Meta's announcement wording, kept here in future tense. This entry does not claim that every region or WhatsApp already has Muse Network live. We did not use the Muse app to check availability."
+        ]
+      },
+      {
+        heading: "How it differs from related terms",
+        paragraphs: [
+          "Muse, already in this glossary at /terms/muse, is Meta's personal AI agent itself. Muse Network is the feature that lets one person's Muse connect with the Muses of people they trust. It is not another name for Muse.",
+          "A2A, already in this glossary at /terms/a2a, is the general Agent2Agent protocol for agent interoperability. Muse Network is Meta's product feature for connecting Muses, not the A2A protocol.",
+          "Workspace Agent, already in this glossary at /terms/workspace-agent, is a shared agent for recurring team workflows. Muse Network connects a person's own Muse with trusted people's Muses; each person keeps their own Muse, preferences, and context.",
+          "Shared Spaces is a companion sharing feature introduced alongside Muse Network, not an alias for Muse Network. Meta described shared spaces as a separate way to share and collaborate on spaces, and said Muse Network and shared spaces would be available everywhere Muse is."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Muse Network?",
+        answer: "Muse Network is a Meta feature announced on 21 December 2026. It lets a person connect their Muse, Meta's personal AI agent, with the Muses of people they trust, such as a partner, family, friends, or colleagues. The connected Muses can coordinate plans, relay information, and handle follow-ups in the background. Each person keeps their own Muse, preferences, and context."
+      },
+      {
+        question: "When was Muse Network announced?",
+        answer: "Meta announced Muse Network on 21 December 2026 in the newsroom post \"Muse Network: Connect Your Muses and Get More Done Together.\" SiliconANGLE reported the announcement the same day, and The Verge covered it on 22 December 2026."
+      },
+      {
+        question: "How is Muse Network different from Muse?",
+        answer: "Muse is Meta's personal AI agent. Muse Network is the Meta feature that lets that Muse connect with the Muses of people the user trusts. Each person keeps their own Muse, preferences, and context."
+      },
+      {
+        question: "How do you connect two Muses?",
+        answer: "Meta says a person opens the Network tab in the Muse app's side menu, or asks their Muse to send an invite. The other person has to accept. Meta says users can then follow the agents' full conversation in real time on the connection page. We did not use the Muse app."
+      },
+      {
+        question: "What can a Muse share on Muse Network?",
+        answer: "Meta says users choose who to connect with and what their Muse can share. By default, Meta says Muse coordinates shared plans and checks with the user before sharing details beyond what has been allowed for that connection. These are Meta's announcement claims, not independently tested by us."
+      },
+      {
+        question: "Is Muse Network available on WhatsApp?",
+        answer: "Meta said Muse Network would also be available directly in WhatsApp. That is Meta's announcement wording, kept here in future tense. This entry does not claim that WhatsApp already has the feature, and we did not use the Muse app."
+      }
+    ],
+    furtherReading: [
+      { label: "Meta Newsroom (Dec 21, 2026): Muse Network: Connect Your Muses and Get More Done Together", url: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/" },
+      { label: "The Verge (Dec 22, 2026): Meta Muses can now talk to each other", url: "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" },
+      { label: "SiliconANGLE (Dec 21, 2026): Meta's Muse agents can now talk to other Muse Agents and collaborate on shared goals", url: "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/" }
+    ]
+  },
+  {
+    word: "Ling-3.3-flash",
+    definition: "Ling-3.3-flash is an open-weight native multimodal mixture-of-experts model from Ant Group, published by inclusionAI. The model card describes 560 billion total parameters and 25 billion active parameters per token, with text, image, and video inputs and a 1 million token context window. The Hugging Face repository is licensed under MIT.",
+    origin: "The Hugging Face repository inclusionAI/Ling-3.3-flash was created on 24 December 2026 (UTC). Ant Group's Business Wire announcement, as republished by Korea Newswire and dated there 27 December 2026, says Ant Group announced the open-source release of Ling-3.3-flash under the MIT license. Sulat covered the release on 26 December 2026. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We downloaded Ling-3.3-flash from Hugging Face because the weights are under the MIT license.",
+      "Illustrative usage example, not a quote: The model card says Ling-3.3-flash accepts text, image, and video inputs."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the inclusionAI Hugging Face model card for Ling-3.3-flash, the Korea Newswire republication of Ant Group's Business Wire release, and Sulat's 26 December 2026 report, on 28 December 2026 (Beijing). Benchmark scores, throughput claims, and API prices are publisher or reporter statements, not results from our own testing. We did not run the model. The official Ant Ling blog and the Business Wire original could not be opened in this pass.",
+    sourceUrl: "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    lastChecked: "2026-12-28",
+    dateModified: "2026-12-28",
+    plainEnglish: "Ling-3.3-flash is a large open-weight model meant to be downloaded and run, including for agent and multimodal tasks. It keeps the same 560B total / 25B active scale as Ling-3.2-flash, and the model card says it scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30. Those scores are the publisher's reported results, not tests run by this site. The republished Ant Group release lists API pricing of RMB 2.2 per million input tokens and RMB 8.8 per million output tokens, with cached input at RMB 0.22 per million tokens. The weights are listed on Hugging Face and ModelScope, and the model card includes SGLang and vLLM quickstarts.",
+    relatedTerms: ["Kimi K3.2 Flash", "GLM-5.4", "Mixture of Experts (MoE)", "Open-Weight AI"],
+    seoTitle: "What Is Ling-3.3-flash? Ant Group's Open MoE Model",
+    seoDescription: "Ling-3.3-flash meaning: Ant Group open-weight multimodal MoE model, 560B total and 25B active parameters, MIT license, text, image, and video input.",
+    pageHeading: "What Is Ling-3.3-flash?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "The inclusionAI Hugging Face model card introduces Ling-3.3-flash as a native multimodal mixture-of-experts model with 560 billion total parameters and 25 billion active parameters per token. It supports text, image, and video inputs in a 1 million token context window. The model overview table lists the architecture as Hybrid-linear MoE.",
+          "The Hugging Face repository inclusionAI/Ling-3.3-flash is licensed under MIT. In this glossary, that is described as an open-weight release under the MIT license. The Korea Newswire republication of Ant Group's announcement uses the publisher's wording of an \"open-source release\" under the MIT license."
+        ]
+      },
+      {
+        heading: "Dates",
+        paragraphs: [
+          "The Hugging Face repository was created on 24 December 2026 at 06:30:25 UTC. Sulat published its report on 26 December 2026. Korea Newswire's republication of Ant Group's Business Wire announcement is dated 27 December 2026 at 14:49.",
+          "Those three dates are kept separate. This entry does not treat 27 December 2026 as the sole release date, and the republication's \"today announced\" wording is not used here as proof that the model first appeared on that day."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The model card says that, at the same parameter scale as Ling-3.2-flash, Ling-3.3-flash scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30. The Korea Newswire republication repeats that 41 score and 11-point gain, and says the model ranked first among open-weight Flash models and second among all open-weight models on that index.",
+          "The same republication claims up to 2.75 times the long-context throughput of Ling-3.2-flash at the same model scale. Those benchmark scores and throughput claims are publisher-reported results, not tests run by this site. We did not run the model."
+        ]
+      },
+      {
+        heading: "Availability and price",
+        paragraphs: [
+          "The republished Ant Group announcement says Ling-3.3-flash is available under the MIT license on Hugging Face and ModelScope, with SGLang and vLLM quickstarts in the model card. Sulat reported that the weights were on Hugging Face and that anyone can download them.",
+          "The same announcement lists API pricing of RMB 2.2 per million input tokens, RMB 8.8 per million output tokens, and RMB 0.22 per million cached input tokens. Those prices are the announcement's figures. This review did not open a separate billing page, and the prices are not converted to U.S. dollars here."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Kimi K3.2 Flash, already in this glossary at /terms/kimi-k3-2-flash, is Moonshot AI's Flash model. Ling-3.3-flash is Ant Group's model, not another name for Kimi K3.2 Flash.",
+          "GLM-5.4, already in this glossary at /terms/glm-5-4, is Z.ai's flagship model. Ling-3.3-flash is a separate Ant Group model, not a GLM release.",
+          "Mixture of Experts (MoE), already in this glossary at /terms/mixture-of-experts-moe, is the general architecture name. Ling-3.3-flash is one specific multimodal MoE model that uses that pattern.",
+          "Open-Weight AI, already in this glossary at /terms/open-weight-ai, is the general term for models whose trained weights are publicly released. Ling-3.3-flash is this specific Ant Group open-weight model under the MIT license, not the general category."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Ling-3.3-flash?",
+        answer: "Ling-3.3-flash is an open-weight native multimodal mixture-of-experts model from Ant Group, published by inclusionAI. The model card describes 560 billion total parameters and 25 billion active parameters per token, with text, image, and video inputs and a 1 million token context window. The Hugging Face repository is licensed under MIT."
+      },
+      {
+        question: "Who released Ling-3.3-flash?",
+        answer: "Ant Group released Ling-3.3-flash, and inclusionAI published the Hugging Face repository inclusionAI/Ling-3.3-flash. The Korea Newswire republication of Ant Group's announcement is labeled as news provided by Ant Group."
+      },
+      {
+        question: "Is Ling-3.3-flash open source?",
+        answer: "The Hugging Face repository is licensed under MIT, so this glossary describes Ling-3.3-flash as an open-weight model under the MIT license. Ant Group's announcement, as republished by Korea Newswire, calls it an open-source release under the MIT license. That is the publisher's wording."
+      },
+      {
+        question: "What inputs does Ling-3.3-flash support?",
+        answer: "The model card says Ling-3.3-flash supports text, image, and video inputs in a 1 million token context window."
+      },
+      {
+        question: "How is Ling-3.3-flash different from Ling-3.2-flash?",
+        answer: "The model card says Ling-3.3-flash keeps the same 560B total and 25B active parameter scale as Ling-3.2-flash. It reports a score of 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from Ling-3.2-flash's 30. Those scores are the publisher's reported results, not tests run by this site."
+      },
+      {
+        question: "Where can you download Ling-3.3-flash?",
+        answer: "The republished Ant Group announcement says the weights are available under the MIT license on Hugging Face and ModelScope. The Hugging Face repository is inclusionAI/Ling-3.3-flash, and the model card includes SGLang and vLLM quickstarts."
+      }
+    ],
+    furtherReading: [
+      { label: "Hugging Face: inclusionAI/Ling-3.3-flash model card", url: "https://huggingface.co/inclusionAI/Ling-3.3-flash" },
+      { label: "Korea Newswire (Dec 27, 2026): Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale", url: "https://www.newswire.co.kr/newsRead.php?no=1050344" },
+      { label: "Sulat (Dec 26, 2026): Ant Group releases Ling-3.3-flash as an open model", url: "https://news.sulat.com/2026/12/26/ling-3-3-flash/" }
+    ]
+  },
+  {
+    word: "Hy4.1 flash",
+    definition: "Hy4.1 flash is an open-weight mixture-of-experts model from Tencent Hunyuan. The model card describes 220 billion total parameters, including about 64 billion Engram parameters, and 12 billion active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1 million tokens. The Hugging Face repository is released under the Tencent Hy License.",
+    origin: "The Hugging Face repository tencent/Hy4.1-flash was created on 22 December 2026 (UTC). A Tencent official-account article on Tencent News, dated 24 December 2026, says Tencent Hunyuan officially released and open-sourced Hy4.1 flash that day. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: We downloaded Hy4.1 flash from Hugging Face and checked that the repository uses the Tencent Hy License.",
+      "Illustrative usage example, not a quote: The model card says Hy4.1 flash accepts text and image inputs."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the Tencent Hugging Face model card for Hy4.1 flash, the Tencent Hy License text, and the Tencent official-account article on Tencent News dated 24 December 2026, on 29 December 2026 (Beijing). Benchmark scores, speed claims, and API prices are publisher statements, not results from our own testing. We did not run the model. The official research page linked from the model card could not be read in this pass.",
+    sourceUrl: "https://huggingface.co/tencent/Hy4.1-flash",
+    lastChecked: "2026-12-29",
+    dateModified: "2026-12-29",
+    plainEnglish: "Hy4.1 flash is a Tencent Hunyuan model whose weights are published for download, aimed at frequent productivity work such as slides, documents, spreadsheets, frontend generation, and computer use. The model card says it is priced the same as Hy4 flash. The Tencent official-account article lists that price as 0.5 yuan per million input tokens, 2 yuan per million output tokens, and 0.02 yuan per million cached input tokens. Those prices are the publisher's figures, not a bill checked by this site. The model card says the weights are on Hugging Face, ModelScope, and AtomGit, and it also lists an INT4 version.",
+    relatedTerms: ["Ling-3.3-flash", "Kimi K3.2 Flash", "Mixture of Experts (MoE)", "Open-Weight AI"],
+    seoTitle: "What Is Hy4.1 flash? Tencent's Open-Weight MoE Model",
+    seoDescription: "Hy4.1 flash meaning: Tencent Hunyuan open-weight MoE model, 220B total and 12B active parameters, text and image input, Tencent Hy License.",
+    pageHeading: "What Is Hy4.1 flash?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "The Tencent Hugging Face model card introduces Hy4.1 flash as a mixture-of-experts model with 220 billion total parameters, including about 64 billion Engram parameters, and 12 billion active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1 million tokens.",
+          "The same model card lists an INT4 version named Hy4.1 flash-INT4. The Hugging Face repository is released under the Tencent Hy License. In this glossary, that is described as an open-weight release under the Tencent Hy License. The model card uses the publisher's wording of open-weight models on Hugging Face, ModelScope, and AtomGit."
+        ]
+      },
+      {
+        heading: "Dates",
+        paragraphs: [
+          "The Hugging Face repository tencent/Hy4.1-flash was created on 22 December 2026 at 12:27:47 UTC and last modified on 24 December 2026 at 08:06:30 UTC. A Tencent official-account article on Tencent News, titled 腾讯 Hy4.1 flash 发布：更快，更强，价格不变, is dated 24 December 2026 at 12:31 and says Tencent Hunyuan officially released and open-sourced Hy4.1 flash that day.",
+          "Those dates are kept separate. This entry does not combine the Hugging Face repository creation time and the Tencent News article time into one first-release date."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The model card says Hy4.1 flash achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash. That score is a publisher-reported result, not a test run by this site.",
+          "The model card also says Hy4.1 flash is priced the same as Hy4 flash. We did not run the model, and this entry does not treat beta speed or token-reduction anecdotes as universal benchmarks."
+        ]
+      },
+      {
+        heading: "Availability, license, and price",
+        paragraphs: [
+          "The model card says Hy4.1 flash and Hy4.1 flash-INT4 are released as open-weight models on Hugging Face, ModelScope, and AtomGit.",
+          "The repository LICENSE file is titled Tencent Hy License, Version 1.0. The license text says it is derived from the Apache License, Version 2.0, with modifications, mainly additional commercial terms for large Model-as-a-Service businesses in Section 10. It also states that it is not the Apache License, Version 2.0. This glossary describes the release as open-weight under the Tencent Hy License, Version 1.0, and not as MIT or Apache 2.0.",
+          "The Tencent official-account article lists API pricing of 0.5 yuan per million input tokens, 2 yuan per million output tokens, and 0.02 yuan per million cached input tokens. Those prices are the publisher's figures. They are not converted to U.S. dollars here."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Ling-3.3-flash, already in this glossary at /terms/ling-3-3-flash, is Ant Group's model. Hy4.1 flash is Tencent Hunyuan's model, not another name for Ling-3.3-flash.",
+          "Kimi K3.2 Flash, already in this glossary at /terms/kimi-k3-2-flash, is Moonshot AI's Flash model. Hy4.1 flash is Tencent Hunyuan's model, not a Kimi release.",
+          "Mixture of Experts (MoE), already in this glossary at /terms/mixture-of-experts-moe, is the general architecture name. Hy4.1 flash is one specific MoE model that uses that pattern.",
+          "Open-Weight AI, already in this glossary at /terms/open-weight-ai, is the general term for models whose trained weights are publicly released. Hy4.1 flash is this specific Tencent Hunyuan open-weight model under the Tencent Hy License, not the general category."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Hy4.1 flash?",
+        answer: "Hy4.1 flash is an open-weight mixture-of-experts model from Tencent Hunyuan. The model card describes 220 billion total parameters, including about 64 billion Engram parameters, and 12 billion active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1 million tokens. The Hugging Face repository is released under the Tencent Hy License."
+      },
+      {
+        question: "Who released Hy4.1 flash?",
+        answer: "Tencent Hunyuan released Hy4.1 flash. A Tencent official-account article on Tencent News, dated 24 December 2026, says Tencent Hunyuan officially released and open-sourced Hy4.1 flash that day. The Hugging Face repository is tencent/Hy4.1-flash."
+      },
+      {
+        question: "Is Hy4.1 flash open source?",
+        answer: "The model card says Hy4.1 flash is released as an open-weight model, and the Hugging Face repository uses the Tencent Hy License. The Tencent official-account article uses the publisher's wording that Tencent Hunyuan open-sourced the model. This glossary describes it as an open-weight release under the Tencent Hy License."
+      },
+      {
+        question: "What inputs does Hy4.1 flash support?",
+        answer: "The model card says Hy4.1 flash natively accepts text and image inputs and generates text, with a context window of up to 1 million tokens."
+      },
+      {
+        question: "What license does Hy4.1 flash use?",
+        answer: "The Hugging Face repository is released under the Tencent Hy License, Version 1.0. The license text says it is derived from the Apache License, Version 2.0, and that it is not the Apache License, Version 2.0. Section 10 adds commercial terms for large Model-as-a-Service businesses."
+      },
+      {
+        question: "Where can you download Hy4.1 flash?",
+        answer: "The model card says the weights are on Hugging Face, ModelScope, and AtomGit. The Hugging Face repository is tencent/Hy4.1-flash, and the model card also lists an INT4 version named Hy4.1 flash-INT4."
+      }
+    ],
+    furtherReading: [
+      { label: "Hugging Face: tencent/Hy4.1-flash model card", url: "https://huggingface.co/tencent/Hy4.1-flash" },
+      { label: "Tencent Hy License (Version 1.0)", url: "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE" },
+      { label: "Tencent News (Dec 24, 2026): 腾讯 Hy4.1 flash 发布：更快，更强，价格不变", url: "https://news.qq.com/rain/a/20261224A09H9500" }
+    ]
+  },
+  {
+    word: "SeedWorld",
+    definition: "SeedWorld is a world model from ByteDance Seed. The official launch post says a world model must simulate not only how a world looks but also the underlying rules that govern it. ByteDance Seed says SeedWorld explores a Programmable World Model paradigm, in which people can precisely control a digital world's spatial layout, object motion, camera viewpoints, and event logic.",
+    origin: "ByteDance Seed published “World Model SeedWorld Launch” on its Seed News blog, dated 29 December 2026. The post says, “Today, we are officially launching SeedWorld.” The Chinese version of the same post is dated 29 December 2026 and says the team officially launched the SeedWorld world model that day. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: The SeedWorld launch post describes a programmable world model, not a chat model.",
+      "Illustrative usage example, not a quote: SeedWorld 1.0 Preview is currently available only to invited enterprise partners."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the ByteDance Seed English launch post dated 29 December 2026 and the Chinese version of the same post, on 30 December 2026 (Beijing). Benchmark and robot-success statements are publisher statements, not results from our own testing. We did not run the model.",
+    sourceUrl: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    lastChecked: "2026-12-30",
+    dateModified: "2026-12-30",
+    plainEnglish: "According to ByteDance Seed, SeedWorld is its model for generating and interacting with simulated worlds. The launch post says it can start from a prompt or an image, and that viewpoint, motion, and events in a scene can be controlled independently. It also says SeedWorld can generate ambient sound, dialogue, and music along with the scene. SeedWorld 1.0 Preview is currently available only to invited enterprise partners, and the company says it will gradually expand access based on feedback. The launch post does not describe an open-weight release.",
+    relatedTerms: ["Nano Banana 3", "Frontier Model"],
+    seoTitle: "What Is SeedWorld? ByteDance Seed's Programmable World Model",
+    seoDescription: "SeedWorld meaning: ByteDance Seed's programmable world model launched Dec 29, 2026, with 1.0 Preview available only to invited enterprise partners.",
+    pageHeading: "What Is SeedWorld?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "ByteDance Seed's launch post introduces SeedWorld as a world model. It says SeedWorld simulates worlds with high realism, natively generated audio, and clear geometric structure, and that it explores a Programmable World Model paradigm.",
+          "The post says people can precisely control a digital world's spatial layout, object motion, camera viewpoints, and event logic, and that this control can also be opened up as an interface for the next generation of world models."
+        ]
+      },
+      {
+        heading: "Dates and availability",
+        paragraphs: [
+          "The English launch post is dated 29 December 2026. The Chinese post is dated 29 December 2026. Both say the launch happened that day.",
+          "The English post says SeedWorld 1.0 Preview is currently available only to invited enterprise partners and will gradually expand access based on feedback. It also points readers to the model page and a waitlist. This entry does not describe SeedWorld as generally available."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The launch post says SeedWorld was evaluated on five public benchmarks covering physical prediction, audio-visual physics, camera control, interactive navigation, and long-horizon simulation, and that SeedWorld 1.0 Preview surpassed the previous best published results across all benchmarks, with chart figures noting data as of 15 December 2026. Those results are publisher statements, and this site did not run the model or independently verify the benchmark figures.",
+          "The post also says a SeedWorld adapted to robotics can serve as an interactive simulator, and that VLA policies trained inside it with reinforcement learning succeeded more often on real robots. That is also a publisher statement."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Nano Banana 3, already in this glossary at /terms/nano-banana-3, is Google's image generation and editing model. SeedWorld is ByteDance Seed's world model, not an image-editing model.",
+          "Frontier Model, already in this glossary at /terms/frontier-model, is a general category name. SeedWorld is this specific ByteDance Seed world model, not the general category."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is SeedWorld?",
+        answer: "SeedWorld is a world model from ByteDance Seed. The official launch post says it explores a Programmable World Model paradigm, in which people can precisely control a digital world's spatial layout, object motion, camera viewpoints, and event logic."
+      },
+      {
+        question: "Who released SeedWorld?",
+        answer: "ByteDance Seed released SeedWorld. The English launch post, dated 29 December 2026, says the team is officially launching SeedWorld that day."
+      },
+      {
+        question: "Who can use SeedWorld?",
+        answer: "The launch post says SeedWorld 1.0 Preview is currently available only to invited enterprise partners and will gradually expand access based on feedback. It also invites readers to join a waitlist."
+      },
+      {
+        question: "Is SeedWorld open source?",
+        answer: "The launch post does not describe SeedWorld as an open-source or open-weight release. It describes a preview available only to invited enterprise partners."
+      }
+    ],
+    furtherReading: [
+      { label: "ByteDance Seed (Dec 29, 2026): World Model SeedWorld Launch", url: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch" },
+      { label: "字节跳动 Seed（2026 年 12 月 29 日）：SeedWorld 世界模型发布", url: "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" }
+    ]
   }
 ,
   {
