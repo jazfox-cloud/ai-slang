@@ -5604,6 +5604,79 @@ export const slangs = [
     ]
   },
   {
+    word: "SeedWorld",
+    definition: "SeedWorld is a world model from ByteDance Seed. The official launch post says a world model must simulate not only how a world looks but also the underlying rules that govern it. ByteDance Seed says SeedWorld explores a Programmable World Model paradigm, in which people can precisely control a digital world's spatial layout, object motion, camera viewpoints, and event logic.",
+    origin: "ByteDance Seed published “World Model SeedWorld Launch” on its Seed News blog, dated 29 December 2026. The post says, “Today, we are officially launching SeedWorld.” The Chinese version of the same post is dated 29 December 2026 and says the team officially launched the SeedWorld world model that day. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: The SeedWorld launch post describes a programmable world model, not a chat model.",
+      "Illustrative usage example, not a quote: SeedWorld 1.0 Preview is currently available only to invited enterprise partners."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the ByteDance Seed English launch post dated 29 December 2026 and the Chinese version of the same post, on 30 December 2026 (Beijing). Benchmark and robot-success statements are publisher statements, not results from our own testing. We did not run the model.",
+    sourceUrl: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    lastChecked: "2026-12-30",
+    dateModified: "2026-12-30",
+    plainEnglish: "According to ByteDance Seed, SeedWorld is its model for generating and interacting with simulated worlds. The launch post says it can start from a prompt or an image, and that viewpoint, motion, and events in a scene can be controlled independently. It also says SeedWorld can generate ambient sound, dialogue, and music along with the scene. SeedWorld 1.0 Preview is currently available only to invited enterprise partners, and the company says it will gradually expand access based on feedback. The launch post does not describe an open-weight release.",
+    relatedTerms: ["Nano Banana 3", "Frontier Model"],
+    seoTitle: "What Is SeedWorld? ByteDance Seed's Programmable World Model",
+    seoDescription: "SeedWorld meaning: ByteDance Seed's programmable world model launched Dec 29, 2026, with 1.0 Preview available only to invited enterprise partners.",
+    pageHeading: "What Is SeedWorld?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "ByteDance Seed's launch post introduces SeedWorld as a world model. It says SeedWorld simulates worlds with high realism, natively generated audio, and clear geometric structure, and that it explores a Programmable World Model paradigm.",
+          "The post says people can precisely control a digital world's spatial layout, object motion, camera viewpoints, and event logic, and that this control can also be opened up as an interface for the next generation of world models."
+        ]
+      },
+      {
+        heading: "Dates and availability",
+        paragraphs: [
+          "The English launch post is dated 29 December 2026. The Chinese post is dated 29 December 2026. Both say the launch happened that day.",
+          "The English post says SeedWorld 1.0 Preview is currently available only to invited enterprise partners and will gradually expand access based on feedback. It also points readers to the model page and a waitlist. This entry does not describe SeedWorld as generally available."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The launch post says SeedWorld was evaluated on five public benchmarks covering physical prediction, audio-visual physics, camera control, interactive navigation, and long-horizon simulation, and that SeedWorld 1.0 Preview surpassed the previous best published results across all benchmarks, with chart figures noting data as of 15 December 2026. Those results are publisher statements, and this site did not run the model or independently verify the benchmark figures.",
+          "The post also says a SeedWorld adapted to robotics can serve as an interactive simulator, and that VLA policies trained inside it with reinforcement learning succeeded more often on real robots. That is also a publisher statement."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Nano Banana 3, already in this glossary at /terms/nano-banana-3, is Google's image generation and editing model. SeedWorld is ByteDance Seed's world model, not an image-editing model.",
+          "Frontier Model, already in this glossary at /terms/frontier-model, is a general category name. SeedWorld is this specific ByteDance Seed world model, not the general category."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is SeedWorld?",
+        answer: "SeedWorld is a world model from ByteDance Seed. The official launch post says it explores a Programmable World Model paradigm, in which people can precisely control a digital world's spatial layout, object motion, camera viewpoints, and event logic."
+      },
+      {
+        question: "Who released SeedWorld?",
+        answer: "ByteDance Seed released SeedWorld. The English launch post, dated 29 December 2026, says the team is officially launching SeedWorld that day."
+      },
+      {
+        question: "Who can use SeedWorld?",
+        answer: "The launch post says SeedWorld 1.0 Preview is currently available only to invited enterprise partners and will gradually expand access based on feedback. It also invites readers to join a waitlist."
+      },
+      {
+        question: "Is SeedWorld open source?",
+        answer: "The launch post does not describe SeedWorld as an open-source or open-weight release. It describes a preview available only to invited enterprise partners."
+      }
+    ],
+    furtherReading: [
+      { label: "ByteDance Seed (Dec 29, 2026): World Model SeedWorld Launch", url: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch" },
+      { label: "字节跳动 Seed（2026 年 12 月 29 日）：SeedWorld 世界模型发布", url: "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" }
+    ]
+  },
+  {
     word: "Mistral 5",
     definition: "Mistral 5 is a family of open-weight AI models from Mistral AI. On 17 December 2026, Mistral announced a Public Preview of the first two models in the family, Mistral 5 Nano and Mistral 5 Flash, which it nicknames the NemoChonks. Both are Mixture-of-Experts models that Mistral says were jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral, with a 1M-token context window.",
     origin: "Mistral published \"Mistral 5. Nano and Flash\" on mistral.ai, dated 17 December 2026. The post says: \"We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.\" It describes the models as developed in close partnership with NVIDIA and the Nemotron Coalition, and notes they are preview releases with further improvements coming. This is a vendor product name, not a term coined by the AI slang community.",

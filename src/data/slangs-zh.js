@@ -611,6 +611,12 @@ export const slangsZh = {
     examples: ["示例用法，并非引语：我们从 Hugging Face 下载了 Hy4.1 flash，并核对仓库采用 Tencent Hy License。", "示例用法，并非引语：模型卡写明 Hy4.1 flash 接受文本和图像输入。"],
     sourceNote: "已于 2026 年 12 月 29 日（北京时间）对照腾讯 Hy4.1 flash 的 Hugging Face 模型卡、Tencent Hy License 文本，以及腾讯官方账号在腾讯新闻日期为 2026 年 12 月 24 日的文章核实。基准分数、速度说法和 API 价格是发布方陈述，不是我们自己实测的结果。我们没有运行该模型。本轮未能读取模型卡所链接的官方研究页。"
   },
+  "SeedWorld": {
+    definition: "SeedWorld 是字节跳动 Seed 发布的世界模型。官方发布稿称，世界模型不仅要模拟世界的外观，还要模拟支配世界的底层规律，并称 SeedWorld 探索了 Programmable World Model 范式，用户可以精准控制数字世界中的空间布局、物体运动、相机视角和事件逻辑。",
+    origin: "字节跳动 Seed 于 2026 年 12 月 29 日在 Seed 官方中英文博客发布《World Model SeedWorld Launch》/《SeedWorld 世界模型发布》，宣布正式推出 SeedWorld 世界模型。这是一个产品模型名称，而非社区自造的流行语。",
+    examples: ["用法示例（非原话引用）：SeedWorld 发布稿介绍的是一款可编程世界模型，而不是聊天模型。", "用法示例（非原话引用）：SeedWorld 1.0 Preview 目前仅面向受邀企业合作伙伴开放。"],
+    sourceNote: "已于 2026 年 12 月 30 日（北京时间）核对字节跳动 Seed 2026 年 12 月 29 日发布的中英文官方博客。基准与机器人结果均为发布方陈述，本站未运行模型。"
+  },
   "Mistral 5": {
     definition: "Mistral 5 是 Mistral AI 的开放权重 AI 模型家族。2026 年 12 月 17 日，Mistral 宣布该家族的前两款模型 Mistral 5 Nano 和 Mistral 5 Flash 进入公开预览，并称它们为 NemoChonks。两者都是混合专家模型。Mistral 称它们通过 Nemotron Coalition 与 NVIDIA 联合预训练，并由 Mistral 做后训练，上下文窗口为 100 万 token。",
     origin: "Mistral 在 mistral.ai 发布了日期为 2026 年 12 月 17 日的《Mistral 5. Nano and Flash》。文章写道：“We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.” 文章称这些模型是与 NVIDIA 和 Nemotron Coalition 密切合作开发的，并说明它们是预览版本，后续还会改进。这是厂商产品名，不是 AI 俚语社区创造的词。",
