@@ -5675,5 +5675,81 @@ export const slangs = [
       { label: "ByteDance Seed (Dec 29, 2026): World Model SeedWorld Launch", url: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch" },
       { label: "字节跳动 Seed（2026 年 12 月 29 日）：SeedWorld 世界模型发布", url: "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83" }
     ]
+  },
+  {
+    word: "Qwen-Image-3.5",
+    definition: "Qwen-Image-3.5 is an image generation and editing model from Alibaba ATH. The official Qwen blog says it supports text-to-image generation, image-to-image generation, and multi-turn editing. The post says that, compared with its predecessor, it generates images faster, follows instructions more closely, and better preserves the parts of an image the user wants to keep.",
+    origin: "The Qwen Team published “Qwen-Image-3.5: From Generation to the 100th Edit” on the Qwen blog, with the page date 2026/12/30. The post says, “Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing.” The same page’s Chinese title says Qwen-Image-3.5 was officially released. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: The Qwen-Image-3.5 launch post describes an image generation and editing model, not a chat model.",
+      "Illustrative usage example, not a quote: The official post says Qwen-Image-3.5 can be tried in Model Studio."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified against the Qwen official blog post dated 2026/12/30, on 31 December 2026 (Beijing). Statements about speed, instruction following, edit consistency, reference images, transparency, and language rendering are publisher statements, not results from our own testing. We did not run the model. Pricing is not included.",
+    sourceUrl: "https://qwen.ai/blog?id=qwen-image-3.5",
+    lastChecked: "2026-12-31",
+    dateModified: "2026-12-31",
+    plainEnglish: "According to the Qwen blog, Qwen-Image-3.5 is a model for making and editing images. The post says it can keep changes in the requested area and preserve pixel-level consistency elsewhere for more than a hundred rounds of edits. It also says one request can use up to 10 reference images, that the model can produce RGBA images with transparency, and that it can render text in dozens of languages. The post invites readers to try Qwen-Image-3.5 in Model Studio. It does not describe an open-weight release.",
+    relatedTerms: ["Nano Banana 3", "Qwen4-35B-A3B"],
+    seoTitle: "What Is Qwen-Image-3.5? Alibaba's Image Generation & Editing Model",
+    seoDescription: "Qwen-Image-3.5 meaning: Alibaba ATH image generation and editing model announced December 30, 2026, for multi-turn edits and text-to-image.",
+    pageHeading: "What Is Qwen-Image-3.5?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "The Qwen blog introduces Qwen-Image-3.5 as a new model for image generation and editing. It says the model supports text-to-image generation, image-to-image generation, and multi-turn editing.",
+          "The post lists four capabilities: consistent editing that preserves handwriting, facial features, and background details through hundreds of revisions; up to 10 reference images in one request; native transparency through RGBA images; and multilingual design, including rendering text in dozens of languages. It also says agent mode can search the web for information relevant to a scene."
+        ]
+      },
+      {
+        heading: "Dates and availability",
+        paragraphs: [
+          "The official blog page is dated 2026/12/30, opening with “Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing.” This entry uses the official blog page date.",
+          "The post ends by inviting readers to try Qwen-Image-3.5 in Model Studio. It does not describe the model as open source or as an open-weight release. This entry does not state a price."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The post says that, compared with its predecessor, Qwen-Image-3.5 generates images faster, follows instructions more closely, and better preserves the parts of an image the user wants to keep. It also says the model can confine changes to the requested area and preserve pixel-level consistency elsewhere for more than a hundred rounds.",
+          "The post shows publisher demos of long edit chains, including a handwritten letter described as 158 edits and a Mona Lisa wardrobe sequence described as 500 edits. Those demonstrations are publisher examples. This site did not run the model or measure drift across edits."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Nano Banana 3, already in this glossary at /terms/nano-banana-3, is Google's image generation and editing model. Qwen-Image-3.5 is Alibaba ATH's image generation and editing model, not the Google model.",
+          "Qwen4-35B-A3B, already in this glossary at /terms/qwen4-35b-a3b, is a Qwen multimodal language model. Qwen-Image-3.5 is the Qwen image generation and editing model announced on the 30 December 2026 blog post."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Qwen-Image-3.5?",
+        answer: "Qwen-Image-3.5 is an image generation and editing model from Alibaba ATH. The official Qwen blog says it supports text-to-image generation, image-to-image generation, and multi-turn editing."
+      },
+      {
+        question: "Who released Qwen-Image-3.5?",
+        answer: "The Qwen blog post, dated 2026/12/30, says Alibaba ATH is introducing Qwen-Image-3.5. The citation names the Qwen Team."
+      },
+      {
+        question: "Where can people try Qwen-Image-3.5?",
+        answer: "The official post invites readers to try Qwen-Image-3.5 in Model Studio."
+      },
+      {
+        question: "Is Qwen-Image-3.5 open source?",
+        answer: "The official blog post does not describe Qwen-Image-3.5 as an open-source or open-weight release. It invites readers to try the model in Model Studio."
+      },
+      {
+        question: "What can Qwen-Image-3.5 do with images?",
+        answer: "The official post says it supports text-to-image generation, image-to-image generation, and multi-turn editing. It also says the model can use up to 10 reference images in one request, produce RGBA images with transparency, and render text in dozens of languages."
+      }
+    ],
+    furtherReading: [
+      { label: "Qwen Team (2026/12/30): Qwen-Image-3.5: From Generation to the 100th Edit", url: "https://qwen.ai/blog?id=qwen-image-3.5" }
+    ]
   }
 ];
