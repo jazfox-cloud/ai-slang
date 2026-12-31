@@ -617,6 +617,12 @@ export const slangsZh = {
     examples: ["用法示例（非原话引用）：SeedWorld 发布稿介绍的是一款可编程世界模型，而不是聊天模型。", "用法示例（非原话引用）：SeedWorld 1.0 Preview 目前仅面向受邀企业合作伙伴开放。"],
     sourceNote: "已于 2026 年 12 月 30 日（北京时间）核对字节跳动 Seed 2026 年 12 月 29 日发布的中英文官方博客。基准与机器人结果均为发布方陈述，本站未运行模型。"
   },
+  "Qwen-Image-3.5": {
+    definition: "Qwen-Image-3.5 是阿里巴巴 ATH 发布的图像生成与编辑模型。Qwen 官方博客称它支持文生图、图生图和多轮连续编辑，相比前代生成更快、指令遵循更准，也能更好地保留原图中不想改动的部分。",
+    origin: "Qwen 团队于 2026 年 12 月 30 日在官方博客发布《Qwen-Image-3.5: From Generation to the 100th Edit》（中文标题「Qwen-Image-3.5正式发布：生编一体，百轮如初」），宣布推出新一代图像生成与编辑一体模型。这是一个产品模型名称，而非社区自造的流行语。",
+    examples: ["用法示例（非原话引用）：Qwen-Image-3.5 发布稿介绍的是一款图像生成与编辑模型，而不是聊天模型。", "用法示例（非原话引用）：官方博客写明可以在 Model Studio 试用 Qwen-Image-3.5。"],
+    sourceNote: "已于 2026 年 12 月 31 日（北京时间）核对 2026/12/30 的 Qwen 官方博客。关于速度、指令遵循、连续编辑一致性、参考图、透明通道与文字渲染的表述均为发布方陈述，本站未运行模型，也不含价格信息。"
+  },
   "Mistral 5": {
     definition: "Mistral 5 是 Mistral AI 的开放权重 AI 模型家族。2026 年 12 月 17 日，Mistral 宣布该家族的前两款模型 Mistral 5 Nano 和 Mistral 5 Flash 进入公开预览，并称它们为 NemoChonks。两者都是混合专家模型。Mistral 称它们通过 Nemotron Coalition 与 NVIDIA 联合预训练，并由 Mistral 做后训练，上下文窗口为 100 万 token。",
     origin: "Mistral 在 mistral.ai 发布了日期为 2026 年 12 月 17 日的《Mistral 5. Nano and Flash》。文章写道：“We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.” 文章称这些模型是与 NVIDIA 和 Nemotron Coalition 密切合作开发的，并说明它们是预览版本，后续还会改进。这是厂商产品名，不是 AI 俚语社区创造的词。",
