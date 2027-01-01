@@ -5751,5 +5751,89 @@ export const slangs = [
     furtherReading: [
       { label: "Qwen Team (2026/12/30): Qwen-Image-3.5: From Generation to the 100th Edit", url: "https://qwen.ai/blog?id=qwen-image-3.5" }
     ]
+  },
+  {
+    word: "Grok 5",
+    definition: "Grok 5 is a frontier model from SpaceX Super Intelligence. The official news page, dated December 31, 2026, says the company is launching Grok 5 in beta as its new frontier model for coding, engineering, and knowledge work. The beta is limited: the official beta page says it is available to closed beta and Ultra users, and the developer docs say API access is limited to selected enterprise teams during the beta.",
+    origin: "SpaceX Super Intelligence published “Introducing Grok 5” on December 31, 2026, and wrote, “We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.” On the same day, Elon Musk posted that the new Grok model made sense to call Grok 5, and that usage of Grok 5 beta had been opened to a select number of users for feedback. This is a product model name, not a term coined by the AI slang community.",
+    examples: [
+      "Illustrative usage example, not a quote: The December 31, 2026 announcement describes Grok 5 as a beta frontier model, not as a generally available release.",
+      "Illustrative usage example, not a quote: The developer docs list the API model ID grok-5-beta and say to use Grok 5 Beta only if the team has beta access."
+    ],
+    aiGrade: 3,
+    trend: "NEW",
+    sourceType: "product-term",
+    sourceNote: "Verified on 1 January 2027 (Beijing) against the SpaceX Super Intelligence news page dated December 31, 2026, the grok.com closed-beta page, and the developer models page last updated December 31, 2026. Benchmark, speed, cost, and parameter statements are publisher statements, not results from our own testing. We did not run the model. Access descriptions differ across the beta page and the docs, so this entry does not collapse them into one eligibility list.",
+    sourceUrl: "https://x.ai/news/grok-5",
+    lastChecked: "2027-01-01",
+    dateModified: "2027-01-01",
+    plainEnglish: "Grok 5 is the model name, and the December 31, 2026 launch is a beta rather than a general release. The official news page says people willing to share feedback can apply to join the beta. The developer docs list the API model ID as grok-5-beta. Grok 5 is not the same thing as Grok Bot, the persistent AI teammate product, or Grok Build, the coding agent.",
+    relatedTerms: ["Grok Bot", "Grok Build"],
+    seoTitle: "What Is Grok 5? SpaceX Super Intelligence's Beta Model",
+    seoDescription: "Grok 5 meaning: SpaceX Super Intelligence frontier model launched in beta on December 31, 2026, for coding, engineering, and knowledge work.",
+    pageHeading: "What Is Grok 5?",
+    extraSections: [
+      {
+        heading: "What was released",
+        paragraphs: [
+          "The official news page introduces Grok 5 as a new frontier model for coding, engineering, and knowledge work, and says the company is launching it in beta.",
+          "The same page says Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. That parameter count is the publisher’s statement."
+        ]
+      },
+      {
+        heading: "Dates and availability",
+        paragraphs: [
+          "The official news page is dated December 31, 2026. Elon Musk’s post naming the model Grok 5 was published at 01:01 UTC on December 31, 2026, which is 09:01 Beijing time that day.",
+          "The news page asks people who are willing to share feedback to apply to join the beta. The beta page at grok.com/grok-5-beta is titled “Grok 5 closed beta” and says the model is now available to closed beta and Ultra users. The developer docs say API access is limited to selected enterprise teams during the beta, and that Grok 5 Beta is an option if a team has beta access. These pages do not describe a general public release."
+        ]
+      },
+      {
+        heading: "Price and context, as published",
+        paragraphs: [
+          "The news page lists Grok 5 at $2 per million input tokens, $6 per million output tokens, and $0.20 per million cached tokens, and says API pricing is 50% off during the beta. The developer docs show the same $2 and $6 list prices, with beta prices of $1 per million input tokens and $3 per million output tokens.",
+          "The developer docs list a 576k-token context. The news page says long context of 1 million tokens will be available at 3 times the standard price after the beta period. This entry does not treat 1 million tokens as a context length that is already open."
+        ]
+      },
+      {
+        heading: "What the publisher reported",
+        paragraphs: [
+          "The news page says that on real-world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. It also publishes a benchmark table and cost comparisons. Those figures are publisher statements. This site did not run the model."
+        ]
+      },
+      {
+        heading: "How it differs from related glossary entries",
+        paragraphs: [
+          "Grok Bot, already in this glossary at /terms/grok-bot, is the persistent AI teammate product. Grok 5 is a model released in beta, not that teammate product.",
+          "Grok Build, already in this glossary at /terms/grok-build, is a coding agent and development tool. Grok 5 is the frontier model named in the December 31, 2026 beta announcement, not the coding-agent product."
+        ]
+      }
+    ],
+    faqItems: [
+      {
+        question: "What is Grok 5?",
+        answer: "Grok 5 is a frontier model from SpaceX Super Intelligence. The official news page, dated December 31, 2026, says the company is launching Grok 5 in beta for coding, engineering, and knowledge work."
+      },
+      {
+        question: "Who released Grok 5?",
+        answer: "The December 31, 2026 news page is published under SpaceX Super Intelligence. Elon Musk posted the same day that the new model made sense to call Grok 5."
+      },
+      {
+        question: "Is Grok 5 publicly available?",
+        answer: "The launch is a beta. The official beta page says it is available to closed beta and Ultra users, and the developer docs say API access is limited to selected enterprise teams during the beta. The news page invites people willing to share feedback to apply to join the beta."
+      },
+      {
+        question: "Is Grok 5 the same as Grok Bot or Grok Build?",
+        answer: "No. Grok Bot is the persistent AI teammate product, and Grok Build is the coding agent. Grok 5 is the model named in the December 31, 2026 beta announcement."
+      },
+      {
+        question: "What does Grok 5 cost?",
+        answer: "The official news page lists $2 per million input tokens, $6 per million output tokens, and $0.20 per million cached tokens, with API pricing 50% off during the beta. The developer docs show beta prices of $1 per million input tokens and $3 per million output tokens."
+      }
+    ],
+    furtherReading: [
+      { label: "SpaceX Super Intelligence (Dec 31, 2026): Introducing Grok 5", url: "https://x.ai/news/grok-5" },
+      { label: "Grok 5 closed beta page", url: "https://grok.com/grok-5-beta" },
+      { label: "SpaceXSI Docs: Grok models and pricing", url: "https://docs.x.ai/docs/models" }
+    ]
   }
 ];
