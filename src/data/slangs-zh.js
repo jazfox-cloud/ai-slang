@@ -622,5 +622,11 @@ export const slangsZh = {
     origin: "Qwen 团队于 2026 年 12 月 30 日在官方博客发布《Qwen-Image-3.5: From Generation to the 100th Edit》（中文标题「Qwen-Image-3.5正式发布：生编一体，百轮如初」），宣布推出新一代图像生成与编辑一体模型。这是一个产品模型名称，而非社区自造的流行语。",
     examples: ["用法示例（非原话引用）：Qwen-Image-3.5 发布稿介绍的是一款图像生成与编辑模型，而不是聊天模型。", "用法示例（非原话引用）：官方博客写明可以在 Model Studio 试用 Qwen-Image-3.5。"],
     sourceNote: "已于 2026 年 12 月 31 日（北京时间）核对 2026/12/30 的 Qwen 官方博客。关于速度、指令遵循、连续编辑一致性、参考图、透明通道与文字渲染的表述均为发布方陈述，本站未运行模型，也不含价格信息。"
+  },
+  "Grok 5": {
+    definition: "Grok 5 是 SpaceX Super Intelligence 在 2026 年 12 月 31 日以 beta 形式推出的前沿模型，官方称面向编程、工程和知识工作。目前是有限 beta：官方 beta 页称面向受邀内测和 Ultra 用户开放，开发者文档称 beta 期间 API 仅限部分企业团队使用。",
+    origin: "SpaceX Super Intelligence 于 2026 年 12 月 31 日发布《Introducing Grok 5》宣布以 beta 形式推出 Grok 5；同日 Elon Musk 发帖表示该新模型适合命名为 Grok 5，并已向部分用户开放 beta 试用。这是一个产品模型名称，而非社区自造的流行语。",
+    examples: ["用法示例（非原话引用）：2026 年 12 月 31 日的官方公告将 Grok 5 描述为 beta 阶段的前沿模型，而不是全面公开发布。", "用法示例（非原话引用）：开发者文档将 API 模型 ID 写为 grok-5-beta，并说明仅在团队拥有 beta 权限时使用。"],
+    sourceNote: "已于 2027 年 1 月 1 日（北京时间）核对 SpaceX Super Intelligence 2026 年 12 月 31 日新闻页、grok.com beta 页与开发者模型文档。基准、速度、成本与参数量均为发布方陈述，本站未运行模型；beta 页与文档的受众表述分别归因，未合并。"
   }
 };

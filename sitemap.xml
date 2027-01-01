@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai-slang.com/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://ai-slang.com/zh/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ai-slang.com/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://ai-slang.com/zh/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://ai-slang.com/terms/slop</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://ai-slang.com/terms/vibe-coding</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://ai-slang.com/terms/agentic</loc><lastmod>2026-09-19</lastmod></url>
@@ -106,6 +106,7 @@
   <url><loc>https://ai-slang.com/terms/hy4-1-flash</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://ai-slang.com/terms/seedworld</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://ai-slang.com/terms/qwen-image-3-5</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://ai-slang.com/terms/grok-5</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://ai-slang.com/articles/what-is-ai-slang</loc><lastmod>2026-08-26</lastmod></url>
   <url><loc>https://ai-slang.com/articles/gpt-ese-words-to-avoid</loc><lastmod>2026-07-28</lastmod></url>
   <url><loc>https://ai-slang.com/articles/ai-slang-for-indie-hackers</loc><lastmod>2026-07-28</lastmod></url>
